@@ -1,0 +1,226 @@
+{
+  "pairs": [
+    {
+      "ref_id": "n40",
+      "ref_pitch": 62,
+      "expected_pitch": 62,
+      "ref_time": 4.802272727272727,
+      "original_onset": 5.4459583333333335,
+      "played_pitch": 65,
+      "played_time": 5.429458333333334,
+      "offset_frames": -396
+    },
+    {
+      "ref_id": "n43",
+      "ref_pitch": 60,
+      "expected_pitch": 60,
+      "ref_time": 5.99090909090909,
+      "original_onset": 6.715958333333333,
+      "played_pitch": 67,
+      "played_time": 6.799916666666666,
+      "offset_frames": 2015
+    },
+    {
+      "ref_id": "n84",
+      "ref_pitch": 66,
+      "expected_pitch": 66,
+      "ref_time": 18.94772727272727,
+      "original_onset": 20.77525,
+      "played_pitch": 63,
+      "played_time": 20.88625,
+      "offset_frames": 2664
+    },
+    {
+      "ref_id": "n67",
+      "ref_pitch": 61,
+      "expected_pitch": 61,
+      "ref_time": 12.927272727272726,
+      "original_onset": 14.269541666666667,
+      "played_pitch": 54,
+      "played_time": 14.223583333333334,
+      "offset_frames": -1103
+    },
+    {
+      "ref_id": "n76",
+      "ref_pitch": 64,
+      "expected_pitch": 64,
+      "ref_time": 15.597727272727273,
+      "original_onset": 17.197916666666668,
+      "played_pitch": 63,
+      "played_time": 17.374625,
+      "offset_frames": 4241
+    },
+    {
+      "ref_id": "n79",
+      "ref_pitch": 61,
+      "expected_pitch": 61,
+      "ref_time": 17.21363636363636,
+      "original_onset": 18.941375,
+      "played_pitch": 59,
+      "played_time": 18.902416666666667,
+      "offset_frames": -935
+    },
+    {
+      "ref_id": "n95",
+      "ref_pitch": 64,
+      "expected_pitch": 64,
+      "ref_time": 22.547727272727272,
+      "original_onset": 24.705125,
+      "played_pitch": 67,
+      "played_time": 24.754125,
+      "offset_frames": 1176
+    },
+    {
+      "ref_id": "n90",
+      "ref_pitch": 69,
+      "expected_pitch": 69,
+      "ref_time": 21.40681818181818,
+      "original_onset": 23.444041666666667,
+      "played_pitch": 76,
+      "played_time": 23.308666666666667,
+      "offset_frames": -3249
+    }
+  ],
+  "missing": [
+    {
+      "ref_id": "n19",
+      "ref_pitch": 52,
+      "expected_pitch": 52,
+      "ref_time": 2.0454545454545454,
+      "original_onset": 2.4335,
+      "played_time": 2.4335
+    },
+    {
+      "ref_id": "n46",
+      "ref_pitch": 67,
+      "expected_pitch": 67,
+      "ref_time": 6.488636363636363,
+      "original_onset": 7.242666666666667,
+      "played_time": 7.242666666666667
+    },
+    {
+      "ref_id": "n31",
+      "ref_pitch": 69,
+      "expected_pitch": 69,
+      "ref_time": 3.370454545454545,
+      "original_onset": 3.890083333333333,
+      "played_time": 3.890083333333333
+    },
+    {
+      "ref_id": "n4",
+      "ref_pitch": 71,
+      "expected_pitch": 71,
+      "ref_time": 0.325,
+      "original_onset": 0.5108333333333334,
+      "played_time": 0.5108333333333334
+    },
+    {
+      "ref_id": "n72",
+      "ref_pitch": 68,
+      "expected_pitch": 68,
+      "ref_time": 14.984090909090908,
+      "original_onset": 16.539166666666667,
+      "played_time": 16.539166666666667
+    },
+    {
+      "ref_id": "n11",
+      "ref_pitch": 57,
+      "expected_pitch": 57,
+      "ref_time": 1.2022727272727272,
+      "original_onset": 1.4901666666666666,
+      "played_time": 1.4901666666666666
+    },
+    {
+      "ref_id": "n34",
+      "ref_pitch": 48,
+      "expected_pitch": 48,
+      "ref_time": 4.320454545454545,
+      "original_onset": 4.929583333333333,
+      "played_time": 4.929583333333333
+    },
+    {
+      "ref_id": "n15",
+      "ref_pitch": 57,
+      "expected_pitch": 57,
+      "ref_time": 1.518181818181818,
+      "original_onset": 1.8262916666666666,
+      "played_time": 1.8262916666666666
+    }
+  ],
+  "extras": [
+    {
+      "played_id": "x0",
+      "played_pitch": 50,
+      "played_time": 2.5174583333333334,
+      "anchor_ref_id": "n23",
+      "omitted_ref_id": "n19",
+      "offset_frames": 2015
+    },
+    {
+      "played_id": "x1",
+      "played_pitch": 62,
+      "played_time": 7.291666666666667,
+      "anchor_ref_id": "n49",
+      "omitted_ref_id": "n46",
+      "offset_frames": 1176
+    },
+    {
+      "played_id": "x2",
+      "played_pitch": 68,
+      "played_time": 3.7547083333333333,
+      "anchor_ref_id": "n28",
+      "omitted_ref_id": "n31",
+      "offset_frames": -3249
+    },
+    {
+      "played_id": "x3",
+      "played_pitch": 70,
+      "played_time": 0.464875,
+      "anchor_ref_id": "n3",
+      "omitted_ref_id": "n4",
+      "offset_frames": -1103
+    },
+    {
+      "played_id": "x4",
+      "played_pitch": 71,
+      "played_time": 16.650166666666667,
+      "anchor_ref_id": "n73",
+      "omitted_ref_id": "n72",
+      "offset_frames": 2664
+    },
+    {
+      "played_id": "x5",
+      "played_pitch": 59,
+      "played_time": 1.4736666666666667,
+      "anchor_ref_id": "n9",
+      "omitted_ref_id": "n11",
+      "offset_frames": -396
+    },
+    {
+      "played_id": "x6",
+      "played_pitch": 49,
+      "played_time": 5.1062916666666665,
+      "anchor_ref_id": "n35",
+      "omitted_ref_id": "n34",
+      "offset_frames": 4241
+    },
+    {
+      "played_id": "x7",
+      "played_pitch": 60,
+      "played_time": 1.7873333333333334,
+      "anchor_ref_id": "n12",
+      "omitted_ref_id": "n15",
+      "offset_frames": -935
+    }
+  ],
+  "sample_id": "contrast-train-04-2-edited",
+  "work_id": "MIDI-UNPROCESSED_21-22_R1_2014_MID--AUDIO_21_R1_2014_wav--1",
+  "condition": "edited",
+  "duration_s": 29.802958333333333,
+  "upstream_score_sha256": "99f051e644dd4b56e009bb6accc266039dc889a57a07075cc4f8aa96ad7be0d1",
+  "score_sha256": "8997358839b296f2022c8f9a43847be45ccc780e8fa2e5d38d489d4daf6ef9bf",
+  "wav_sha256": "2fbb95cd45cd61ad8a913d0c8d14b91bfe6f183d9b0799bc74b805f136ba941e",
+  "render_notes_sha256": "e9b122e26a12c15476fa8d4fd8465e8dccdbf8d5fbd1ecd3e2a94adda672796a",
+  "soundfont_sha256": "82475b91a76de15cb28a104707d3247ba932e228bada3f47bba63c6b31aaf7a1",
+  "renderer_version": "0.3.7"
+}

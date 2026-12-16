@@ -1,0 +1,5041 @@
+{
+  "signature": {
+    "manifest_sha256": "9817418650d236a270557ff6249096b69a945efe49f45e67bdc11543cd00440c",
+    "previous_checkpoint_sha256": "9fac26c4042155b8ccb6989d2f043af96019cd07236327af61c784011e70be3e",
+    "checkpoint_sha256": {
+      "metadata": "f215bf21cfd4b63c003a50b30642fd6a3248d63994f2be2b30939bb55a8f1b35",
+      "metadata_audio": "6aaaf3914ec3b1d5625a6009695d8653d2dc2d19f31f7d39a6b865d97a80e7ab",
+      "metadata_score": "17350514e14d8d26581525b531a5ca8e7542634ef275d0abbbd6652fb1bfad1b",
+      "joint": "da004b2a5e5d24593fb9b6add31a82f3c3e447a3cdd7de0bfa8c2fc326a6c44e"
+    },
+    "protocol_sha256": "10f77bd3892e3d2a4fc10da73dedd59d6373a492bd24f87915d46e49eb93df97",
+    "code_sha256": {
+      "maestro_e_concordance_inputs": "0bf6c72d9bfda044a1afc134d29070e25a5d003e24dca25beaef5238cc50ac05",
+      "maestro_e_concordance_train": "65518be0a70a33f74130ed3e779cf911255f4792617036499ad96f72d03566cd",
+      "maestro_e_concordance_eval": "b9c0b711cb767b14505a504a984969c1c646994a37a257a69721a5b6a160cb0d",
+      "maestro_e_verifier_train": "dd334a2a96c858477aa9be0cf58bb7cd2488c45b1770fc18efecf06679852cdc",
+      "maestro_e_verifier_eval": "0f60e8b83c9051533d248067d834a3eef343634b1b3f078d15e1a154f3b9bf3d",
+      "maestro_e_verifier_features": "532ae9deb16618654009578fdf2eb1391272a44ceae58c459eda3cb02fdfd294",
+      "maestro_e_baseline": "05257de5849dbe13125c37cccd5bec43d0d11995a9c86ab9c7d51c69bde4631c"
+    }
+  },
+  "split": "validation",
+  "works": 8,
+  "device": "NVIDIA RTX A5000",
+  "thresholds": {
+    "dtw": {
+      "missing": 0.0,
+      "extra": 0.0
+    },
+    "previous_frozen": {
+      "missing": 0.09,
+      "extra": 0.2
+    },
+    "previous_recalibrated": {
+      "missing": 0.06,
+      "extra": 0.18
+    },
+    "metadata": {
+      "missing": 0.23,
+      "extra": 0.16
+    },
+    "metadata_audio": {
+      "missing": 0.2,
+      "extra": 0.16
+    },
+    "metadata_score": {
+      "missing": 0.18,
+      "extra": 0.13
+    },
+    "joint": {
+      "missing": 0.15,
+      "extra": 0.11
+    }
+  },
+  "models": {
+    "dtw": {
+      "works": 8,
+      "thresholds": {
+        "missing": 0.0,
+        "extra": 0.0
+      },
+      "per_work": {
+        "MIDI-Unprocessed_12_R3_2011_MID--AUDIO_R3-D4_02_Track02_wav": {
+          "classes": {
+            "missing": {
+              "tp": 27,
+              "fp": 102,
+              "fn": 23,
+              "precision": 0.20930232558139536,
+              "recall": 0.54,
+              "f1": 0.3016759776536313,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 0,
+              "fp_reduction": 0.0
+            },
+            "extra": {
+              "tp": 60,
+              "fp": 50,
+              "fn": 2,
+              "precision": 0.5454545454545454,
+              "recall": 0.967741935483871,
+              "f1": 0.6976744186046512,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 0,
+              "fp_reduction": 0.0
+            }
+          },
+          "clean": {
+            "seconds": 5.0,
+            "alerts": {
+              "missing": 2,
+              "extra": 1
+            },
+            "windows_s": [
+              [
+                100.0,
+                105.0
+              ]
+            ]
+          }
+        },
+        "MIDI-UNPROCESSED_01-03_R1_2014_MID--AUDIO_03_R1_2014_wav--2": {
+          "classes": {
+            "missing": {
+              "tp": 19,
+              "fp": 89,
+              "fn": 22,
+              "precision": 0.17592592592592593,
+              "recall": 0.4634146341463415,
+              "f1": 0.2550335570469799,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 0,
+              "fp_reduction": 0.0
+            },
+            "extra": {
+              "tp": 51,
+              "fp": 61,
+              "fn": 4,
+              "precision": 0.45535714285714285,
+              "recall": 0.9272727272727272,
+              "f1": 0.6107784431137725,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 0,
+              "fp_reduction": 0.0
+            }
+          },
+          "clean": {
+            "seconds": 30.0,
+            "alerts": {
+              "missing": 12,
+              "extra": 8
+            },
+            "windows_s": [
+              [
+                10.0,
+                15.0
+              ],
+              [
+                50.0,
+                55.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                85.0,
+                90.0
+              ],
+              [
+                95.0,
+                100.0
+              ],
+              [
+                155.0,
+                160.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_SMF_16_R1_2004_01-08_ORIG_MID--AUDIO_16_R1_2004_04_Track04_wav": {
+          "classes": {
+            "missing": {
+              "tp": 20,
+              "fp": 263,
+              "fn": 23,
+              "precision": 0.0706713780918728,
+              "recall": 0.46511627906976744,
+              "f1": 0.12269938650306748,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 0,
+              "fp_reduction": 0.0
+            },
+            "extra": {
+              "tp": 57,
+              "fp": 56,
+              "fn": 17,
+              "precision": 0.504424778761062,
+              "recall": 0.7702702702702703,
+              "f1": 0.6096256684491979,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 0,
+              "fp_reduction": 0.0
+            }
+          },
+          "clean": {
+            "seconds": 40.0,
+            "alerts": {
+              "missing": 8,
+              "extra": 6
+            },
+            "windows_s": [
+              [
+                10.0,
+                15.0
+              ],
+              [
+                40.0,
+                45.0
+              ],
+              [
+                65.0,
+                70.0
+              ],
+              [
+                80.0,
+                85.0
+              ],
+              [
+                85.0,
+                90.0
+              ],
+              [
+                90.0,
+                95.0
+              ],
+              [
+                120.0,
+                125.0
+              ],
+              [
+                135.0,
+                140.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_14_R1_2011_MID--AUDIO_R1-D6_02_Track02_wav": {
+          "classes": {
+            "missing": {
+              "tp": 28,
+              "fp": 121,
+              "fn": 27,
+              "precision": 0.18791946308724833,
+              "recall": 0.509090909090909,
+              "f1": 0.27450980392156865,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 0,
+              "fp_reduction": 0.0
+            },
+            "extra": {
+              "tp": 98,
+              "fp": 69,
+              "fn": 8,
+              "precision": 0.5868263473053892,
+              "recall": 0.9245283018867925,
+              "f1": 0.717948717948718,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 0,
+              "fp_reduction": 0.0
+            }
+          },
+          "clean": {
+            "seconds": 25.0,
+            "alerts": {
+              "missing": 7,
+              "extra": 7
+            },
+            "windows_s": [
+              [
+                80.0,
+                85.0
+              ],
+              [
+                90.0,
+                95.0
+              ],
+              [
+                95.0,
+                100.0
+              ],
+              [
+                205.0,
+                210.0
+              ],
+              [
+                225.0,
+                230.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_Recital17-19_MID--AUDIO_19_R1_2018_wav--5": {
+          "classes": {
+            "missing": {
+              "tp": 23,
+              "fp": 193,
+              "fn": 17,
+              "precision": 0.10648148148148148,
+              "recall": 0.575,
+              "f1": 0.1796875,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 0,
+              "fp_reduction": 0.0
+            },
+            "extra": {
+              "tp": 48,
+              "fp": 70,
+              "fn": 5,
+              "precision": 0.4067796610169492,
+              "recall": 0.9056603773584906,
+              "f1": 0.5614035087719298,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 0,
+              "fp_reduction": 0.0
+            }
+          },
+          "clean": {
+            "seconds": 70.0,
+            "alerts": {
+              "missing": 19,
+              "extra": 13
+            },
+            "windows_s": [
+              [
+                0.0,
+                5.0
+              ],
+              [
+                5.0,
+                10.0
+              ],
+              [
+                30.0,
+                35.0
+              ],
+              [
+                35.0,
+                40.0
+              ],
+              [
+                45.0,
+                50.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                90.0,
+                95.0
+              ],
+              [
+                100.0,
+                105.0
+              ],
+              [
+                115.0,
+                120.0
+              ],
+              [
+                195.0,
+                200.0
+              ],
+              [
+                200.0,
+                205.0
+              ],
+              [
+                205.0,
+                210.0
+              ],
+              [
+                210.0,
+                215.0
+              ],
+              [
+                215.0,
+                220.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_02_R2_2011_MID--AUDIO_R2-D1_03_Track03_wav": {
+          "classes": {
+            "missing": {
+              "tp": 48,
+              "fp": 272,
+              "fn": 54,
+              "precision": 0.15,
+              "recall": 0.47058823529411764,
+              "f1": 0.22748815165876776,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 0,
+              "fp_reduction": 0.0
+            },
+            "extra": {
+              "tp": 155,
+              "fp": 131,
+              "fn": 16,
+              "precision": 0.541958041958042,
+              "recall": 0.9064327485380117,
+              "f1": 0.6783369803063457,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 0,
+              "fp_reduction": 0.0
+            }
+          },
+          "clean": {
+            "seconds": 15.0,
+            "alerts": {
+              "missing": 3,
+              "extra": 4
+            },
+            "windows_s": [
+              [
+                10.0,
+                15.0
+              ],
+              [
+                195.0,
+                200.0
+              ],
+              [
+                245.0,
+                250.0
+              ]
+            ]
+          }
+        },
+        "ORIG-MIDI_03_7_8_13_Group__MID--AUDIO_18_R2_2013_wav--3": {
+          "classes": {
+            "missing": {
+              "tp": 15,
+              "fp": 67,
+              "fn": 11,
+              "precision": 0.18292682926829268,
+              "recall": 0.5769230769230769,
+              "f1": 0.2777777777777778,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 0,
+              "fp_reduction": 0.0
+            },
+            "extra": {
+              "tp": 38,
+              "fp": 36,
+              "fn": 1,
+              "precision": 0.5135135135135135,
+              "recall": 0.9743589743589743,
+              "f1": 0.672566371681416,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 0,
+              "fp_reduction": 0.0
+            }
+          },
+          "clean": {
+            "seconds": 95.0,
+            "alerts": {
+              "missing": 11,
+              "extra": 7
+            },
+            "windows_s": [
+              [
+                40.0,
+                45.0
+              ],
+              [
+                50.0,
+                55.0
+              ],
+              [
+                55.0,
+                60.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                70.0,
+                75.0
+              ],
+              [
+                80.0,
+                85.0
+              ],
+              [
+                110.0,
+                115.0
+              ],
+              [
+                135.0,
+                140.0
+              ],
+              [
+                145.0,
+                150.0
+              ],
+              [
+                150.0,
+                155.0
+              ],
+              [
+                155.0,
+                160.0
+              ],
+              [
+                180.0,
+                185.0
+              ],
+              [
+                235.0,
+                240.0
+              ],
+              [
+                240.0,
+                245.0
+              ],
+              [
+                245.0,
+                250.0
+              ],
+              [
+                250.0,
+                255.0
+              ],
+              [
+                255.0,
+                260.0
+              ],
+              [
+                260.0,
+                265.0
+              ],
+              [
+                265.0,
+                270.0
+              ]
+            ]
+          }
+        },
+        "ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_01_R1_2013_wav--3": {
+          "classes": {
+            "missing": {
+              "tp": 7,
+              "fp": 103,
+              "fn": 10,
+              "precision": 0.06363636363636363,
+              "recall": 0.4117647058823529,
+              "f1": 0.11023622047244094,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 0,
+              "fp_reduction": 0.0
+            },
+            "extra": {
+              "tp": 43,
+              "fp": 44,
+              "fn": 0,
+              "precision": 0.4942528735632184,
+              "recall": 1.0,
+              "f1": 0.6615384615384615,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 0,
+              "fp_reduction": 0.0
+            }
+          },
+          "clean": {
+            "seconds": 155.0,
+            "alerts": {
+              "missing": 35,
+              "extra": 15
+            },
+            "windows_s": [
+              [
+                0.0,
+                5.0
+              ],
+              [
+                5.0,
+                10.0
+              ],
+              [
+                15.0,
+                20.0
+              ],
+              [
+                20.0,
+                25.0
+              ],
+              [
+                30.0,
+                35.0
+              ],
+              [
+                35.0,
+                40.0
+              ],
+              [
+                45.0,
+                50.0
+              ],
+              [
+                55.0,
+                60.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                65.0,
+                70.0
+              ],
+              [
+                75.0,
+                80.0
+              ],
+              [
+                80.0,
+                85.0
+              ],
+              [
+                95.0,
+                100.0
+              ],
+              [
+                115.0,
+                120.0
+              ],
+              [
+                120.0,
+                125.0
+              ],
+              [
+                125.0,
+                130.0
+              ],
+              [
+                140.0,
+                145.0
+              ],
+              [
+                145.0,
+                150.0
+              ],
+              [
+                155.0,
+                160.0
+              ],
+              [
+                190.0,
+                195.0
+              ],
+              [
+                195.0,
+                200.0
+              ],
+              [
+                200.0,
+                205.0
+              ],
+              [
+                205.0,
+                210.0
+              ],
+              [
+                210.0,
+                215.0
+              ],
+              [
+                215.0,
+                220.0
+              ],
+              [
+                220.0,
+                225.0
+              ],
+              [
+                225.0,
+                230.0
+              ],
+              [
+                260.0,
+                265.0
+              ],
+              [
+                265.0,
+                270.0
+              ],
+              [
+                285.0,
+                290.0
+              ],
+              [
+                295.0,
+                300.0
+              ]
+            ]
+          }
+        }
+      },
+      "classes": {
+        "missing": {
+          "tp": 187,
+          "fp": 1210,
+          "fn": 187,
+          "precision": 0.13385826771653545,
+          "recall": 0.5,
+          "f1": 0.2111801242236025,
+          "tp_lost": 0,
+          "tp_retention": 1.0,
+          "fp_saved": 0,
+          "fp_reduction": 0.0
+        },
+        "extra": {
+          "tp": 550,
+          "fp": 517,
+          "fn": 53,
+          "precision": 0.5154639175257731,
+          "recall": 0.912106135986733,
+          "f1": 0.6586826347305389,
+          "tp_lost": 0,
+          "tp_retention": 1.0,
+          "fp_saved": 0,
+          "fp_reduction": 0.0
+        }
+      },
+      "micro": {
+        "tp": 737,
+        "fp": 1727,
+        "fn": 240,
+        "precision": 0.29910714285714285,
+        "recall": 0.7543500511770727,
+        "f1": 0.4283638477186864,
+        "tp_lost": 0,
+        "tp_retention": 1.0,
+        "fp_saved": 0,
+        "fp_reduction": 0.0
+      },
+      "clean": {
+        "seconds": 435.0,
+        "alerts": {
+          "missing": 97,
+          "extra": 61
+        },
+        "total": 158,
+        "per_min": 21.79310344827586
+      },
+      "candidate_ranking": {
+        "missing": {
+          "candidates": 1397,
+          "positive": 187,
+          "average_precision": 0.13385826771653545
+        },
+        "extra": {
+          "candidates": 1067,
+          "positive": 550,
+          "average_precision": 0.5154639175257731
+        }
+      }
+    },
+    "previous_frozen": {
+      "works": 8,
+      "thresholds": {
+        "missing": 0.09,
+        "extra": 0.2
+      },
+      "per_work": {
+        "MIDI-Unprocessed_12_R3_2011_MID--AUDIO_R3-D4_02_Track02_wav": {
+          "classes": {
+            "missing": {
+              "tp": 24,
+              "fp": 68,
+              "fn": 26,
+              "precision": 0.2608695652173913,
+              "recall": 0.48,
+              "f1": 0.3380281690140845,
+              "tp_lost": 3,
+              "tp_retention": 0.8888888888888888,
+              "fp_saved": 34,
+              "fp_reduction": 0.3333333333333333
+            },
+            "extra": {
+              "tp": 60,
+              "fp": 33,
+              "fn": 2,
+              "precision": 0.6451612903225806,
+              "recall": 0.967741935483871,
+              "f1": 0.7741935483870968,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 17,
+              "fp_reduction": 0.34
+            }
+          },
+          "clean": {
+            "seconds": 5.0,
+            "alerts": {
+              "missing": 1,
+              "extra": 1
+            },
+            "windows_s": [
+              [
+                100.0,
+                105.0
+              ]
+            ]
+          }
+        },
+        "MIDI-UNPROCESSED_01-03_R1_2014_MID--AUDIO_03_R1_2014_wav--2": {
+          "classes": {
+            "missing": {
+              "tp": 18,
+              "fp": 88,
+              "fn": 23,
+              "precision": 0.16981132075471697,
+              "recall": 0.43902439024390244,
+              "f1": 0.24489795918367346,
+              "tp_lost": 1,
+              "tp_retention": 0.9473684210526315,
+              "fp_saved": 1,
+              "fp_reduction": 0.011235955056179775
+            },
+            "extra": {
+              "tp": 48,
+              "fp": 42,
+              "fn": 7,
+              "precision": 0.5333333333333333,
+              "recall": 0.8727272727272727,
+              "f1": 0.6620689655172414,
+              "tp_lost": 3,
+              "tp_retention": 0.9411764705882353,
+              "fp_saved": 19,
+              "fp_reduction": 0.3114754098360656
+            }
+          },
+          "clean": {
+            "seconds": 30.0,
+            "alerts": {
+              "missing": 12,
+              "extra": 6
+            },
+            "windows_s": [
+              [
+                10.0,
+                15.0
+              ],
+              [
+                50.0,
+                55.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                85.0,
+                90.0
+              ],
+              [
+                95.0,
+                100.0
+              ],
+              [
+                155.0,
+                160.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_SMF_16_R1_2004_01-08_ORIG_MID--AUDIO_16_R1_2004_04_Track04_wav": {
+          "classes": {
+            "missing": {
+              "tp": 14,
+              "fp": 156,
+              "fn": 29,
+              "precision": 0.08235294117647059,
+              "recall": 0.32558139534883723,
+              "f1": 0.13145539906103287,
+              "tp_lost": 6,
+              "tp_retention": 0.7,
+              "fp_saved": 107,
+              "fp_reduction": 0.4068441064638783
+            },
+            "extra": {
+              "tp": 52,
+              "fp": 29,
+              "fn": 22,
+              "precision": 0.6419753086419753,
+              "recall": 0.7027027027027027,
+              "f1": 0.6709677419354839,
+              "tp_lost": 5,
+              "tp_retention": 0.9122807017543859,
+              "fp_saved": 27,
+              "fp_reduction": 0.48214285714285715
+            }
+          },
+          "clean": {
+            "seconds": 40.0,
+            "alerts": {
+              "missing": 7,
+              "extra": 2
+            },
+            "windows_s": [
+              [
+                10.0,
+                15.0
+              ],
+              [
+                40.0,
+                45.0
+              ],
+              [
+                65.0,
+                70.0
+              ],
+              [
+                80.0,
+                85.0
+              ],
+              [
+                85.0,
+                90.0
+              ],
+              [
+                90.0,
+                95.0
+              ],
+              [
+                120.0,
+                125.0
+              ],
+              [
+                135.0,
+                140.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_14_R1_2011_MID--AUDIO_R1-D6_02_Track02_wav": {
+          "classes": {
+            "missing": {
+              "tp": 28,
+              "fp": 114,
+              "fn": 27,
+              "precision": 0.19718309859154928,
+              "recall": 0.509090909090909,
+              "f1": 0.28426395939086296,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 7,
+              "fp_reduction": 0.05785123966942149
+            },
+            "extra": {
+              "tp": 87,
+              "fp": 56,
+              "fn": 19,
+              "precision": 0.6083916083916084,
+              "recall": 0.8207547169811321,
+              "f1": 0.6987951807228916,
+              "tp_lost": 11,
+              "tp_retention": 0.8877551020408163,
+              "fp_saved": 13,
+              "fp_reduction": 0.18840579710144928
+            }
+          },
+          "clean": {
+            "seconds": 25.0,
+            "alerts": {
+              "missing": 6,
+              "extra": 2
+            },
+            "windows_s": [
+              [
+                80.0,
+                85.0
+              ],
+              [
+                90.0,
+                95.0
+              ],
+              [
+                95.0,
+                100.0
+              ],
+              [
+                205.0,
+                210.0
+              ],
+              [
+                225.0,
+                230.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_Recital17-19_MID--AUDIO_19_R1_2018_wav--5": {
+          "classes": {
+            "missing": {
+              "tp": 22,
+              "fp": 138,
+              "fn": 18,
+              "precision": 0.1375,
+              "recall": 0.55,
+              "f1": 0.22,
+              "tp_lost": 1,
+              "tp_retention": 0.9565217391304348,
+              "fp_saved": 55,
+              "fp_reduction": 0.2849740932642487
+            },
+            "extra": {
+              "tp": 45,
+              "fp": 52,
+              "fn": 8,
+              "precision": 0.4639175257731959,
+              "recall": 0.8490566037735849,
+              "f1": 0.6,
+              "tp_lost": 3,
+              "tp_retention": 0.9375,
+              "fp_saved": 18,
+              "fp_reduction": 0.2571428571428571
+            }
+          },
+          "clean": {
+            "seconds": 70.0,
+            "alerts": {
+              "missing": 19,
+              "extra": 8
+            },
+            "windows_s": [
+              [
+                0.0,
+                5.0
+              ],
+              [
+                5.0,
+                10.0
+              ],
+              [
+                30.0,
+                35.0
+              ],
+              [
+                35.0,
+                40.0
+              ],
+              [
+                45.0,
+                50.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                90.0,
+                95.0
+              ],
+              [
+                100.0,
+                105.0
+              ],
+              [
+                115.0,
+                120.0
+              ],
+              [
+                195.0,
+                200.0
+              ],
+              [
+                200.0,
+                205.0
+              ],
+              [
+                205.0,
+                210.0
+              ],
+              [
+                210.0,
+                215.0
+              ],
+              [
+                215.0,
+                220.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_02_R2_2011_MID--AUDIO_R2-D1_03_Track03_wav": {
+          "classes": {
+            "missing": {
+              "tp": 41,
+              "fp": 186,
+              "fn": 61,
+              "precision": 0.18061674008810572,
+              "recall": 0.4019607843137255,
+              "f1": 0.24924012158054712,
+              "tp_lost": 7,
+              "tp_retention": 0.8541666666666666,
+              "fp_saved": 86,
+              "fp_reduction": 0.3161764705882353
+            },
+            "extra": {
+              "tp": 146,
+              "fp": 89,
+              "fn": 25,
+              "precision": 0.6212765957446809,
+              "recall": 0.8538011695906432,
+              "f1": 0.7192118226600985,
+              "tp_lost": 9,
+              "tp_retention": 0.9419354838709677,
+              "fp_saved": 42,
+              "fp_reduction": 0.32061068702290074
+            }
+          },
+          "clean": {
+            "seconds": 15.0,
+            "alerts": {
+              "missing": 3,
+              "extra": 1
+            },
+            "windows_s": [
+              [
+                10.0,
+                15.0
+              ],
+              [
+                195.0,
+                200.0
+              ],
+              [
+                245.0,
+                250.0
+              ]
+            ]
+          }
+        },
+        "ORIG-MIDI_03_7_8_13_Group__MID--AUDIO_18_R2_2013_wav--3": {
+          "classes": {
+            "missing": {
+              "tp": 14,
+              "fp": 56,
+              "fn": 12,
+              "precision": 0.2,
+              "recall": 0.5384615384615384,
+              "f1": 0.2916666666666667,
+              "tp_lost": 1,
+              "tp_retention": 0.9333333333333333,
+              "fp_saved": 11,
+              "fp_reduction": 0.16417910447761194
+            },
+            "extra": {
+              "tp": 34,
+              "fp": 30,
+              "fn": 5,
+              "precision": 0.53125,
+              "recall": 0.8717948717948718,
+              "f1": 0.6601941747572816,
+              "tp_lost": 4,
+              "tp_retention": 0.8947368421052632,
+              "fp_saved": 6,
+              "fp_reduction": 0.16666666666666666
+            }
+          },
+          "clean": {
+            "seconds": 95.0,
+            "alerts": {
+              "missing": 9,
+              "extra": 6
+            },
+            "windows_s": [
+              [
+                40.0,
+                45.0
+              ],
+              [
+                50.0,
+                55.0
+              ],
+              [
+                55.0,
+                60.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                70.0,
+                75.0
+              ],
+              [
+                80.0,
+                85.0
+              ],
+              [
+                110.0,
+                115.0
+              ],
+              [
+                135.0,
+                140.0
+              ],
+              [
+                145.0,
+                150.0
+              ],
+              [
+                150.0,
+                155.0
+              ],
+              [
+                155.0,
+                160.0
+              ],
+              [
+                180.0,
+                185.0
+              ],
+              [
+                235.0,
+                240.0
+              ],
+              [
+                240.0,
+                245.0
+              ],
+              [
+                245.0,
+                250.0
+              ],
+              [
+                250.0,
+                255.0
+              ],
+              [
+                255.0,
+                260.0
+              ],
+              [
+                260.0,
+                265.0
+              ],
+              [
+                265.0,
+                270.0
+              ]
+            ]
+          }
+        },
+        "ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_01_R1_2013_wav--3": {
+          "classes": {
+            "missing": {
+              "tp": 6,
+              "fp": 68,
+              "fn": 11,
+              "precision": 0.08108108108108109,
+              "recall": 0.35294117647058826,
+              "f1": 0.13186813186813187,
+              "tp_lost": 1,
+              "tp_retention": 0.8571428571428571,
+              "fp_saved": 35,
+              "fp_reduction": 0.33980582524271846
+            },
+            "extra": {
+              "tp": 42,
+              "fp": 33,
+              "fn": 1,
+              "precision": 0.56,
+              "recall": 0.9767441860465116,
+              "f1": 0.711864406779661,
+              "tp_lost": 1,
+              "tp_retention": 0.9767441860465116,
+              "fp_saved": 11,
+              "fp_reduction": 0.25
+            }
+          },
+          "clean": {
+            "seconds": 155.0,
+            "alerts": {
+              "missing": 21,
+              "extra": 13
+            },
+            "windows_s": [
+              [
+                0.0,
+                5.0
+              ],
+              [
+                5.0,
+                10.0
+              ],
+              [
+                15.0,
+                20.0
+              ],
+              [
+                20.0,
+                25.0
+              ],
+              [
+                30.0,
+                35.0
+              ],
+              [
+                35.0,
+                40.0
+              ],
+              [
+                45.0,
+                50.0
+              ],
+              [
+                55.0,
+                60.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                65.0,
+                70.0
+              ],
+              [
+                75.0,
+                80.0
+              ],
+              [
+                80.0,
+                85.0
+              ],
+              [
+                95.0,
+                100.0
+              ],
+              [
+                115.0,
+                120.0
+              ],
+              [
+                120.0,
+                125.0
+              ],
+              [
+                125.0,
+                130.0
+              ],
+              [
+                140.0,
+                145.0
+              ],
+              [
+                145.0,
+                150.0
+              ],
+              [
+                155.0,
+                160.0
+              ],
+              [
+                190.0,
+                195.0
+              ],
+              [
+                195.0,
+                200.0
+              ],
+              [
+                200.0,
+                205.0
+              ],
+              [
+                205.0,
+                210.0
+              ],
+              [
+                210.0,
+                215.0
+              ],
+              [
+                215.0,
+                220.0
+              ],
+              [
+                220.0,
+                225.0
+              ],
+              [
+                225.0,
+                230.0
+              ],
+              [
+                260.0,
+                265.0
+              ],
+              [
+                265.0,
+                270.0
+              ],
+              [
+                285.0,
+                290.0
+              ],
+              [
+                295.0,
+                300.0
+              ]
+            ]
+          }
+        }
+      },
+      "classes": {
+        "missing": {
+          "tp": 167,
+          "fp": 874,
+          "fn": 207,
+          "precision": 0.16042267050912584,
+          "recall": 0.446524064171123,
+          "f1": 0.23604240282685512,
+          "tp_lost": 20,
+          "tp_retention": 0.893048128342246,
+          "fp_saved": 336,
+          "fp_reduction": 0.27768595041322314
+        },
+        "extra": {
+          "tp": 514,
+          "fp": 364,
+          "fn": 89,
+          "precision": 0.5854214123006833,
+          "recall": 0.8524046434494196,
+          "f1": 0.6941255908170155,
+          "tp_lost": 36,
+          "tp_retention": 0.9345454545454546,
+          "fp_saved": 153,
+          "fp_reduction": 0.29593810444874274
+        }
+      },
+      "micro": {
+        "tp": 681,
+        "fp": 1238,
+        "fn": 296,
+        "precision": 0.35487232933819696,
+        "recall": 0.6970317297850563,
+        "f1": 0.4703038674033149,
+        "tp_lost": 56,
+        "tp_retention": 0.9240162822252375,
+        "fp_saved": 489,
+        "fp_reduction": 0.2831499710480602
+      },
+      "clean": {
+        "seconds": 435.0,
+        "alerts": {
+          "missing": 78,
+          "extra": 39
+        },
+        "total": 117,
+        "per_min": 16.137931034482758
+      },
+      "candidate_ranking": {
+        "missing": {
+          "candidates": 1397,
+          "positive": 187,
+          "average_precision": 0.23797787066580461
+        },
+        "extra": {
+          "candidates": 1067,
+          "positive": 550,
+          "average_precision": 0.8080472977377899
+        }
+      }
+    },
+    "previous_recalibrated": {
+      "works": 8,
+      "thresholds": {
+        "missing": 0.06,
+        "extra": 0.18
+      },
+      "per_work": {
+        "MIDI-Unprocessed_12_R3_2011_MID--AUDIO_R3-D4_02_Track02_wav": {
+          "classes": {
+            "missing": {
+              "tp": 26,
+              "fp": 84,
+              "fn": 24,
+              "precision": 0.23636363636363636,
+              "recall": 0.52,
+              "f1": 0.325,
+              "tp_lost": 1,
+              "tp_retention": 0.9629629629629629,
+              "fp_saved": 18,
+              "fp_reduction": 0.17647058823529413
+            },
+            "extra": {
+              "tp": 60,
+              "fp": 39,
+              "fn": 2,
+              "precision": 0.6060606060606061,
+              "recall": 0.967741935483871,
+              "f1": 0.7453416149068323,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 11,
+              "fp_reduction": 0.22
+            }
+          },
+          "clean": {
+            "seconds": 5.0,
+            "alerts": {
+              "missing": 2,
+              "extra": 1
+            },
+            "windows_s": [
+              [
+                100.0,
+                105.0
+              ]
+            ]
+          }
+        },
+        "MIDI-UNPROCESSED_01-03_R1_2014_MID--AUDIO_03_R1_2014_wav--2": {
+          "classes": {
+            "missing": {
+              "tp": 18,
+              "fp": 89,
+              "fn": 23,
+              "precision": 0.16822429906542055,
+              "recall": 0.43902439024390244,
+              "f1": 0.24324324324324326,
+              "tp_lost": 1,
+              "tp_retention": 0.9473684210526315,
+              "fp_saved": 0,
+              "fp_reduction": 0.0
+            },
+            "extra": {
+              "tp": 49,
+              "fp": 47,
+              "fn": 6,
+              "precision": 0.5104166666666666,
+              "recall": 0.8909090909090909,
+              "f1": 0.6490066225165563,
+              "tp_lost": 2,
+              "tp_retention": 0.9607843137254902,
+              "fp_saved": 14,
+              "fp_reduction": 0.22950819672131148
+            }
+          },
+          "clean": {
+            "seconds": 30.0,
+            "alerts": {
+              "missing": 12,
+              "extra": 7
+            },
+            "windows_s": [
+              [
+                10.0,
+                15.0
+              ],
+              [
+                50.0,
+                55.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                85.0,
+                90.0
+              ],
+              [
+                95.0,
+                100.0
+              ],
+              [
+                155.0,
+                160.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_SMF_16_R1_2004_01-08_ORIG_MID--AUDIO_16_R1_2004_04_Track04_wav": {
+          "classes": {
+            "missing": {
+              "tp": 18,
+              "fp": 200,
+              "fn": 25,
+              "precision": 0.08256880733944955,
+              "recall": 0.4186046511627907,
+              "f1": 0.13793103448275862,
+              "tp_lost": 2,
+              "tp_retention": 0.9,
+              "fp_saved": 63,
+              "fp_reduction": 0.23954372623574144
+            },
+            "extra": {
+              "tp": 52,
+              "fp": 30,
+              "fn": 22,
+              "precision": 0.6341463414634146,
+              "recall": 0.7027027027027027,
+              "f1": 0.6666666666666666,
+              "tp_lost": 5,
+              "tp_retention": 0.9122807017543859,
+              "fp_saved": 26,
+              "fp_reduction": 0.4642857142857143
+            }
+          },
+          "clean": {
+            "seconds": 40.0,
+            "alerts": {
+              "missing": 8,
+              "extra": 2
+            },
+            "windows_s": [
+              [
+                10.0,
+                15.0
+              ],
+              [
+                40.0,
+                45.0
+              ],
+              [
+                65.0,
+                70.0
+              ],
+              [
+                80.0,
+                85.0
+              ],
+              [
+                85.0,
+                90.0
+              ],
+              [
+                90.0,
+                95.0
+              ],
+              [
+                120.0,
+                125.0
+              ],
+              [
+                135.0,
+                140.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_14_R1_2011_MID--AUDIO_R1-D6_02_Track02_wav": {
+          "classes": {
+            "missing": {
+              "tp": 28,
+              "fp": 120,
+              "fn": 27,
+              "precision": 0.1891891891891892,
+              "recall": 0.509090909090909,
+              "f1": 0.27586206896551724,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 1,
+              "fp_reduction": 0.008264462809917356
+            },
+            "extra": {
+              "tp": 90,
+              "fp": 57,
+              "fn": 16,
+              "precision": 0.6122448979591837,
+              "recall": 0.8490566037735849,
+              "f1": 0.7114624505928854,
+              "tp_lost": 8,
+              "tp_retention": 0.9183673469387755,
+              "fp_saved": 12,
+              "fp_reduction": 0.17391304347826086
+            }
+          },
+          "clean": {
+            "seconds": 25.0,
+            "alerts": {
+              "missing": 7,
+              "extra": 3
+            },
+            "windows_s": [
+              [
+                80.0,
+                85.0
+              ],
+              [
+                90.0,
+                95.0
+              ],
+              [
+                95.0,
+                100.0
+              ],
+              [
+                205.0,
+                210.0
+              ],
+              [
+                225.0,
+                230.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_Recital17-19_MID--AUDIO_19_R1_2018_wav--5": {
+          "classes": {
+            "missing": {
+              "tp": 23,
+              "fp": 158,
+              "fn": 17,
+              "precision": 0.1270718232044199,
+              "recall": 0.575,
+              "f1": 0.2081447963800905,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 35,
+              "fp_reduction": 0.18134715025906736
+            },
+            "extra": {
+              "tp": 46,
+              "fp": 57,
+              "fn": 7,
+              "precision": 0.44660194174757284,
+              "recall": 0.8679245283018868,
+              "f1": 0.5897435897435898,
+              "tp_lost": 2,
+              "tp_retention": 0.9583333333333334,
+              "fp_saved": 13,
+              "fp_reduction": 0.18571428571428572
+            }
+          },
+          "clean": {
+            "seconds": 70.0,
+            "alerts": {
+              "missing": 19,
+              "extra": 9
+            },
+            "windows_s": [
+              [
+                0.0,
+                5.0
+              ],
+              [
+                5.0,
+                10.0
+              ],
+              [
+                30.0,
+                35.0
+              ],
+              [
+                35.0,
+                40.0
+              ],
+              [
+                45.0,
+                50.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                90.0,
+                95.0
+              ],
+              [
+                100.0,
+                105.0
+              ],
+              [
+                115.0,
+                120.0
+              ],
+              [
+                195.0,
+                200.0
+              ],
+              [
+                200.0,
+                205.0
+              ],
+              [
+                205.0,
+                210.0
+              ],
+              [
+                210.0,
+                215.0
+              ],
+              [
+                215.0,
+                220.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_02_R2_2011_MID--AUDIO_R2-D1_03_Track03_wav": {
+          "classes": {
+            "missing": {
+              "tp": 45,
+              "fp": 220,
+              "fn": 57,
+              "precision": 0.16981132075471697,
+              "recall": 0.4411764705882353,
+              "f1": 0.2452316076294278,
+              "tp_lost": 3,
+              "tp_retention": 0.9375,
+              "fp_saved": 52,
+              "fp_reduction": 0.19117647058823528
+            },
+            "extra": {
+              "tp": 150,
+              "fp": 99,
+              "fn": 21,
+              "precision": 0.6024096385542169,
+              "recall": 0.8771929824561403,
+              "f1": 0.7142857142857143,
+              "tp_lost": 5,
+              "tp_retention": 0.967741935483871,
+              "fp_saved": 32,
+              "fp_reduction": 0.24427480916030533
+            }
+          },
+          "clean": {
+            "seconds": 15.0,
+            "alerts": {
+              "missing": 3,
+              "extra": 2
+            },
+            "windows_s": [
+              [
+                10.0,
+                15.0
+              ],
+              [
+                195.0,
+                200.0
+              ],
+              [
+                245.0,
+                250.0
+              ]
+            ]
+          }
+        },
+        "ORIG-MIDI_03_7_8_13_Group__MID--AUDIO_18_R2_2013_wav--3": {
+          "classes": {
+            "missing": {
+              "tp": 15,
+              "fp": 60,
+              "fn": 11,
+              "precision": 0.2,
+              "recall": 0.5769230769230769,
+              "f1": 0.297029702970297,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 7,
+              "fp_reduction": 0.1044776119402985
+            },
+            "extra": {
+              "tp": 36,
+              "fp": 32,
+              "fn": 3,
+              "precision": 0.5294117647058824,
+              "recall": 0.9230769230769231,
+              "f1": 0.6728971962616822,
+              "tp_lost": 2,
+              "tp_retention": 0.9473684210526315,
+              "fp_saved": 4,
+              "fp_reduction": 0.1111111111111111
+            }
+          },
+          "clean": {
+            "seconds": 95.0,
+            "alerts": {
+              "missing": 10,
+              "extra": 6
+            },
+            "windows_s": [
+              [
+                40.0,
+                45.0
+              ],
+              [
+                50.0,
+                55.0
+              ],
+              [
+                55.0,
+                60.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                70.0,
+                75.0
+              ],
+              [
+                80.0,
+                85.0
+              ],
+              [
+                110.0,
+                115.0
+              ],
+              [
+                135.0,
+                140.0
+              ],
+              [
+                145.0,
+                150.0
+              ],
+              [
+                150.0,
+                155.0
+              ],
+              [
+                155.0,
+                160.0
+              ],
+              [
+                180.0,
+                185.0
+              ],
+              [
+                235.0,
+                240.0
+              ],
+              [
+                240.0,
+                245.0
+              ],
+              [
+                245.0,
+                250.0
+              ],
+              [
+                250.0,
+                255.0
+              ],
+              [
+                255.0,
+                260.0
+              ],
+              [
+                260.0,
+                265.0
+              ],
+              [
+                265.0,
+                270.0
+              ]
+            ]
+          }
+        },
+        "ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_01_R1_2013_wav--3": {
+          "classes": {
+            "missing": {
+              "tp": 7,
+              "fp": 88,
+              "fn": 10,
+              "precision": 0.07368421052631578,
+              "recall": 0.4117647058823529,
+              "f1": 0.125,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 15,
+              "fp_reduction": 0.14563106796116504
+            },
+            "extra": {
+              "tp": 42,
+              "fp": 38,
+              "fn": 1,
+              "precision": 0.525,
+              "recall": 0.9767441860465116,
+              "f1": 0.6829268292682927,
+              "tp_lost": 1,
+              "tp_retention": 0.9767441860465116,
+              "fp_saved": 6,
+              "fp_reduction": 0.13636363636363635
+            }
+          },
+          "clean": {
+            "seconds": 155.0,
+            "alerts": {
+              "missing": 31,
+              "extra": 14
+            },
+            "windows_s": [
+              [
+                0.0,
+                5.0
+              ],
+              [
+                5.0,
+                10.0
+              ],
+              [
+                15.0,
+                20.0
+              ],
+              [
+                20.0,
+                25.0
+              ],
+              [
+                30.0,
+                35.0
+              ],
+              [
+                35.0,
+                40.0
+              ],
+              [
+                45.0,
+                50.0
+              ],
+              [
+                55.0,
+                60.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                65.0,
+                70.0
+              ],
+              [
+                75.0,
+                80.0
+              ],
+              [
+                80.0,
+                85.0
+              ],
+              [
+                95.0,
+                100.0
+              ],
+              [
+                115.0,
+                120.0
+              ],
+              [
+                120.0,
+                125.0
+              ],
+              [
+                125.0,
+                130.0
+              ],
+              [
+                140.0,
+                145.0
+              ],
+              [
+                145.0,
+                150.0
+              ],
+              [
+                155.0,
+                160.0
+              ],
+              [
+                190.0,
+                195.0
+              ],
+              [
+                195.0,
+                200.0
+              ],
+              [
+                200.0,
+                205.0
+              ],
+              [
+                205.0,
+                210.0
+              ],
+              [
+                210.0,
+                215.0
+              ],
+              [
+                215.0,
+                220.0
+              ],
+              [
+                220.0,
+                225.0
+              ],
+              [
+                225.0,
+                230.0
+              ],
+              [
+                260.0,
+                265.0
+              ],
+              [
+                265.0,
+                270.0
+              ],
+              [
+                285.0,
+                290.0
+              ],
+              [
+                295.0,
+                300.0
+              ]
+            ]
+          }
+        }
+      },
+      "classes": {
+        "missing": {
+          "tp": 180,
+          "fp": 1019,
+          "fn": 194,
+          "precision": 0.1501251042535446,
+          "recall": 0.48128342245989303,
+          "f1": 0.22886204704386523,
+          "tp_lost": 7,
+          "tp_retention": 0.9625668449197861,
+          "fp_saved": 191,
+          "fp_reduction": 0.1578512396694215
+        },
+        "extra": {
+          "tp": 525,
+          "fp": 399,
+          "fn": 78,
+          "precision": 0.5681818181818182,
+          "recall": 0.8706467661691543,
+          "f1": 0.68762278978389,
+          "tp_lost": 25,
+          "tp_retention": 0.9545454545454546,
+          "fp_saved": 118,
+          "fp_reduction": 0.22823984526112184
+        }
+      },
+      "micro": {
+        "tp": 705,
+        "fp": 1418,
+        "fn": 272,
+        "precision": 0.33207724917569476,
+        "recall": 0.721596724667349,
+        "f1": 0.45483870967741935,
+        "tp_lost": 32,
+        "tp_retention": 0.9565807327001357,
+        "fp_saved": 309,
+        "fp_reduction": 0.1789229878401853
+      },
+      "clean": {
+        "seconds": 435.0,
+        "alerts": {
+          "missing": 92,
+          "extra": 44
+        },
+        "total": 136,
+        "per_min": 18.75862068965517
+      },
+      "candidate_ranking": {
+        "missing": {
+          "candidates": 1397,
+          "positive": 187,
+          "average_precision": 0.23797787066580461
+        },
+        "extra": {
+          "candidates": 1067,
+          "positive": 550,
+          "average_precision": 0.8080472977377899
+        }
+      }
+    },
+    "metadata": {
+      "works": 8,
+      "thresholds": {
+        "missing": 0.23,
+        "extra": 0.16
+      },
+      "per_work": {
+        "MIDI-Unprocessed_12_R3_2011_MID--AUDIO_R3-D4_02_Track02_wav": {
+          "classes": {
+            "missing": {
+              "tp": 25,
+              "fp": 83,
+              "fn": 25,
+              "precision": 0.23148148148148148,
+              "recall": 0.5,
+              "f1": 0.31645569620253167,
+              "tp_lost": 2,
+              "tp_retention": 0.9259259259259259,
+              "fp_saved": 19,
+              "fp_reduction": 0.18627450980392157
+            },
+            "extra": {
+              "tp": 60,
+              "fp": 32,
+              "fn": 2,
+              "precision": 0.6521739130434783,
+              "recall": 0.967741935483871,
+              "f1": 0.7792207792207793,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 18,
+              "fp_reduction": 0.36
+            }
+          },
+          "clean": {
+            "seconds": 5.0,
+            "alerts": {
+              "missing": 2,
+              "extra": 1
+            },
+            "windows_s": [
+              [
+                100.0,
+                105.0
+              ]
+            ]
+          }
+        },
+        "MIDI-UNPROCESSED_01-03_R1_2014_MID--AUDIO_03_R1_2014_wav--2": {
+          "classes": {
+            "missing": {
+              "tp": 19,
+              "fp": 89,
+              "fn": 22,
+              "precision": 0.17592592592592593,
+              "recall": 0.4634146341463415,
+              "f1": 0.2550335570469799,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 0,
+              "fp_reduction": 0.0
+            },
+            "extra": {
+              "tp": 50,
+              "fp": 50,
+              "fn": 5,
+              "precision": 0.5,
+              "recall": 0.9090909090909091,
+              "f1": 0.6451612903225806,
+              "tp_lost": 1,
+              "tp_retention": 0.9803921568627451,
+              "fp_saved": 11,
+              "fp_reduction": 0.18032786885245902
+            }
+          },
+          "clean": {
+            "seconds": 30.0,
+            "alerts": {
+              "missing": 12,
+              "extra": 6
+            },
+            "windows_s": [
+              [
+                10.0,
+                15.0
+              ],
+              [
+                50.0,
+                55.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                85.0,
+                90.0
+              ],
+              [
+                95.0,
+                100.0
+              ],
+              [
+                155.0,
+                160.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_SMF_16_R1_2004_01-08_ORIG_MID--AUDIO_16_R1_2004_04_Track04_wav": {
+          "classes": {
+            "missing": {
+              "tp": 19,
+              "fp": 192,
+              "fn": 24,
+              "precision": 0.09004739336492891,
+              "recall": 0.4418604651162791,
+              "f1": 0.14960629921259844,
+              "tp_lost": 1,
+              "tp_retention": 0.95,
+              "fp_saved": 71,
+              "fp_reduction": 0.26996197718631176
+            },
+            "extra": {
+              "tp": 56,
+              "fp": 38,
+              "fn": 18,
+              "precision": 0.5957446808510638,
+              "recall": 0.7567567567567568,
+              "f1": 0.6666666666666666,
+              "tp_lost": 1,
+              "tp_retention": 0.9824561403508771,
+              "fp_saved": 18,
+              "fp_reduction": 0.32142857142857145
+            }
+          },
+          "clean": {
+            "seconds": 40.0,
+            "alerts": {
+              "missing": 8,
+              "extra": 3
+            },
+            "windows_s": [
+              [
+                10.0,
+                15.0
+              ],
+              [
+                40.0,
+                45.0
+              ],
+              [
+                65.0,
+                70.0
+              ],
+              [
+                80.0,
+                85.0
+              ],
+              [
+                85.0,
+                90.0
+              ],
+              [
+                90.0,
+                95.0
+              ],
+              [
+                120.0,
+                125.0
+              ],
+              [
+                135.0,
+                140.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_14_R1_2011_MID--AUDIO_R1-D6_02_Track02_wav": {
+          "classes": {
+            "missing": {
+              "tp": 28,
+              "fp": 116,
+              "fn": 27,
+              "precision": 0.19444444444444445,
+              "recall": 0.509090909090909,
+              "f1": 0.2814070351758794,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 5,
+              "fp_reduction": 0.04132231404958678
+            },
+            "extra": {
+              "tp": 89,
+              "fp": 52,
+              "fn": 17,
+              "precision": 0.6312056737588653,
+              "recall": 0.839622641509434,
+              "f1": 0.7206477732793523,
+              "tp_lost": 9,
+              "tp_retention": 0.9081632653061225,
+              "fp_saved": 17,
+              "fp_reduction": 0.2463768115942029
+            }
+          },
+          "clean": {
+            "seconds": 25.0,
+            "alerts": {
+              "missing": 6,
+              "extra": 3
+            },
+            "windows_s": [
+              [
+                80.0,
+                85.0
+              ],
+              [
+                90.0,
+                95.0
+              ],
+              [
+                95.0,
+                100.0
+              ],
+              [
+                205.0,
+                210.0
+              ],
+              [
+                225.0,
+                230.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_Recital17-19_MID--AUDIO_19_R1_2018_wav--5": {
+          "classes": {
+            "missing": {
+              "tp": 23,
+              "fp": 147,
+              "fn": 17,
+              "precision": 0.13529411764705881,
+              "recall": 0.575,
+              "f1": 0.21904761904761905,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 46,
+              "fp_reduction": 0.23834196891191708
+            },
+            "extra": {
+              "tp": 47,
+              "fp": 52,
+              "fn": 6,
+              "precision": 0.47474747474747475,
+              "recall": 0.8867924528301887,
+              "f1": 0.618421052631579,
+              "tp_lost": 1,
+              "tp_retention": 0.9791666666666666,
+              "fp_saved": 18,
+              "fp_reduction": 0.2571428571428571
+            }
+          },
+          "clean": {
+            "seconds": 70.0,
+            "alerts": {
+              "missing": 19,
+              "extra": 7
+            },
+            "windows_s": [
+              [
+                0.0,
+                5.0
+              ],
+              [
+                5.0,
+                10.0
+              ],
+              [
+                30.0,
+                35.0
+              ],
+              [
+                35.0,
+                40.0
+              ],
+              [
+                45.0,
+                50.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                90.0,
+                95.0
+              ],
+              [
+                100.0,
+                105.0
+              ],
+              [
+                115.0,
+                120.0
+              ],
+              [
+                195.0,
+                200.0
+              ],
+              [
+                200.0,
+                205.0
+              ],
+              [
+                205.0,
+                210.0
+              ],
+              [
+                210.0,
+                215.0
+              ],
+              [
+                215.0,
+                220.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_02_R2_2011_MID--AUDIO_R2-D1_03_Track03_wav": {
+          "classes": {
+            "missing": {
+              "tp": 46,
+              "fp": 226,
+              "fn": 56,
+              "precision": 0.16911764705882354,
+              "recall": 0.45098039215686275,
+              "f1": 0.24598930481283424,
+              "tp_lost": 2,
+              "tp_retention": 0.9583333333333334,
+              "fp_saved": 46,
+              "fp_reduction": 0.16911764705882354
+            },
+            "extra": {
+              "tp": 154,
+              "fp": 99,
+              "fn": 17,
+              "precision": 0.6086956521739131,
+              "recall": 0.9005847953216374,
+              "f1": 0.7264150943396226,
+              "tp_lost": 1,
+              "tp_retention": 0.9935483870967742,
+              "fp_saved": 32,
+              "fp_reduction": 0.24427480916030533
+            }
+          },
+          "clean": {
+            "seconds": 15.0,
+            "alerts": {
+              "missing": 3,
+              "extra": 2
+            },
+            "windows_s": [
+              [
+                10.0,
+                15.0
+              ],
+              [
+                195.0,
+                200.0
+              ],
+              [
+                245.0,
+                250.0
+              ]
+            ]
+          }
+        },
+        "ORIG-MIDI_03_7_8_13_Group__MID--AUDIO_18_R2_2013_wav--3": {
+          "classes": {
+            "missing": {
+              "tp": 14,
+              "fp": 55,
+              "fn": 12,
+              "precision": 0.2028985507246377,
+              "recall": 0.5384615384615384,
+              "f1": 0.29473684210526313,
+              "tp_lost": 1,
+              "tp_retention": 0.9333333333333333,
+              "fp_saved": 12,
+              "fp_reduction": 0.1791044776119403
+            },
+            "extra": {
+              "tp": 37,
+              "fp": 27,
+              "fn": 2,
+              "precision": 0.578125,
+              "recall": 0.9487179487179487,
+              "f1": 0.7184466019417476,
+              "tp_lost": 1,
+              "tp_retention": 0.9736842105263158,
+              "fp_saved": 9,
+              "fp_reduction": 0.25
+            }
+          },
+          "clean": {
+            "seconds": 95.0,
+            "alerts": {
+              "missing": 9,
+              "extra": 3
+            },
+            "windows_s": [
+              [
+                40.0,
+                45.0
+              ],
+              [
+                50.0,
+                55.0
+              ],
+              [
+                55.0,
+                60.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                70.0,
+                75.0
+              ],
+              [
+                80.0,
+                85.0
+              ],
+              [
+                110.0,
+                115.0
+              ],
+              [
+                135.0,
+                140.0
+              ],
+              [
+                145.0,
+                150.0
+              ],
+              [
+                150.0,
+                155.0
+              ],
+              [
+                155.0,
+                160.0
+              ],
+              [
+                180.0,
+                185.0
+              ],
+              [
+                235.0,
+                240.0
+              ],
+              [
+                240.0,
+                245.0
+              ],
+              [
+                245.0,
+                250.0
+              ],
+              [
+                250.0,
+                255.0
+              ],
+              [
+                255.0,
+                260.0
+              ],
+              [
+                260.0,
+                265.0
+              ],
+              [
+                265.0,
+                270.0
+              ]
+            ]
+          }
+        },
+        "ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_01_R1_2013_wav--3": {
+          "classes": {
+            "missing": {
+              "tp": 7,
+              "fp": 73,
+              "fn": 10,
+              "precision": 0.0875,
+              "recall": 0.4117647058823529,
+              "f1": 0.14432989690721648,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 30,
+              "fp_reduction": 0.2912621359223301
+            },
+            "extra": {
+              "tp": 42,
+              "fp": 31,
+              "fn": 1,
+              "precision": 0.5753424657534246,
+              "recall": 0.9767441860465116,
+              "f1": 0.7241379310344828,
+              "tp_lost": 1,
+              "tp_retention": 0.9767441860465116,
+              "fp_saved": 13,
+              "fp_reduction": 0.29545454545454547
+            }
+          },
+          "clean": {
+            "seconds": 155.0,
+            "alerts": {
+              "missing": 20,
+              "extra": 12
+            },
+            "windows_s": [
+              [
+                0.0,
+                5.0
+              ],
+              [
+                5.0,
+                10.0
+              ],
+              [
+                15.0,
+                20.0
+              ],
+              [
+                20.0,
+                25.0
+              ],
+              [
+                30.0,
+                35.0
+              ],
+              [
+                35.0,
+                40.0
+              ],
+              [
+                45.0,
+                50.0
+              ],
+              [
+                55.0,
+                60.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                65.0,
+                70.0
+              ],
+              [
+                75.0,
+                80.0
+              ],
+              [
+                80.0,
+                85.0
+              ],
+              [
+                95.0,
+                100.0
+              ],
+              [
+                115.0,
+                120.0
+              ],
+              [
+                120.0,
+                125.0
+              ],
+              [
+                125.0,
+                130.0
+              ],
+              [
+                140.0,
+                145.0
+              ],
+              [
+                145.0,
+                150.0
+              ],
+              [
+                155.0,
+                160.0
+              ],
+              [
+                190.0,
+                195.0
+              ],
+              [
+                195.0,
+                200.0
+              ],
+              [
+                200.0,
+                205.0
+              ],
+              [
+                205.0,
+                210.0
+              ],
+              [
+                210.0,
+                215.0
+              ],
+              [
+                215.0,
+                220.0
+              ],
+              [
+                220.0,
+                225.0
+              ],
+              [
+                225.0,
+                230.0
+              ],
+              [
+                260.0,
+                265.0
+              ],
+              [
+                265.0,
+                270.0
+              ],
+              [
+                285.0,
+                290.0
+              ],
+              [
+                295.0,
+                300.0
+              ]
+            ]
+          }
+        }
+      },
+      "classes": {
+        "missing": {
+          "tp": 181,
+          "fp": 981,
+          "fn": 193,
+          "precision": 0.15576592082616178,
+          "recall": 0.4839572192513369,
+          "f1": 0.23567708333333334,
+          "tp_lost": 6,
+          "tp_retention": 0.9679144385026738,
+          "fp_saved": 229,
+          "fp_reduction": 0.18925619834710744
+        },
+        "extra": {
+          "tp": 535,
+          "fp": 381,
+          "fn": 68,
+          "precision": 0.584061135371179,
+          "recall": 0.8872305140961857,
+          "f1": 0.7044107965766951,
+          "tp_lost": 15,
+          "tp_retention": 0.9727272727272728,
+          "fp_saved": 136,
+          "fp_reduction": 0.26305609284332687
+        }
+      },
+      "micro": {
+        "tp": 716,
+        "fp": 1362,
+        "fn": 261,
+        "precision": 0.34456207892204044,
+        "recall": 0.7328556806550666,
+        "f1": 0.46873977086743046,
+        "tp_lost": 21,
+        "tp_retention": 0.9715061058344641,
+        "fp_saved": 365,
+        "fp_reduction": 0.21134916039374638
+      },
+      "clean": {
+        "seconds": 435.0,
+        "alerts": {
+          "missing": 79,
+          "extra": 37
+        },
+        "total": 116,
+        "per_min": 16.0
+      },
+      "candidate_ranking": {
+        "missing": {
+          "candidates": 1397,
+          "positive": 187,
+          "average_precision": 0.19019583298070186
+        },
+        "extra": {
+          "candidates": 1067,
+          "positive": 550,
+          "average_precision": 0.8045730150183623
+        }
+      }
+    },
+    "metadata_audio": {
+      "works": 8,
+      "thresholds": {
+        "missing": 0.2,
+        "extra": 0.16
+      },
+      "per_work": {
+        "MIDI-Unprocessed_12_R3_2011_MID--AUDIO_R3-D4_02_Track02_wav": {
+          "classes": {
+            "missing": {
+              "tp": 25,
+              "fp": 76,
+              "fn": 25,
+              "precision": 0.24752475247524752,
+              "recall": 0.5,
+              "f1": 0.33112582781456956,
+              "tp_lost": 2,
+              "tp_retention": 0.9259259259259259,
+              "fp_saved": 26,
+              "fp_reduction": 0.2549019607843137
+            },
+            "extra": {
+              "tp": 60,
+              "fp": 25,
+              "fn": 2,
+              "precision": 0.7058823529411765,
+              "recall": 0.967741935483871,
+              "f1": 0.8163265306122449,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 25,
+              "fp_reduction": 0.5
+            }
+          },
+          "clean": {
+            "seconds": 5.0,
+            "alerts": {
+              "missing": 1,
+              "extra": 0
+            },
+            "windows_s": [
+              [
+                100.0,
+                105.0
+              ]
+            ]
+          }
+        },
+        "MIDI-UNPROCESSED_01-03_R1_2014_MID--AUDIO_03_R1_2014_wav--2": {
+          "classes": {
+            "missing": {
+              "tp": 19,
+              "fp": 85,
+              "fn": 22,
+              "precision": 0.18269230769230768,
+              "recall": 0.4634146341463415,
+              "f1": 0.2620689655172414,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 4,
+              "fp_reduction": 0.0449438202247191
+            },
+            "extra": {
+              "tp": 49,
+              "fp": 38,
+              "fn": 6,
+              "precision": 0.5632183908045977,
+              "recall": 0.8909090909090909,
+              "f1": 0.6901408450704225,
+              "tp_lost": 2,
+              "tp_retention": 0.9607843137254902,
+              "fp_saved": 23,
+              "fp_reduction": 0.3770491803278688
+            }
+          },
+          "clean": {
+            "seconds": 30.0,
+            "alerts": {
+              "missing": 12,
+              "extra": 4
+            },
+            "windows_s": [
+              [
+                10.0,
+                15.0
+              ],
+              [
+                50.0,
+                55.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                85.0,
+                90.0
+              ],
+              [
+                95.0,
+                100.0
+              ],
+              [
+                155.0,
+                160.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_SMF_16_R1_2004_01-08_ORIG_MID--AUDIO_16_R1_2004_04_Track04_wav": {
+          "classes": {
+            "missing": {
+              "tp": 19,
+              "fp": 220,
+              "fn": 24,
+              "precision": 0.0794979079497908,
+              "recall": 0.4418604651162791,
+              "f1": 0.1347517730496454,
+              "tp_lost": 1,
+              "tp_retention": 0.95,
+              "fp_saved": 43,
+              "fp_reduction": 0.1634980988593156
+            },
+            "extra": {
+              "tp": 56,
+              "fp": 37,
+              "fn": 18,
+              "precision": 0.6021505376344086,
+              "recall": 0.7567567567567568,
+              "f1": 0.6706586826347305,
+              "tp_lost": 1,
+              "tp_retention": 0.9824561403508771,
+              "fp_saved": 19,
+              "fp_reduction": 0.3392857142857143
+            }
+          },
+          "clean": {
+            "seconds": 40.0,
+            "alerts": {
+              "missing": 7,
+              "extra": 3
+            },
+            "windows_s": [
+              [
+                10.0,
+                15.0
+              ],
+              [
+                40.0,
+                45.0
+              ],
+              [
+                65.0,
+                70.0
+              ],
+              [
+                80.0,
+                85.0
+              ],
+              [
+                85.0,
+                90.0
+              ],
+              [
+                90.0,
+                95.0
+              ],
+              [
+                120.0,
+                125.0
+              ],
+              [
+                135.0,
+                140.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_14_R1_2011_MID--AUDIO_R1-D6_02_Track02_wav": {
+          "classes": {
+            "missing": {
+              "tp": 28,
+              "fp": 116,
+              "fn": 27,
+              "precision": 0.19444444444444445,
+              "recall": 0.509090909090909,
+              "f1": 0.2814070351758794,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 5,
+              "fp_reduction": 0.04132231404958678
+            },
+            "extra": {
+              "tp": 89,
+              "fp": 43,
+              "fn": 17,
+              "precision": 0.6742424242424242,
+              "recall": 0.839622641509434,
+              "f1": 0.7478991596638656,
+              "tp_lost": 9,
+              "tp_retention": 0.9081632653061225,
+              "fp_saved": 26,
+              "fp_reduction": 0.37681159420289856
+            }
+          },
+          "clean": {
+            "seconds": 25.0,
+            "alerts": {
+              "missing": 6,
+              "extra": 2
+            },
+            "windows_s": [
+              [
+                80.0,
+                85.0
+              ],
+              [
+                90.0,
+                95.0
+              ],
+              [
+                95.0,
+                100.0
+              ],
+              [
+                205.0,
+                210.0
+              ],
+              [
+                225.0,
+                230.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_Recital17-19_MID--AUDIO_19_R1_2018_wav--5": {
+          "classes": {
+            "missing": {
+              "tp": 23,
+              "fp": 150,
+              "fn": 17,
+              "precision": 0.1329479768786127,
+              "recall": 0.575,
+              "f1": 0.215962441314554,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 43,
+              "fp_reduction": 0.22279792746113988
+            },
+            "extra": {
+              "tp": 45,
+              "fp": 40,
+              "fn": 8,
+              "precision": 0.5294117647058824,
+              "recall": 0.8490566037735849,
+              "f1": 0.6521739130434783,
+              "tp_lost": 3,
+              "tp_retention": 0.9375,
+              "fp_saved": 30,
+              "fp_reduction": 0.42857142857142855
+            }
+          },
+          "clean": {
+            "seconds": 70.0,
+            "alerts": {
+              "missing": 19,
+              "extra": 3
+            },
+            "windows_s": [
+              [
+                0.0,
+                5.0
+              ],
+              [
+                5.0,
+                10.0
+              ],
+              [
+                30.0,
+                35.0
+              ],
+              [
+                35.0,
+                40.0
+              ],
+              [
+                45.0,
+                50.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                90.0,
+                95.0
+              ],
+              [
+                100.0,
+                105.0
+              ],
+              [
+                115.0,
+                120.0
+              ],
+              [
+                195.0,
+                200.0
+              ],
+              [
+                200.0,
+                205.0
+              ],
+              [
+                205.0,
+                210.0
+              ],
+              [
+                210.0,
+                215.0
+              ],
+              [
+                215.0,
+                220.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_02_R2_2011_MID--AUDIO_R2-D1_03_Track03_wav": {
+          "classes": {
+            "missing": {
+              "tp": 45,
+              "fp": 226,
+              "fn": 57,
+              "precision": 0.16605166051660517,
+              "recall": 0.4411764705882353,
+              "f1": 0.24128686327077747,
+              "tp_lost": 3,
+              "tp_retention": 0.9375,
+              "fp_saved": 46,
+              "fp_reduction": 0.16911764705882354
+            },
+            "extra": {
+              "tp": 146,
+              "fp": 84,
+              "fn": 25,
+              "precision": 0.6347826086956522,
+              "recall": 0.8538011695906432,
+              "f1": 0.7281795511221946,
+              "tp_lost": 9,
+              "tp_retention": 0.9419354838709677,
+              "fp_saved": 47,
+              "fp_reduction": 0.35877862595419846
+            }
+          },
+          "clean": {
+            "seconds": 15.0,
+            "alerts": {
+              "missing": 3,
+              "extra": 1
+            },
+            "windows_s": [
+              [
+                10.0,
+                15.0
+              ],
+              [
+                195.0,
+                200.0
+              ],
+              [
+                245.0,
+                250.0
+              ]
+            ]
+          }
+        },
+        "ORIG-MIDI_03_7_8_13_Group__MID--AUDIO_18_R2_2013_wav--3": {
+          "classes": {
+            "missing": {
+              "tp": 14,
+              "fp": 58,
+              "fn": 12,
+              "precision": 0.19444444444444445,
+              "recall": 0.5384615384615384,
+              "f1": 0.2857142857142857,
+              "tp_lost": 1,
+              "tp_retention": 0.9333333333333333,
+              "fp_saved": 9,
+              "fp_reduction": 0.13432835820895522
+            },
+            "extra": {
+              "tp": 36,
+              "fp": 23,
+              "fn": 3,
+              "precision": 0.6101694915254238,
+              "recall": 0.9230769230769231,
+              "f1": 0.7346938775510204,
+              "tp_lost": 2,
+              "tp_retention": 0.9473684210526315,
+              "fp_saved": 13,
+              "fp_reduction": 0.3611111111111111
+            }
+          },
+          "clean": {
+            "seconds": 95.0,
+            "alerts": {
+              "missing": 10,
+              "extra": 3
+            },
+            "windows_s": [
+              [
+                40.0,
+                45.0
+              ],
+              [
+                50.0,
+                55.0
+              ],
+              [
+                55.0,
+                60.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                70.0,
+                75.0
+              ],
+              [
+                80.0,
+                85.0
+              ],
+              [
+                110.0,
+                115.0
+              ],
+              [
+                135.0,
+                140.0
+              ],
+              [
+                145.0,
+                150.0
+              ],
+              [
+                150.0,
+                155.0
+              ],
+              [
+                155.0,
+                160.0
+              ],
+              [
+                180.0,
+                185.0
+              ],
+              [
+                235.0,
+                240.0
+              ],
+              [
+                240.0,
+                245.0
+              ],
+              [
+                245.0,
+                250.0
+              ],
+              [
+                250.0,
+                255.0
+              ],
+              [
+                255.0,
+                260.0
+              ],
+              [
+                260.0,
+                265.0
+              ],
+              [
+                265.0,
+                270.0
+              ]
+            ]
+          }
+        },
+        "ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_01_R1_2013_wav--3": {
+          "classes": {
+            "missing": {
+              "tp": 7,
+              "fp": 80,
+              "fn": 10,
+              "precision": 0.08045977011494253,
+              "recall": 0.4117647058823529,
+              "f1": 0.1346153846153846,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 23,
+              "fp_reduction": 0.22330097087378642
+            },
+            "extra": {
+              "tp": 42,
+              "fp": 21,
+              "fn": 1,
+              "precision": 0.6666666666666666,
+              "recall": 0.9767441860465116,
+              "f1": 0.7924528301886793,
+              "tp_lost": 1,
+              "tp_retention": 0.9767441860465116,
+              "fp_saved": 23,
+              "fp_reduction": 0.5227272727272727
+            }
+          },
+          "clean": {
+            "seconds": 155.0,
+            "alerts": {
+              "missing": 25,
+              "extra": 7
+            },
+            "windows_s": [
+              [
+                0.0,
+                5.0
+              ],
+              [
+                5.0,
+                10.0
+              ],
+              [
+                15.0,
+                20.0
+              ],
+              [
+                20.0,
+                25.0
+              ],
+              [
+                30.0,
+                35.0
+              ],
+              [
+                35.0,
+                40.0
+              ],
+              [
+                45.0,
+                50.0
+              ],
+              [
+                55.0,
+                60.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                65.0,
+                70.0
+              ],
+              [
+                75.0,
+                80.0
+              ],
+              [
+                80.0,
+                85.0
+              ],
+              [
+                95.0,
+                100.0
+              ],
+              [
+                115.0,
+                120.0
+              ],
+              [
+                120.0,
+                125.0
+              ],
+              [
+                125.0,
+                130.0
+              ],
+              [
+                140.0,
+                145.0
+              ],
+              [
+                145.0,
+                150.0
+              ],
+              [
+                155.0,
+                160.0
+              ],
+              [
+                190.0,
+                195.0
+              ],
+              [
+                195.0,
+                200.0
+              ],
+              [
+                200.0,
+                205.0
+              ],
+              [
+                205.0,
+                210.0
+              ],
+              [
+                210.0,
+                215.0
+              ],
+              [
+                215.0,
+                220.0
+              ],
+              [
+                220.0,
+                225.0
+              ],
+              [
+                225.0,
+                230.0
+              ],
+              [
+                260.0,
+                265.0
+              ],
+              [
+                265.0,
+                270.0
+              ],
+              [
+                285.0,
+                290.0
+              ],
+              [
+                295.0,
+                300.0
+              ]
+            ]
+          }
+        }
+      },
+      "classes": {
+        "missing": {
+          "tp": 180,
+          "fp": 1011,
+          "fn": 194,
+          "precision": 0.15113350125944586,
+          "recall": 0.48128342245989303,
+          "f1": 0.23003194888178913,
+          "tp_lost": 7,
+          "tp_retention": 0.9625668449197861,
+          "fp_saved": 199,
+          "fp_reduction": 0.16446280991735537
+        },
+        "extra": {
+          "tp": 523,
+          "fp": 311,
+          "fn": 80,
+          "precision": 0.6270983213429256,
+          "recall": 0.867330016583748,
+          "f1": 0.7279053583855254,
+          "tp_lost": 27,
+          "tp_retention": 0.9509090909090909,
+          "fp_saved": 206,
+          "fp_reduction": 0.3984526112185687
+        }
+      },
+      "micro": {
+        "tp": 703,
+        "fp": 1322,
+        "fn": 274,
+        "precision": 0.3471604938271605,
+        "recall": 0.7195496417604913,
+        "f1": 0.46835443037974683,
+        "tp_lost": 34,
+        "tp_retention": 0.9538670284938942,
+        "fp_saved": 405,
+        "fp_reduction": 0.23451071221771858
+      },
+      "clean": {
+        "seconds": 435.0,
+        "alerts": {
+          "missing": 83,
+          "extra": 23
+        },
+        "total": 106,
+        "per_min": 14.620689655172415
+      },
+      "candidate_ranking": {
+        "missing": {
+          "candidates": 1397,
+          "positive": 187,
+          "average_precision": 0.21486793676114727
+        },
+        "extra": {
+          "candidates": 1067,
+          "positive": 550,
+          "average_precision": 0.8033156891507625
+        }
+      }
+    },
+    "metadata_score": {
+      "works": 8,
+      "thresholds": {
+        "missing": 0.18,
+        "extra": 0.13
+      },
+      "per_work": {
+        "MIDI-Unprocessed_12_R3_2011_MID--AUDIO_R3-D4_02_Track02_wav": {
+          "classes": {
+            "missing": {
+              "tp": 25,
+              "fp": 92,
+              "fn": 25,
+              "precision": 0.21367521367521367,
+              "recall": 0.5,
+              "f1": 0.2994011976047904,
+              "tp_lost": 2,
+              "tp_retention": 0.9259259259259259,
+              "fp_saved": 10,
+              "fp_reduction": 0.09803921568627451
+            },
+            "extra": {
+              "tp": 60,
+              "fp": 35,
+              "fn": 2,
+              "precision": 0.631578947368421,
+              "recall": 0.967741935483871,
+              "f1": 0.7643312101910829,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 15,
+              "fp_reduction": 0.3
+            }
+          },
+          "clean": {
+            "seconds": 5.0,
+            "alerts": {
+              "missing": 2,
+              "extra": 1
+            },
+            "windows_s": [
+              [
+                100.0,
+                105.0
+              ]
+            ]
+          }
+        },
+        "MIDI-UNPROCESSED_01-03_R1_2014_MID--AUDIO_03_R1_2014_wav--2": {
+          "classes": {
+            "missing": {
+              "tp": 19,
+              "fp": 89,
+              "fn": 22,
+              "precision": 0.17592592592592593,
+              "recall": 0.4634146341463415,
+              "f1": 0.2550335570469799,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 0,
+              "fp_reduction": 0.0
+            },
+            "extra": {
+              "tp": 50,
+              "fp": 46,
+              "fn": 5,
+              "precision": 0.5208333333333334,
+              "recall": 0.9090909090909091,
+              "f1": 0.6622516556291391,
+              "tp_lost": 1,
+              "tp_retention": 0.9803921568627451,
+              "fp_saved": 15,
+              "fp_reduction": 0.2459016393442623
+            }
+          },
+          "clean": {
+            "seconds": 30.0,
+            "alerts": {
+              "missing": 12,
+              "extra": 5
+            },
+            "windows_s": [
+              [
+                10.0,
+                15.0
+              ],
+              [
+                50.0,
+                55.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                85.0,
+                90.0
+              ],
+              [
+                95.0,
+                100.0
+              ],
+              [
+                155.0,
+                160.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_SMF_16_R1_2004_01-08_ORIG_MID--AUDIO_16_R1_2004_04_Track04_wav": {
+          "classes": {
+            "missing": {
+              "tp": 19,
+              "fp": 199,
+              "fn": 24,
+              "precision": 0.0871559633027523,
+              "recall": 0.4418604651162791,
+              "f1": 0.14559386973180077,
+              "tp_lost": 1,
+              "tp_retention": 0.95,
+              "fp_saved": 64,
+              "fp_reduction": 0.24334600760456274
+            },
+            "extra": {
+              "tp": 55,
+              "fp": 42,
+              "fn": 19,
+              "precision": 0.5670103092783505,
+              "recall": 0.7432432432432432,
+              "f1": 0.6432748538011696,
+              "tp_lost": 2,
+              "tp_retention": 0.9649122807017544,
+              "fp_saved": 14,
+              "fp_reduction": 0.25
+            }
+          },
+          "clean": {
+            "seconds": 40.0,
+            "alerts": {
+              "missing": 7,
+              "extra": 5
+            },
+            "windows_s": [
+              [
+                10.0,
+                15.0
+              ],
+              [
+                40.0,
+                45.0
+              ],
+              [
+                65.0,
+                70.0
+              ],
+              [
+                80.0,
+                85.0
+              ],
+              [
+                85.0,
+                90.0
+              ],
+              [
+                90.0,
+                95.0
+              ],
+              [
+                120.0,
+                125.0
+              ],
+              [
+                135.0,
+                140.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_14_R1_2011_MID--AUDIO_R1-D6_02_Track02_wav": {
+          "classes": {
+            "missing": {
+              "tp": 28,
+              "fp": 120,
+              "fn": 27,
+              "precision": 0.1891891891891892,
+              "recall": 0.509090909090909,
+              "f1": 0.27586206896551724,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 1,
+              "fp_reduction": 0.008264462809917356
+            },
+            "extra": {
+              "tp": 90,
+              "fp": 53,
+              "fn": 16,
+              "precision": 0.6293706293706294,
+              "recall": 0.8490566037735849,
+              "f1": 0.7228915662650602,
+              "tp_lost": 8,
+              "tp_retention": 0.9183673469387755,
+              "fp_saved": 16,
+              "fp_reduction": 0.2318840579710145
+            }
+          },
+          "clean": {
+            "seconds": 25.0,
+            "alerts": {
+              "missing": 6,
+              "extra": 4
+            },
+            "windows_s": [
+              [
+                80.0,
+                85.0
+              ],
+              [
+                90.0,
+                95.0
+              ],
+              [
+                95.0,
+                100.0
+              ],
+              [
+                205.0,
+                210.0
+              ],
+              [
+                225.0,
+                230.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_Recital17-19_MID--AUDIO_19_R1_2018_wav--5": {
+          "classes": {
+            "missing": {
+              "tp": 23,
+              "fp": 139,
+              "fn": 17,
+              "precision": 0.1419753086419753,
+              "recall": 0.575,
+              "f1": 0.22772277227722773,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 54,
+              "fp_reduction": 0.27979274611398963
+            },
+            "extra": {
+              "tp": 47,
+              "fp": 52,
+              "fn": 6,
+              "precision": 0.47474747474747475,
+              "recall": 0.8867924528301887,
+              "f1": 0.618421052631579,
+              "tp_lost": 1,
+              "tp_retention": 0.9791666666666666,
+              "fp_saved": 18,
+              "fp_reduction": 0.2571428571428571
+            }
+          },
+          "clean": {
+            "seconds": 70.0,
+            "alerts": {
+              "missing": 19,
+              "extra": 6
+            },
+            "windows_s": [
+              [
+                0.0,
+                5.0
+              ],
+              [
+                5.0,
+                10.0
+              ],
+              [
+                30.0,
+                35.0
+              ],
+              [
+                35.0,
+                40.0
+              ],
+              [
+                45.0,
+                50.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                90.0,
+                95.0
+              ],
+              [
+                100.0,
+                105.0
+              ],
+              [
+                115.0,
+                120.0
+              ],
+              [
+                195.0,
+                200.0
+              ],
+              [
+                200.0,
+                205.0
+              ],
+              [
+                205.0,
+                210.0
+              ],
+              [
+                210.0,
+                215.0
+              ],
+              [
+                215.0,
+                220.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_02_R2_2011_MID--AUDIO_R2-D1_03_Track03_wav": {
+          "classes": {
+            "missing": {
+              "tp": 46,
+              "fp": 246,
+              "fn": 56,
+              "precision": 0.15753424657534246,
+              "recall": 0.45098039215686275,
+              "f1": 0.233502538071066,
+              "tp_lost": 2,
+              "tp_retention": 0.9583333333333334,
+              "fp_saved": 26,
+              "fp_reduction": 0.09558823529411764
+            },
+            "extra": {
+              "tp": 152,
+              "fp": 104,
+              "fn": 19,
+              "precision": 0.59375,
+              "recall": 0.8888888888888888,
+              "f1": 0.711943793911007,
+              "tp_lost": 3,
+              "tp_retention": 0.9806451612903225,
+              "fp_saved": 27,
+              "fp_reduction": 0.20610687022900764
+            }
+          },
+          "clean": {
+            "seconds": 15.0,
+            "alerts": {
+              "missing": 3,
+              "extra": 2
+            },
+            "windows_s": [
+              [
+                10.0,
+                15.0
+              ],
+              [
+                195.0,
+                200.0
+              ],
+              [
+                245.0,
+                250.0
+              ]
+            ]
+          }
+        },
+        "ORIG-MIDI_03_7_8_13_Group__MID--AUDIO_18_R2_2013_wav--3": {
+          "classes": {
+            "missing": {
+              "tp": 14,
+              "fp": 59,
+              "fn": 12,
+              "precision": 0.1917808219178082,
+              "recall": 0.5384615384615384,
+              "f1": 0.2828282828282828,
+              "tp_lost": 1,
+              "tp_retention": 0.9333333333333333,
+              "fp_saved": 8,
+              "fp_reduction": 0.11940298507462686
+            },
+            "extra": {
+              "tp": 38,
+              "fp": 29,
+              "fn": 1,
+              "precision": 0.5671641791044776,
+              "recall": 0.9743589743589743,
+              "f1": 0.7169811320754716,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 7,
+              "fp_reduction": 0.19444444444444445
+            }
+          },
+          "clean": {
+            "seconds": 95.0,
+            "alerts": {
+              "missing": 9,
+              "extra": 4
+            },
+            "windows_s": [
+              [
+                40.0,
+                45.0
+              ],
+              [
+                50.0,
+                55.0
+              ],
+              [
+                55.0,
+                60.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                70.0,
+                75.0
+              ],
+              [
+                80.0,
+                85.0
+              ],
+              [
+                110.0,
+                115.0
+              ],
+              [
+                135.0,
+                140.0
+              ],
+              [
+                145.0,
+                150.0
+              ],
+              [
+                150.0,
+                155.0
+              ],
+              [
+                155.0,
+                160.0
+              ],
+              [
+                180.0,
+                185.0
+              ],
+              [
+                235.0,
+                240.0
+              ],
+              [
+                240.0,
+                245.0
+              ],
+              [
+                245.0,
+                250.0
+              ],
+              [
+                250.0,
+                255.0
+              ],
+              [
+                255.0,
+                260.0
+              ],
+              [
+                260.0,
+                265.0
+              ],
+              [
+                265.0,
+                270.0
+              ]
+            ]
+          }
+        },
+        "ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_01_R1_2013_wav--3": {
+          "classes": {
+            "missing": {
+              "tp": 7,
+              "fp": 85,
+              "fn": 10,
+              "precision": 0.07608695652173914,
+              "recall": 0.4117647058823529,
+              "f1": 0.12844036697247707,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 18,
+              "fp_reduction": 0.17475728155339806
+            },
+            "extra": {
+              "tp": 43,
+              "fp": 35,
+              "fn": 0,
+              "precision": 0.5512820512820513,
+              "recall": 1.0,
+              "f1": 0.7107438016528925,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 9,
+              "fp_reduction": 0.20454545454545456
+            }
+          },
+          "clean": {
+            "seconds": 155.0,
+            "alerts": {
+              "missing": 28,
+              "extra": 12
+            },
+            "windows_s": [
+              [
+                0.0,
+                5.0
+              ],
+              [
+                5.0,
+                10.0
+              ],
+              [
+                15.0,
+                20.0
+              ],
+              [
+                20.0,
+                25.0
+              ],
+              [
+                30.0,
+                35.0
+              ],
+              [
+                35.0,
+                40.0
+              ],
+              [
+                45.0,
+                50.0
+              ],
+              [
+                55.0,
+                60.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                65.0,
+                70.0
+              ],
+              [
+                75.0,
+                80.0
+              ],
+              [
+                80.0,
+                85.0
+              ],
+              [
+                95.0,
+                100.0
+              ],
+              [
+                115.0,
+                120.0
+              ],
+              [
+                120.0,
+                125.0
+              ],
+              [
+                125.0,
+                130.0
+              ],
+              [
+                140.0,
+                145.0
+              ],
+              [
+                145.0,
+                150.0
+              ],
+              [
+                155.0,
+                160.0
+              ],
+              [
+                190.0,
+                195.0
+              ],
+              [
+                195.0,
+                200.0
+              ],
+              [
+                200.0,
+                205.0
+              ],
+              [
+                205.0,
+                210.0
+              ],
+              [
+                210.0,
+                215.0
+              ],
+              [
+                215.0,
+                220.0
+              ],
+              [
+                220.0,
+                225.0
+              ],
+              [
+                225.0,
+                230.0
+              ],
+              [
+                260.0,
+                265.0
+              ],
+              [
+                265.0,
+                270.0
+              ],
+              [
+                285.0,
+                290.0
+              ],
+              [
+                295.0,
+                300.0
+              ]
+            ]
+          }
+        }
+      },
+      "classes": {
+        "missing": {
+          "tp": 181,
+          "fp": 1029,
+          "fn": 193,
+          "precision": 0.14958677685950414,
+          "recall": 0.4839572192513369,
+          "f1": 0.22853535353535354,
+          "tp_lost": 6,
+          "tp_retention": 0.9679144385026738,
+          "fp_saved": 181,
+          "fp_reduction": 0.14958677685950414
+        },
+        "extra": {
+          "tp": 535,
+          "fp": 396,
+          "fn": 68,
+          "precision": 0.5746509129967776,
+          "recall": 0.8872305140961857,
+          "f1": 0.6975228161668839,
+          "tp_lost": 15,
+          "tp_retention": 0.9727272727272728,
+          "fp_saved": 121,
+          "fp_reduction": 0.23404255319148937
+        }
+      },
+      "micro": {
+        "tp": 716,
+        "fp": 1425,
+        "fn": 261,
+        "precision": 0.3344231667445119,
+        "recall": 0.7328556806550666,
+        "f1": 0.45926876202694034,
+        "tp_lost": 21,
+        "tp_retention": 0.9715061058344641,
+        "fp_saved": 302,
+        "fp_reduction": 0.17486971627099016
+      },
+      "clean": {
+        "seconds": 435.0,
+        "alerts": {
+          "missing": 86,
+          "extra": 39
+        },
+        "total": 125,
+        "per_min": 17.24137931034483
+      },
+      "candidate_ranking": {
+        "missing": {
+          "candidates": 1397,
+          "positive": 187,
+          "average_precision": 0.19601498109952062
+        },
+        "extra": {
+          "candidates": 1067,
+          "positive": 550,
+          "average_precision": 0.795978586938663
+        }
+      }
+    },
+    "joint": {
+      "works": 8,
+      "thresholds": {
+        "missing": 0.15,
+        "extra": 0.11
+      },
+      "per_work": {
+        "MIDI-Unprocessed_12_R3_2011_MID--AUDIO_R3-D4_02_Track02_wav": {
+          "classes": {
+            "missing": {
+              "tp": 25,
+              "fp": 86,
+              "fn": 25,
+              "precision": 0.22522522522522523,
+              "recall": 0.5,
+              "f1": 0.3105590062111801,
+              "tp_lost": 2,
+              "tp_retention": 0.9259259259259259,
+              "fp_saved": 16,
+              "fp_reduction": 0.1568627450980392
+            },
+            "extra": {
+              "tp": 59,
+              "fp": 27,
+              "fn": 3,
+              "precision": 0.686046511627907,
+              "recall": 0.9516129032258065,
+              "f1": 0.7972972972972973,
+              "tp_lost": 1,
+              "tp_retention": 0.9833333333333333,
+              "fp_saved": 23,
+              "fp_reduction": 0.46
+            }
+          },
+          "clean": {
+            "seconds": 5.0,
+            "alerts": {
+              "missing": 2,
+              "extra": 0
+            },
+            "windows_s": [
+              [
+                100.0,
+                105.0
+              ]
+            ]
+          }
+        },
+        "MIDI-UNPROCESSED_01-03_R1_2014_MID--AUDIO_03_R1_2014_wav--2": {
+          "classes": {
+            "missing": {
+              "tp": 18,
+              "fp": 86,
+              "fn": 23,
+              "precision": 0.17307692307692307,
+              "recall": 0.43902439024390244,
+              "f1": 0.2482758620689655,
+              "tp_lost": 1,
+              "tp_retention": 0.9473684210526315,
+              "fp_saved": 3,
+              "fp_reduction": 0.033707865168539325
+            },
+            "extra": {
+              "tp": 49,
+              "fp": 40,
+              "fn": 6,
+              "precision": 0.550561797752809,
+              "recall": 0.8909090909090909,
+              "f1": 0.6805555555555556,
+              "tp_lost": 2,
+              "tp_retention": 0.9607843137254902,
+              "fp_saved": 21,
+              "fp_reduction": 0.3442622950819672
+            }
+          },
+          "clean": {
+            "seconds": 30.0,
+            "alerts": {
+              "missing": 12,
+              "extra": 3
+            },
+            "windows_s": [
+              [
+                10.0,
+                15.0
+              ],
+              [
+                50.0,
+                55.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                85.0,
+                90.0
+              ],
+              [
+                95.0,
+                100.0
+              ],
+              [
+                155.0,
+                160.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_SMF_16_R1_2004_01-08_ORIG_MID--AUDIO_16_R1_2004_04_Track04_wav": {
+          "classes": {
+            "missing": {
+              "tp": 18,
+              "fp": 212,
+              "fn": 25,
+              "precision": 0.0782608695652174,
+              "recall": 0.4186046511627907,
+              "f1": 0.13186813186813187,
+              "tp_lost": 2,
+              "tp_retention": 0.9,
+              "fp_saved": 51,
+              "fp_reduction": 0.19391634980988592
+            },
+            "extra": {
+              "tp": 53,
+              "fp": 35,
+              "fn": 21,
+              "precision": 0.6022727272727273,
+              "recall": 0.7162162162162162,
+              "f1": 0.654320987654321,
+              "tp_lost": 4,
+              "tp_retention": 0.9298245614035088,
+              "fp_saved": 21,
+              "fp_reduction": 0.375
+            }
+          },
+          "clean": {
+            "seconds": 40.0,
+            "alerts": {
+              "missing": 7,
+              "extra": 2
+            },
+            "windows_s": [
+              [
+                10.0,
+                15.0
+              ],
+              [
+                40.0,
+                45.0
+              ],
+              [
+                65.0,
+                70.0
+              ],
+              [
+                80.0,
+                85.0
+              ],
+              [
+                85.0,
+                90.0
+              ],
+              [
+                90.0,
+                95.0
+              ],
+              [
+                120.0,
+                125.0
+              ],
+              [
+                135.0,
+                140.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_14_R1_2011_MID--AUDIO_R1-D6_02_Track02_wav": {
+          "classes": {
+            "missing": {
+              "tp": 27,
+              "fp": 118,
+              "fn": 28,
+              "precision": 0.18620689655172415,
+              "recall": 0.4909090909090909,
+              "f1": 0.27,
+              "tp_lost": 1,
+              "tp_retention": 0.9642857142857143,
+              "fp_saved": 3,
+              "fp_reduction": 0.024793388429752067
+            },
+            "extra": {
+              "tp": 91,
+              "fp": 45,
+              "fn": 15,
+              "precision": 0.6691176470588235,
+              "recall": 0.8584905660377359,
+              "f1": 0.7520661157024794,
+              "tp_lost": 7,
+              "tp_retention": 0.9285714285714286,
+              "fp_saved": 24,
+              "fp_reduction": 0.34782608695652173
+            }
+          },
+          "clean": {
+            "seconds": 25.0,
+            "alerts": {
+              "missing": 7,
+              "extra": 2
+            },
+            "windows_s": [
+              [
+                80.0,
+                85.0
+              ],
+              [
+                90.0,
+                95.0
+              ],
+              [
+                95.0,
+                100.0
+              ],
+              [
+                205.0,
+                210.0
+              ],
+              [
+                225.0,
+                230.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_Recital17-19_MID--AUDIO_19_R1_2018_wav--5": {
+          "classes": {
+            "missing": {
+              "tp": 23,
+              "fp": 173,
+              "fn": 17,
+              "precision": 0.11734693877551021,
+              "recall": 0.575,
+              "f1": 0.19491525423728814,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 20,
+              "fp_reduction": 0.10362694300518134
+            },
+            "extra": {
+              "tp": 46,
+              "fp": 46,
+              "fn": 7,
+              "precision": 0.5,
+              "recall": 0.8679245283018868,
+              "f1": 0.6344827586206897,
+              "tp_lost": 2,
+              "tp_retention": 0.9583333333333334,
+              "fp_saved": 24,
+              "fp_reduction": 0.34285714285714286
+            }
+          },
+          "clean": {
+            "seconds": 70.0,
+            "alerts": {
+              "missing": 19,
+              "extra": 3
+            },
+            "windows_s": [
+              [
+                0.0,
+                5.0
+              ],
+              [
+                5.0,
+                10.0
+              ],
+              [
+                30.0,
+                35.0
+              ],
+              [
+                35.0,
+                40.0
+              ],
+              [
+                45.0,
+                50.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                90.0,
+                95.0
+              ],
+              [
+                100.0,
+                105.0
+              ],
+              [
+                115.0,
+                120.0
+              ],
+              [
+                195.0,
+                200.0
+              ],
+              [
+                200.0,
+                205.0
+              ],
+              [
+                205.0,
+                210.0
+              ],
+              [
+                210.0,
+                215.0
+              ],
+              [
+                215.0,
+                220.0
+              ]
+            ]
+          }
+        },
+        "MIDI-Unprocessed_02_R2_2011_MID--AUDIO_R2-D1_03_Track03_wav": {
+          "classes": {
+            "missing": {
+              "tp": 46,
+              "fp": 251,
+              "fn": 56,
+              "precision": 0.15488215488215487,
+              "recall": 0.45098039215686275,
+              "f1": 0.23057644110275688,
+              "tp_lost": 2,
+              "tp_retention": 0.9583333333333334,
+              "fp_saved": 21,
+              "fp_reduction": 0.07720588235294118
+            },
+            "extra": {
+              "tp": 146,
+              "fp": 90,
+              "fn": 25,
+              "precision": 0.6186440677966102,
+              "recall": 0.8538011695906432,
+              "f1": 0.7174447174447175,
+              "tp_lost": 9,
+              "tp_retention": 0.9419354838709677,
+              "fp_saved": 41,
+              "fp_reduction": 0.31297709923664124
+            }
+          },
+          "clean": {
+            "seconds": 15.0,
+            "alerts": {
+              "missing": 3,
+              "extra": 1
+            },
+            "windows_s": [
+              [
+                10.0,
+                15.0
+              ],
+              [
+                195.0,
+                200.0
+              ],
+              [
+                245.0,
+                250.0
+              ]
+            ]
+          }
+        },
+        "ORIG-MIDI_03_7_8_13_Group__MID--AUDIO_18_R2_2013_wav--3": {
+          "classes": {
+            "missing": {
+              "tp": 14,
+              "fp": 60,
+              "fn": 12,
+              "precision": 0.1891891891891892,
+              "recall": 0.5384615384615384,
+              "f1": 0.28,
+              "tp_lost": 1,
+              "tp_retention": 0.9333333333333333,
+              "fp_saved": 7,
+              "fp_reduction": 0.1044776119402985
+            },
+            "extra": {
+              "tp": 38,
+              "fp": 27,
+              "fn": 1,
+              "precision": 0.5846153846153846,
+              "recall": 0.9743589743589743,
+              "f1": 0.7307692307692307,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 9,
+              "fp_reduction": 0.25
+            }
+          },
+          "clean": {
+            "seconds": 95.0,
+            "alerts": {
+              "missing": 10,
+              "extra": 4
+            },
+            "windows_s": [
+              [
+                40.0,
+                45.0
+              ],
+              [
+                50.0,
+                55.0
+              ],
+              [
+                55.0,
+                60.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                70.0,
+                75.0
+              ],
+              [
+                80.0,
+                85.0
+              ],
+              [
+                110.0,
+                115.0
+              ],
+              [
+                135.0,
+                140.0
+              ],
+              [
+                145.0,
+                150.0
+              ],
+              [
+                150.0,
+                155.0
+              ],
+              [
+                155.0,
+                160.0
+              ],
+              [
+                180.0,
+                185.0
+              ],
+              [
+                235.0,
+                240.0
+              ],
+              [
+                240.0,
+                245.0
+              ],
+              [
+                245.0,
+                250.0
+              ],
+              [
+                250.0,
+                255.0
+              ],
+              [
+                255.0,
+                260.0
+              ],
+              [
+                260.0,
+                265.0
+              ],
+              [
+                265.0,
+                270.0
+              ]
+            ]
+          }
+        },
+        "ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_01_R1_2013_wav--3": {
+          "classes": {
+            "missing": {
+              "tp": 7,
+              "fp": 87,
+              "fn": 10,
+              "precision": 0.07446808510638298,
+              "recall": 0.4117647058823529,
+              "f1": 0.12612612612612611,
+              "tp_lost": 0,
+              "tp_retention": 1.0,
+              "fp_saved": 16,
+              "fp_reduction": 0.1553398058252427
+            },
+            "extra": {
+              "tp": 42,
+              "fp": 26,
+              "fn": 1,
+              "precision": 0.6176470588235294,
+              "recall": 0.9767441860465116,
+              "f1": 0.7567567567567568,
+              "tp_lost": 1,
+              "tp_retention": 0.9767441860465116,
+              "fp_saved": 18,
+              "fp_reduction": 0.4090909090909091
+            }
+          },
+          "clean": {
+            "seconds": 155.0,
+            "alerts": {
+              "missing": 31,
+              "extra": 9
+            },
+            "windows_s": [
+              [
+                0.0,
+                5.0
+              ],
+              [
+                5.0,
+                10.0
+              ],
+              [
+                15.0,
+                20.0
+              ],
+              [
+                20.0,
+                25.0
+              ],
+              [
+                30.0,
+                35.0
+              ],
+              [
+                35.0,
+                40.0
+              ],
+              [
+                45.0,
+                50.0
+              ],
+              [
+                55.0,
+                60.0
+              ],
+              [
+                60.0,
+                65.0
+              ],
+              [
+                65.0,
+                70.0
+              ],
+              [
+                75.0,
+                80.0
+              ],
+              [
+                80.0,
+                85.0
+              ],
+              [
+                95.0,
+                100.0
+              ],
+              [
+                115.0,
+                120.0
+              ],
+              [
+                120.0,
+                125.0
+              ],
+              [
+                125.0,
+                130.0
+              ],
+              [
+                140.0,
+                145.0
+              ],
+              [
+                145.0,
+                150.0
+              ],
+              [
+                155.0,
+                160.0
+              ],
+              [
+                190.0,
+                195.0
+              ],
+              [
+                195.0,
+                200.0
+              ],
+              [
+                200.0,
+                205.0
+              ],
+              [
+                205.0,
+                210.0
+              ],
+              [
+                210.0,
+                215.0
+              ],
+              [
+                215.0,
+                220.0
+              ],
+              [
+                220.0,
+                225.0
+              ],
+              [
+                225.0,
+                230.0
+              ],
+              [
+                260.0,
+                265.0
+              ],
+              [
+                265.0,
+                270.0
+              ],
+              [
+                285.0,
+                290.0
+              ],
+              [
+                295.0,
+                300.0
+              ]
+            ]
+          }
+        }
+      },
+      "classes": {
+        "missing": {
+          "tp": 178,
+          "fp": 1073,
+          "fn": 196,
+          "precision": 0.14228617106314947,
+          "recall": 0.47593582887700536,
+          "f1": 0.21907692307692309,
+          "tp_lost": 9,
+          "tp_retention": 0.9518716577540107,
+          "fp_saved": 137,
+          "fp_reduction": 0.11322314049586776
+        },
+        "extra": {
+          "tp": 524,
+          "fp": 336,
+          "fn": 79,
+          "precision": 0.6093023255813953,
+          "recall": 0.8689883913764511,
+          "f1": 0.7163362952836637,
+          "tp_lost": 26,
+          "tp_retention": 0.9527272727272728,
+          "fp_saved": 181,
+          "fp_reduction": 0.35009671179883944
+        }
+      },
+      "micro": {
+        "tp": 702,
+        "fp": 1409,
+        "fn": 275,
+        "precision": 0.3325438180956892,
+        "recall": 0.7185261003070624,
+        "f1": 0.45466321243523317,
+        "tp_lost": 35,
+        "tp_retention": 0.9525101763907734,
+        "fp_saved": 318,
+        "fp_reduction": 0.18413433700057905
+      },
+      "clean": {
+        "seconds": 435.0,
+        "alerts": {
+          "missing": 91,
+          "extra": 24
+        },
+        "total": 115,
+        "per_min": 15.862068965517242
+      },
+      "candidate_ranking": {
+        "missing": {
+          "candidates": 1397,
+          "positive": 187,
+          "average_precision": 0.1923958949131679
+        },
+        "extra": {
+          "candidates": 1067,
+          "positive": 550,
+          "average_precision": 0.7783662919850011
+        }
+      }
+    }
+  }
+}

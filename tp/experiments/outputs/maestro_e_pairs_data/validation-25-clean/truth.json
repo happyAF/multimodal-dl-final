@@ -1,0 +1,16 @@
+{
+  "pairs": [],
+  "missing": [],
+  "extras": [],
+  "sample_id": "validation-25-clean",
+  "work_id": "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3",
+  "condition": "clean",
+  "duration_s": 29.2465,
+  "renderer": "tinysoundfont",
+  "renderer_version": "0.3.7",
+  "soundfont_sha256": "82475b91a76de15cb28a104707d3247ba932e228bada3f47bba63c6b31aaf7a1",
+  "upstream_score_sha256": "139709084e1bebf918f1ebdd764f822a7e37e92c6e529a59b0c1767e147d8e43",
+  "score_sha256": "0508b55f9f936cba44c3de5e8c4a88e42bf19bd9a6cbb35d5e63298313792e44",
+  "wav_sha256": "4e101747118ecff8d0d6fcae86e15d65557f1eecc5744b16ed0287d81a51bd26",
+  "render_notes_sha256": "6f734535a45863ebc1a52c165ef5a5fc1fde89f7a73ec3c5f2c9ae42fab2fd51"
+}

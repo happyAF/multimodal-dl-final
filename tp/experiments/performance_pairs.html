@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>바꿔 친 음 듣기</title>
+<style>
+:root{color-scheme:light;font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;color:#242c29;background:#f8f7f2}
+*{box-sizing:border-box}body{max-width:59rem;margin:0 auto;padding:clamp(1rem,4vw,3rem)}
+h1,h2{line-height:1.3;color:#1b2d29}h1{font-size:clamp(1.8rem,3vw,2.4rem);margin:0}h2{font-size:1.2rem;margin:0}
+p{margin:.5rem 0 1rem}small,.sub{color:#45534b}.listen,.results{border-top:2px solid #24493a;padding-top:1rem;margin-top:1.6rem}
+audio{width:100%;margin:.3rem 0}.filters{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center}
+button,select{font:inherit;color:#163d2f;background:white;border:1px solid #a0b4aa;border-radius:.3rem;padding:.25rem .5rem}
+button{cursor:pointer}button:focus-visible,select:focus-visible{outline:3px solid #1a604a;outline-offset:2px}
+.tablewrap{overflow:auto;max-height:25rem;margin:.6rem 0}table{border-collapse:collapse;width:100%;text-align:left;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid #d1d8ce;padding:.45rem .6rem;white-space:nowrap}th{font-size:.88rem;color:#49594d}
+.pitch{font-weight:650}.yes{color:#0c5e41}.no{color:#684834}.active{background:#e0eee3}
+#music{height:auto;max-height:28rem;overflow:auto;border:1px solid #c7d0c4;background:white}
+#music svg{width:100%;height:auto;display:block}#music .flag,#music .flag *{fill:#007651;stroke:#007651}
+#music .flag{cursor:pointer}#music .selected{outline:3px solid #326b54;outline-offset:4px}
+details{margin-top:1.3rem}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.8rem}[hidden]{display:none!important}
+#pitch-roll{margin:1.2rem 0;background:#111c2c;color:#edf5ff;border-radius:14px;padding:clamp(.65rem,2vw,1.3rem)}
+#pitch-roll h2{color:inherit;font-size:1.45rem}.roll-head,.legend{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1rem}
+.roll-head{justify-content:space-between;margin-bottom:.6rem}.roll-head output{font:1.1rem ui-monospace,monospace;color:#a1ffdb}
+.legend{font-size:.85rem;color:#d1dbe9}.legend span:before{content:"";display:inline-block;width:1rem;height:.4rem;margin-right:.35rem;border-radius:2px;vertical-align:middle;background:var(--ink)}
+#roll-canvas{width:100%;height:clamp(255px,34vw,355px);display:block;margin:.7rem 0;border-radius:6px;background:#0b1421}
+#weight-panel{border-top:1px solid #42536a;margin-top:1rem;padding-top:.8rem}
+#weight-panel h3{font-size:1rem;margin:0}#weight-panel p{font-size:.9rem;color:#cbd7e7}
+#weight-list{display:flex;gap:.35rem;overflow-x:auto;list-style:none;padding:0;margin:.5rem 0}
+#weight-list li{flex:1;min-width:3.3rem;font: .82rem/1.6 ui-monospace,monospace;background:#1d2c40;padding:.35rem;border-radius:4px;border-bottom:3px solid #8297b0}
+#weight-list li.center{border-color:#ffab83}#weight-list b{display:block;color:#b3ecff}
+</style>
+</head>
+<body><main>
+<header><h1>바꿔 친 음 듣기</h1><p id="source" class="sub"></p></header>
+<section class="listen" aria-labelledby="playbackTitle"><h2 id="playbackTitle">연주 녹음</h2>
+<audio id="player" controls preload="metadata" src="data:audio/mpeg;base64,%%PLAYBACK%%"></audio></section>
+<section id="pitch-roll" hidden aria-labelledby="roll-title">
+<div class="roll-head"><h2 id="roll-title">피치 트래킹</h2><output id="roll-time" aria-live="off"></output></div>
+<div class="legend"><span style="--ink:#889bb7">악보 가이드</span><span style="--ink:#78f3c3">연주 전사음</span><span style="--ink:#ffab83">바꿔 친 음 후보</span></div>
+<canvas id="roll-canvas" role="img" aria-label="왼쪽은 지나간 연주, 오른쪽은 다가오는 악보입니다. 세로축은 음높이입니다."></canvas>
+<button id="jump-pair" type="button">다음 후보 듣기</button>
+<div id="weight-panel" hidden><h3>음표 셀프어텐션</h3>
+<p id="weight-status" aria-live="polite"></p><ul id="weight-list" aria-label="시간순 음표와 두 헤드의 평균 가중치"></ul></div></section>
+<section class="results" aria-labelledby="resultsTitle"><h2 id="resultsTitle">악보 음 → 연주에서 감지된 음</h2>
+<p id="summary"></p><div class="filters">
+<label>표시 <select id="variant"><option value="all">정렬 규칙 후보 전체</option><option value="retained">결합 모델이 유지한 후보</option></select></label>
+<label id="passLabel" hidden>구간 <select id="pass"><option value="all">전곡</option></select></label></div>
+<p id="status" class="sub" aria-live="polite"></p>
+<div class="tablewrap"><table><thead><tr><th scope="col">듣기</th><th scope="col">악보 음 → 연주 음</th><th scope="col">악보 위치</th><th scope="col">모델 점수</th><th scope="col">모델 판정</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section class="results" id="notation" hidden><h2>악보에서 듣기</h2><p class="sub">표시한 악보 음을 누르면 그 자리의 연주를 들을 수 있습니다. 반복된 음은 구간을 선택해 따로 들을 수 있습니다.</p>
+<div id="music">%%NOTATION%%</div></section>
+<details><summary>입력 파일과 모델 정보</summary><pre id="meta"></pre></details>
+</main><script id="result" type="application/json">%%DATA%%</script>
+<script>
+'use strict';
+const get = id => document.getElementById(id);
+const {metadata, pairs, roll} = JSON.parse(get('result').textContent);
+const player = get('player');
+const notation = new Map(Array.from(get('music').querySelectorAll('g.note[id]'), el => [el.id, el]));
+const sections = metadata.sections || [];
+let displayed = [];
+const pitchName = pitch => ['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'][pitch % 12] + (Math.floor(pitch / 12) - 1);
+const pairName = row => pitchName(row.expected) + ' → ' + pitchName(row.played);
+
+function locationName(row) {
+  const parts = [];
+  if (sections.length > 1) parts.push((row.pass + 1) + '번째 구간');
+  if (row.bar != null) parts.push(row.bar + '마디');
+  if (row.beat != null) parts.push(row.beat + '박');
+  return parts.join(' · ') || '위치 정보 없음';
+}
+
+let selectAttention = () => {};
+function playPair(row) {
+  selectAttention(row);
+  player.currentTime = Math.max(0, row.time - 0.45);
+  player.play().catch(() => {});
+  get('music').querySelector('.selected')?.classList.remove('selected');
+  const note = notation.get(row.vid);
+  if (note) {
+    note.classList.add('selected');
+    const host = get('music');
+    host.scrollTop += note.getBoundingClientRect().top - host.getBoundingClientRect().top - host.clientHeight / 2;
+  }
+  for (const tr of get('rows').rows) tr.classList.toggle('active', tr.dataset.ref === row.ref_id);
+}
+
+function render() {
+  const pass = get('pass').value;
+  displayed = pairs.filter(row => (get('variant').value === 'all' || row.retained) && (pass === 'all' || row.pass === Number(pass)));
+  get('rows').replaceChildren();
+  for (const note of notation.values()) note.classList.remove('flag', 'selected');
+  for (const row of displayed) {
+    const tr = get('rows').insertRow();
+    tr.dataset.ref = row.ref_id;
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = row.time.toFixed(2) + '초';
+    button.setAttribute('aria-label', button.textContent + ' ' + pairName(row) + ' 듣기');
+    button.addEventListener('click', () => playPair(row));
+    tr.insertCell().append(button);
+    const pitches = tr.insertCell();
+    pitches.className = 'pitch';
+    pitches.textContent = pairName(row);
+    tr.insertCell().textContent = locationName(row);
+    tr.insertCell().textContent = row.score.toFixed(3);
+    const decision = tr.insertCell();
+    decision.className = row.retained ? 'yes' : 'no';
+    decision.textContent = row.retained ? '유지' : '제외';
+    notation.get(row.vid)?.classList.add('flag');
+  }
+  get('status').textContent = displayed.length ? displayed.length + '쌍 · 시각을 누르면 해당 음 직전부터 재생합니다.' : '선택한 조건에서 표시할 음정 오류 후보가 없습니다.';
+}
+
+get('source').textContent = metadata.audio + ' · ' + metadata.score + ' · ' + metadata.duration.toFixed(1) + '초';
+if (sections.length && metadata.end_beat != null) {
+  const spans = sections.map(([start, end], index) =>
+    start + '–' + end + '마디' + (index === sections.length - 1 ? ' ' + metadata.end_beat + '박까지' : ''));
+  get('source').textContent += ' · 비교 구간 ' + spans.join(', ') + ' (4분음표 기준)';
+}
+get('summary').textContent = '정렬 규칙이 묶은 ' + pairs.length + '쌍 중 결합 모델이 ' + pairs.filter(row => row.retained).length + '쌍을 유지했습니다. 모델 점수가 ' + metadata.threshold.toFixed(2) + ' 이상인 쌍을 유지합니다.';
+get('meta').textContent = JSON.stringify(metadata, null, 2);
+if (sections.length > 1) {
+  get('passLabel').hidden = false;
+  sections.forEach(([start, end], index) => get('pass').add(new Option((index + 1) + '번째 · ' + start + '–' + end + '마디', String(index))));
+}
+get('notation').hidden = !notation.size;
+get('music').addEventListener('click', event => {
+  const note = event.target.closest('g.note');
+  if (!note) return;
+  const hits = displayed.filter(row => row.vid === note.id);
+  if (hits.length) playPair(hits.reduce((a, b) => Math.abs(a.time - player.currentTime) <= Math.abs(b.time - player.currentTime) ? a : b));
+});
+get('variant').addEventListener('change', render);
+get('pass').addEventListener('change', render);
+render();
+if (roll?.guide?.length && roll?.played) startRoll();
+
+function startRoll() {
+  const canvas = get('roll-canvas');
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return;
+  get('pitch-roll').hidden = false;
+  const hits = pairs.filter(row => row.retained);
+  const jump = get('jump-pair');
+  jump.hidden = !hits.length;
+  jump.onclick = () => playPair(hits.find(row => row.time > player.currentTime + .5) || hits[0]);
+  const flagged = new Set(hits.map(row => row.played + '/' + Math.round(row.time * 1000)));
+  const pitches = [...roll.guide, ...roll.played].map(note => note[0]);
+  const low = pitches.reduce((a,b) => Math.min(a,b),127) - 1;
+  const high = pitches.reduce((a,b) => Math.max(a,b),0) + 1;
+  let frame;
+  let bars = [];
+  const outlines = [new Map(), new Map()];
+  if (pairs.some(row => row.sequence)) {
+    get('weight-panel').hidden = false;
+    get('weight-status').textContent = '주황색 음이나 듣기 버튼을 선택하면 주변 음표에 준 가중치를 확인할 수 있습니다.';
+    selectAttention = row => {
+      if (!row.sequence) return;
+      const {prob, cutoff, notes} = row.sequence;
+      const peak = Math.max(...notes.map(n => n[4]));
+      outlines.forEach(map => map.clear());
+      const list = get('weight-list');
+      list.replaceChildren();
+      for (const [expected, et, played, pt, weight] of notes) {
+        if (expected >= 0) outlines[0].set(expected+'/'+Math.round(et*1000), weight/peak);
+        if (played >= 0) outlines[1].set(played+'/'+Math.round(pt*1000), weight/peak);
+        const li = document.createElement('li');
+        const center = expected === row.expected && played === row.played && Math.abs(pt-row.time)<.0001;
+        if (center) li.className = 'center';
+        li.textContent = played < 0 ? pitchName(expected)+' 누락' : pitchName(played);
+        const pct = document.createElement('b');
+        pct.textContent = (weight*100).toFixed(1)+'%';
+        li.append(pct); list.append(li);
+      }
+      const decision = prob >= cutoff ? '유지' : '제외';
+      get('weight-status').textContent = pairName(row)+' · Transformer '+decision+' ('+prob.toFixed(3)+', 기준 '+cutoff.toFixed(2)+'). 두 헤드의 평균 가중치가 클수록 테두리가 밝습니다.';
+      draw();
+    };
+    canvas.addEventListener('click', event => {
+      const rect = canvas.getBoundingClientRect();
+      const x = event.clientX - rect.left, y = event.clientY - rect.top;
+      const hit = bars.filter(b => x >= b.x-2 && x <= b.end+2 && Math.abs(y-b.y)<6)
+        .sort((a,b) => Math.abs(y-a.y)-Math.abs(y-b.y))[0];
+      if (hit) playPair(hit.row);
+    });
+  }
+  function draw() {
+    const w = canvas.clientWidth, h = canvas.clientHeight;
+    if (!w || !h) return;
+    const ratio = window.devicePixelRatio || 1;
+    if (canvas.width !== Math.round(w*ratio) || canvas.height !== Math.round(h*ratio)) {
+      canvas.width = Math.round(w*ratio);
+      canvas.height = Math.round(h*ratio);
+    }
+    ctx.setTransform(ratio,0,0,ratio,0,0);
+    ctx.clearRect(0,0,w,h);
+    const t = player.currentTime, left = 38, span = w < 500 ? 3 : 5;
+    const scale = (w-left)/span, start = t-span*.34, now = left+(t-start)*scale;
+    const x = sec => left+(sec-start)*scale;
+    const lane = (h-26)/(high-low+1), y = pitch => 6+(high-pitch)*lane;
+    ctx.font = '11px ui-monospace,monospace';
+    for (let p = low; p <= high; p++) {
+      if (p % 12 !== 0) continue;
+      ctx.fillStyle = '#273447'; ctx.fillRect(left,y(p)+lane/2,w-left,1);
+      ctx.fillStyle = '#c4d0e0'; ctx.fillText(pitchName(p),4,y(p)+lane);
+    }
+    for (let sec = Math.max(0,Math.ceil(start)); sec <= start+span; sec++) {
+      ctx.fillStyle = '#263547'; ctx.fillRect(x(sec),0,1,h-18);
+      ctx.fillStyle = '#a1b3c8'; ctx.fillText(sec+'s',x(sec)+3,h-4);
+    }
+    ctx.save(); ctx.beginPath(); ctx.rect(left,0,w-left,h-18); ctx.clip();
+    bars = [];
+    function notes(rows, played) {
+      for (const [p,on,off] of rows) {
+        const end = played ? Math.min(t,off) : off;
+        if (end <= start || end <= on || on >= start+span) continue;
+        const flaggedNote = played && flagged.has(p+'/'+Math.round(on*1000));
+        ctx.fillStyle = played ? (flaggedNote ? '#ffab83' : '#78f3c3') : '#7489a6';
+        const height = Math.max(2,lane*(played ? .46 : .8));
+        const key = p+'/'+Math.round(on*1000);
+        const top = y(p)+(lane-height)/2, width = Math.max(1,x(end)-x(on)-1);
+        ctx.fillRect(x(on),top,width,height);
+        const brightness = outlines[Number(played)].get(key);
+        if (brightness !== undefined) {
+          ctx.strokeStyle = 'rgba(175,230,255,'+(.16+.84*brightness)+')';
+          ctx.lineWidth = 1.6;
+          ctx.strokeRect(x(on),top,width,height);
+        }
+        if (flaggedNote) {
+          const row = hits.find(r => r.played === p && Math.round(r.time*1000) === Math.round(on*1000));
+          bars.push({row, x:x(on), end:x(end), y:top+height/2});
+        }
+      }
+    }
+    notes(roll.guide,false); notes(roll.played,true);
+    ctx.restore();
+    ctx.fillStyle = '#e4fff5'; ctx.fillRect(now,0,1.5,h-18);
+    get('roll-time').textContent = Math.floor(t/60)+':'+(t%60).toFixed(2).padStart(5,'0');
+  }
+  function tick() { draw(); if (!player.paused && !player.ended) frame=requestAnimationFrame(tick); }
+  player.addEventListener('play', () => { cancelAnimationFrame(frame); tick(); });
+  for (const name of ['seeked','timeupdate','pause','ended']) player.addEventListener(name,draw);
+  window.addEventListener('resize',draw);
+  draw();
+}
+</script></body></html>

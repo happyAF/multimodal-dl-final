@@ -1,0 +1,649 @@
+{
+  "original": {
+    "missing": {
+      "tp": 115,
+      "fp": 795,
+      "fn": 134,
+      "precision": 0.12637362637362637,
+      "recall": 0.46184738955823296,
+      "f1": 0.1984469370146678,
+      "tp_lost": 1,
+      "tp_retention": 0.9913793103448276,
+      "fp_saved": 103,
+      "fp_reduction": 0.11469933184855234
+    },
+    "extra": {
+      "tp": 314,
+      "fp": 181,
+      "fn": 46,
+      "precision": 0.6343434343434343,
+      "recall": 0.8722222222222222,
+      "f1": 0.7345029239766082,
+      "tp_lost": 11,
+      "tp_retention": 0.9661538461538461,
+      "fp_saved": 82,
+      "fp_reduction": 0.311787072243346
+    }
+  },
+  "thresholds": {
+    "missing": 0.15,
+    "extra": 0.11
+  },
+  "modalities": {
+    "audio": {
+      "summary": {
+        "missing": {
+          "mean_bce_delta_eligible": 0.023325133245791885,
+          "mean_changed_patches": 955.0,
+          "mean_decisions_changed": 78.0,
+          "mean_f1_delta_all": -0.0011502129069751524,
+          "eligible": 955,
+          "works_with_eligible": 6,
+          "seeds_positive_bce": 8,
+          "works_positive_mean_bce": 4
+        },
+        "extra": {
+          "mean_bce_delta_eligible": 0.05332024943161873,
+          "mean_changed_patches": 501.0,
+          "mean_decisions_changed": 52.875,
+          "mean_f1_delta_all": -0.005724613904567549,
+          "eligible": 501,
+          "works_with_eligible": 6,
+          "seeds_positive_bce": 8,
+          "works_positive_mean_bce": 4
+        }
+      },
+      "runs": [
+        {
+          "seed": 0,
+          "classes": {
+            "missing": {
+              "eligible": 955,
+              "changed_patches": 955,
+              "decisions_changed": 78,
+              "bce_delta_eligible": 0.021819018990043668,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.002181945595819048,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.06235671965359939,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.0055125279281406005,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.12191347319840935,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.03270643133107744,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.0264687413648662
+              },
+              "f1_delta_all": 1.3285397650414366e-05
+            },
+            "extra": {
+              "eligible": 501,
+              "changed_patches": 501,
+              "decisions_changed": 53,
+              "bce_delta_eligible": 0.049714261203459946,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.003022792067751962,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.09229449908324809,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.04261745633116125,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.013193194198292046,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.14741838935198404,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.036389924387711915
+              },
+              "f1_delta_all": -0.002568192041876305
+            }
+          }
+        },
+        {
+          "seed": 1,
+          "classes": {
+            "missing": {
+              "eligible": 955,
+              "changed_patches": 955,
+              "decisions_changed": 77,
+              "bce_delta_eligible": 0.02735603447698392,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": 0.003240597132455534,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.04413563033909682,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.018348976896820725,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.11606138737571874,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.06557832688072739,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.020629159416831216
+              },
+              "f1_delta_all": 0.0008657777619645035
+            },
+            "extra": {
+              "eligible": 501,
+              "changed_patches": 501,
+              "decisions_changed": 48,
+              "bce_delta_eligible": 0.05102968907945976,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.014249095623204077,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.035133112623685986,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.06564238366135382,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.05465118540731101,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.15618960382898173,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": 0.010895246597612542
+              },
+              "f1_delta_all": -0.007441367646759178
+            }
+          }
+        },
+        {
+          "seed": 2,
+          "classes": {
+            "missing": {
+              "eligible": 955,
+              "changed_patches": 955,
+              "decisions_changed": 77,
+              "bce_delta_eligible": 0.022259033146601766,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.03681615669826927,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.02761735414583167,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.03074780438280815,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.13632005480847598,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.023852629563649266,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.005920039483009632
+              },
+              "f1_delta_all": -0.0008524352964547621
+            },
+            "extra": {
+              "eligible": 501,
+              "changed_patches": 501,
+              "decisions_changed": 55,
+              "bce_delta_eligible": 0.06267432096395682,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.011560860202769974,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.08565228058931854,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.06588218655033128,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.1411811020814086,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.1328136397588825,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.015916321532118635
+              },
+              "f1_delta_all": -0.00828482652881235
+            }
+          }
+        },
+        {
+          "seed": 3,
+          "classes": {
+            "missing": {
+              "eligible": 955,
+              "changed_patches": 955,
+              "decisions_changed": 80,
+              "bce_delta_eligible": 0.018118717040494538,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.012363950152013893,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.03170978731077056,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.014422047662971183,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.12338781016294556,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.02618814711255905,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.01506106159497618
+              },
+              "f1_delta_all": -0.0003418551886557597
+            },
+            "extra": {
+              "eligible": 501,
+              "changed_patches": 501,
+              "decisions_changed": 53,
+              "bce_delta_eligible": 0.0501543845952438,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.020320551422886555,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.09700963546904147,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.019459714217451796,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.0495822211595849,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.15891953763978386,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": 0.029119942237232382
+              },
+              "f1_delta_all": -0.0013242696842648005
+            }
+          }
+        },
+        {
+          "seed": 4,
+          "classes": {
+            "missing": {
+              "eligible": 955,
+              "changed_patches": 955,
+              "decisions_changed": 75,
+              "bce_delta_eligible": 0.01425012220819762,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.035109389184095535,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.04236487765036901,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.00995198806363496,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.08851865535051234,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.04686248188207202,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.034643698998927226
+              },
+              "f1_delta_all": -0.003575142142872939
+            },
+            "extra": {
+              "eligible": 501,
+              "changed_patches": 501,
+              "decisions_changed": 55,
+              "bce_delta_eligible": 0.05563677214017982,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": 0.014933666736422234,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.061574039553515286,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.049758461360246586,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.09655891744371026,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.1445243856894053,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.01482125493061298
+              },
+              "f1_delta_all": -0.0065959472324221835
+            }
+          }
+        },
+        {
+          "seed": 5,
+          "classes": {
+            "missing": {
+              "eligible": 955,
+              "changed_patches": 955,
+              "decisions_changed": 78,
+              "bce_delta_eligible": 0.027845835213039016,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.039446370628644714,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.0643461163272775,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.027613379106319273,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.12492464737518615,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.037736985819583034,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.024215969650395647
+              },
+              "f1_delta_all": -0.0010220443108051591
+            },
+            "extra": {
+              "eligible": 501,
+              "changed_patches": 501,
+              "decisions_changed": 56,
+              "bce_delta_eligible": 0.05677151336384133,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.015662385694031684,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.07440017541553283,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.03688529215348533,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.14304606643279688,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.2137793676025404,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.0601980854712351
+              },
+              "f1_delta_all": -0.004491336491092568
+            }
+          }
+        },
+        {
+          "seed": 6,
+          "classes": {
+            "missing": {
+              "eligible": 955,
+              "changed_patches": 955,
+              "decisions_changed": 79,
+              "bce_delta_eligible": 0.02476006201701103,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": 0.0020149119428907424,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.05040432752259385,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.02438740691856367,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.07930976378607678,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.02475595702669653,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.03916036279106418
+              },
+              "f1_delta_all": -0.001215103104633214
+            },
+            "extra": {
+              "eligible": 501,
+              "changed_patches": 501,
+              "decisions_changed": 50,
+              "bce_delta_eligible": 0.04357049713906755,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.013934286093432361,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.07531105160470125,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.03184593311393577,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.15062285176761217,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.08897871987521709,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.020867901347322103
+              },
+              "f1_delta_all": -0.009126330697349805
+            }
+          }
+        },
+        {
+          "seed": 7,
+          "classes": {
+            "missing": {
+              "eligible": 955,
+              "changed_patches": 955,
+              "decisions_changed": 80,
+              "bce_delta_eligible": 0.030192242873963545,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.005500891799845484,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.03049791172910937,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.03294876095079951,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.11955885618114545,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.042579075550337256,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": 0.010749854684917416
+              },
+              "f1_delta_all": -0.003074186371994303
+            },
+            "extra": {
+              "eligible": 501,
+              "changed_patches": 501,
+              "decisions_changed": 53,
+              "bce_delta_eligible": 0.05701055696774074,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": 0.0039411048407813724,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.07656890768639668,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.055023637405141275,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.09794623206257994,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.13270825060727526,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.016761690979288302
+              },
+              "f1_delta_all": -0.005964640913963204
+            }
+          }
+        }
+      ]
+    },
+    "score": {
+      "summary": {
+        "missing": {
+          "mean_bce_delta_eligible": 0.015466972050219706,
+          "mean_changed_patches": 952.625,
+          "mean_decisions_changed": 68.75,
+          "mean_f1_delta_all": -0.003425343361247505,
+          "eligible": 955,
+          "works_with_eligible": 6,
+          "seeds_positive_bce": 8,
+          "works_positive_mean_bce": 5
+        },
+        "extra": {
+          "mean_bce_delta_eligible": 0.01945604941046606,
+          "mean_changed_patches": 500.5,
+          "mean_decisions_changed": 38.0,
+          "mean_f1_delta_all": 0.0025119997933763655,
+          "eligible": 501,
+          "works_with_eligible": 6,
+          "seeds_positive_bce": 8,
+          "works_positive_mean_bce": 3
+        }
+      },
+      "runs": [
+        {
+          "seed": 0,
+          "classes": {
+            "missing": {
+              "eligible": 955,
+              "changed_patches": 954,
+              "decisions_changed": 72,
+              "bce_delta_eligible": 0.014371836328752503,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.00015824791356503116,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.028750395149724464,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.009072720243972748,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.05350239495531536,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.022400211453367205,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.0017680990975399674
+              },
+              "f1_delta_all": -0.00172562553925798
+            },
+            "extra": {
+              "eligible": 501,
+              "changed_patches": 501,
+              "decisions_changed": 37,
+              "bce_delta_eligible": 0.020751218517452718,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.014429186683060202,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.0870836123461938,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.011159633967547955,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": -0.01776548155473019,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.024474347707246526,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.011742913184260177
+              },
+              "f1_delta_all": 0.00023886006095041878
+            }
+          }
+        },
+        {
+          "seed": 1,
+          "classes": {
+            "missing": {
+              "eligible": 955,
+              "changed_patches": 954,
+              "decisions_changed": 68,
+              "bce_delta_eligible": 0.022491471020896315,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": 0.01785997403947352,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.030967672832823367,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.0154950564482634,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.07578049612477528,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.026408423527889396,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": 0.012616804723115946
+              },
+              "f1_delta_all": -0.004121915518537106
+            },
+            "extra": {
+              "eligible": 501,
+              "changed_patches": 501,
+              "decisions_changed": 40,
+              "bce_delta_eligible": 0.012102594457732041,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.028451054160415754,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.07353570485025045,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": -0.014181106845170991,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": -0.00958256681940625,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.05734971764624073,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.010937223353900467
+              },
+              "f1_delta_all": 0.005190833384993709
+            }
+          }
+        },
+        {
+          "seed": 2,
+          "classes": {
+            "missing": {
+              "eligible": 955,
+              "changed_patches": 951,
+              "decisions_changed": 73,
+              "bce_delta_eligible": 0.014955742625567628,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": 0.013707565826908482,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.027701018446011555,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.007696356724138768,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.06988032246456236,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.017862928817116725,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.011890133058606447
+              },
+              "f1_delta_all": -0.004288861413293238
+            },
+            "extra": {
+              "eligible": 501,
+              "changed_patches": 500,
+              "decisions_changed": 39,
+              "bce_delta_eligible": 0.016609975691352433,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.02046127502895993,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.04582682271583218,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.01299451044690889,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": -0.041382828363779475,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.05968539804162874,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": 0.012323031564188902
+              },
+              "f1_delta_all": 0.003201994056178714
+            }
+          }
+        },
+        {
+          "seed": 3,
+          "classes": {
+            "missing": {
+              "eligible": 955,
+              "changed_patches": 952,
+              "decisions_changed": 71,
+              "bce_delta_eligible": 0.016627489132220112,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": 0.004414098432583488,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.040378709951368844,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.0029484663888599276,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.06634937659907492,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.04678596803404012,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.012910741529650863
+              },
+              "f1_delta_all": -0.002201203226271903
+            },
+            "extra": {
+              "eligible": 501,
+              "changed_patches": 501,
+              "decisions_changed": 40,
+              "bce_delta_eligible": 0.01996215316772645,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.019370203808035318,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.07571370812359085,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": -0.002633552027767656,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": -0.003056188338394378,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.08335523744500276,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.029667351032550436
+              },
+              "f1_delta_all": 0.0
+            }
+          }
+        },
+        {
+          "seed": 4,
+          "classes": {
+            "missing": {
+              "eligible": 955,
+              "changed_patches": 952,
+              "decisions_changed": 61,
+              "bce_delta_eligible": 0.021926653531568287,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": 0.010585867626792766,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.026148762886486817,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.021858469994746974,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.08704930804121383,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.039806361859089284,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.02874983904058457
+              },
+              "f1_delta_all": -0.004288861413293238
+            },
+            "extra": {
+              "eligible": 501,
+              "changed_patches": 500,
+              "decisions_changed": 36,
+              "bce_delta_eligible": 0.008621880606837936,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.020680672780548536,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.07223391056372441,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": -0.02288686209853092,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": -0.030194637381123515,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.05271609102688763,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.008850848640767447
+              },
+              "f1_delta_all": 0.0034524226743906095
+            }
+          }
+        },
+        {
+          "seed": 5,
+          "classes": {
+            "missing": {
+              "eligible": 955,
+              "changed_patches": 954,
+              "decisions_changed": 69,
+              "bce_delta_eligible": 0.013234260327459774,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.0008931030015379422,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.012607284095758797,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.011263489655653275,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.06000846780396006,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.03576633348241251,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.001198163760171792
+              },
+              "f1_delta_all": -0.003954682281449212
+            },
+            "extra": {
+              "eligible": 501,
+              "changed_patches": 500,
+              "decisions_changed": 40,
+              "bce_delta_eligible": 0.023938352815235993,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.02315542256677059,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.08036902029547914,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.007644544557146377,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": -0.02981420306287816,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.08948937767505981,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.015495103632764708
+              },
+              "f1_delta_all": 0.0034524226743906095
+            }
+          }
+        },
+        {
+          "seed": 6,
+          "classes": {
+            "missing": {
+              "eligible": 955,
+              "changed_patches": 952,
+              "decisions_changed": 70,
+              "bce_delta_eligible": 0.009354466923123892,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.009283690130667531,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.0200103651337387,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.007514651858967678,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.057001353781925695,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.024999282286913012,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.02333649944525881
+              },
+              "f1_delta_all": -0.004787982430263349
+            },
+            "extra": {
+              "eligible": 501,
+              "changed_patches": 500,
+              "decisions_changed": 37,
+              "bce_delta_eligible": 0.030540163019815054,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.02150038012533949,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.09877437285354576,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.04446923925604345,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": -0.04399060099965473,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.026099192218913544,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.01911483316716294
+              },
+              "f1_delta_all": 0.004320605435156444
+            }
+          }
+        },
+        {
+          "seed": 7,
+          "classes": {
+            "missing": {
+              "eligible": 955,
+              "changed_patches": 952,
+              "decisions_changed": 66,
+              "bce_delta_eligible": 0.010773856512169144,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": 0.025374544548511072,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.01079989005472909,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 0.0045934446690392705,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.06934227707031247,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.02192343014420769,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.025913878075422652
+              },
+              "f1_delta_all": -0.002033615067614014
+            },
+            "extra": {
+              "eligible": 501,
+              "changed_patches": 501,
+              "decisions_changed": 35,
+              "bce_delta_eligible": 0.02312205700757586,
+              "bce_delta_per_work": {
+                "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": -0.021304086163757046,
+                "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 0.0881523003555066,
+                "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": -0.0008482960592077097,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 0.00878585681524733,
+                "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 0.07108292801635852,
+                "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": -0.018158396209187123
+              },
+              "f1_delta_all": 0.00023886006095041878
+            }
+          }
+        }
+      ]
+    }
+  },
+  "checkpoint_sha256": "da004b2a5e5d24593fb9b6add31a82f3c3e447a3cdd7de0bfa8c2fc326a6c44e",
+  "method": "8 fixed within-work, same pitch and kind donor derangements. BCE differences are perturbed minus aligned on eligible candidates, F1 differences on all events. Repeat seeds share works and are descriptive.",
+  "manifest_sha256": "3fd5b1359d801838d8c415781ad4d5e1b4ec1db4e1a41ece145d81fa3265a05b"
+}

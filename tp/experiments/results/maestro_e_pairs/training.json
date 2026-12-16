@@ -1,0 +1,43 @@
+{
+  "seed": 61,
+  "device": "NVIDIA RTX A5000",
+  "epochs": 24,
+  "torch": "2.5.1+cu121",
+  "manifest_sha256": "71539b3ea4676f9a67e9eb4acb4fcb6f183cfae2f7898b746682bd276ea9901c",
+  "models": {
+    "metadata": {
+      "epoch": 6,
+      "validation_balanced_bce": 0.6861643195152283,
+      "parameters": 657,
+      "checkpoint_sha256": "a40c44f87913de4d7ac30fdf52ab728b526f497d4947de267cb1d0d4d35a1436"
+    },
+    "metadata_audio": {
+      "epoch": 5,
+      "validation_balanced_bce": 0.6895980834960938,
+      "parameters": 3201,
+      "checkpoint_sha256": "d13b045e748e8774e2b1ebe282ff122e35450e9c772a8bcac79f7e06ec46e438"
+    },
+    "metadata_score": {
+      "epoch": 6,
+      "validation_balanced_bce": 0.6865392327308655,
+      "parameters": 3201,
+      "checkpoint_sha256": "a1e5b272ea1f56f2bb1b762dffed3e84aeab8e672fba72df4ab8af5f362176d8"
+    },
+    "joint": {
+      "epoch": 2,
+      "validation_balanced_bce": 0.6801445484161377,
+      "parameters": 6129,
+      "checkpoint_sha256": "161f328f0bb69a5ed0fb0075b115c384e69ae0ef162edea62ef24fa0c0a1a9d6"
+    }
+  },
+  "train": {
+    "pieces": 24,
+    "positive": 235,
+    "candidates": 269
+  },
+  "validation": {
+    "pieces": 6,
+    "positive": 59,
+    "candidates": 72
+  }
+}

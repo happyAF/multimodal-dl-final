@@ -1,0 +1,46 @@
+{
+  "sample": "MIDI-UNPROCESSED_01-03_R1_2014_MID--AUDIO_01_R1_2014_wav--1",
+  "checkpoint_sha256": "9ce03c1824402a537d59f35da76ae90ae7922bcb8c3aaaa6efd6dd2a45f26354",
+  "device": "NVIDIA RTX A5000",
+  "intervention": "remove one aligned score onset; original CQT and estimated DTW map held fixed",
+  "selection": "first correct note before 8s with a unique same-pitch score and played note within 300ms, aligned score within 50ms, confirming played MIDI within 5ms, no labelled error of any pitch within 300ms",
+  "pitch": 81,
+  "aligned_score_frame": 77,
+  "aligned_score_seconds": 1.54,
+  "correct_label_seconds": 1.5454545454545454,
+  "performed_midi_seconds": 1.5455729166666665,
+  "expected": "extra onset at the confirmed played pitch/time after editing",
+  "classes": {
+    "missing": {
+      "threshold": 0.95,
+      "original": {
+        "total_events": 172,
+        "target_peak": 0.7938660383224487,
+        "target_detected": false
+      },
+      "edited": {
+        "total_events": 172,
+        "target_peak": 0.7580924034118652,
+        "target_detected": false
+      },
+      "other_events_added": 0,
+      "other_events_removed": 0
+    },
+    "extra": {
+      "threshold": 0.95,
+      "original": {
+        "total_events": 537,
+        "target_peak": 0.9692004323005676,
+        "target_detected": true
+      },
+      "edited": {
+        "total_events": 538,
+        "target_peak": 0.9832651615142822,
+        "target_detected": true
+      },
+      "other_events_added": 1,
+      "other_events_removed": 0
+    }
+  },
+  "expected_flip_observed": false
+}

@@ -1,0 +1,51 @@
+{
+  "panel": "Previously evaluated substitution test works; secondary descriptive replay.",
+  "works": 10,
+  "clips": 20,
+  "previous_test_sha256": "6087311bd36bd45d7846319ffd3d509d58752088c04fe2f367ac4e4f6ec64e9a",
+  "hard_calibration_sha256": "5bec731408ffcfa9a22b68589b2742e85e27fa5750afa71d089573600b43d4cf",
+  "joint_checkpoint_sha256": "4e2a6ed5b8d4e268fbf3a3f0777ab8fbf104bae83af018e6073e026f34a1b81e",
+  "thresholds": {
+    "rule": 0.0,
+    "previous_frozen": 0.54,
+    "joint": 0.25
+  },
+  "models": {
+    "rule": {
+      "tp": 100,
+      "fp": 13,
+      "fn": 0,
+      "precision": 0.8849557522123894,
+      "recall": 1.0,
+      "f1": 0.9389671361502347,
+      "rule_tp_retention": 1.0,
+      "candidate_ap": 0.8849557522123894,
+      "independent_edits_joined": 10,
+      "clean_fp": 0
+    },
+    "previous_frozen": {
+      "tp": 100,
+      "fp": 13,
+      "fn": 0,
+      "precision": 0.8849557522123894,
+      "recall": 1.0,
+      "f1": 0.9389671361502347,
+      "rule_tp_retention": 1.0,
+      "candidate_ap": 0.8889431201124196,
+      "independent_edits_joined": 10,
+      "clean_fp": 0
+    },
+    "joint": {
+      "tp": 99,
+      "fp": 12,
+      "fn": 1,
+      "precision": 0.8918918918918919,
+      "recall": 0.99,
+      "f1": 0.9383886255924171,
+      "rule_tp_retention": 0.99,
+      "candidate_ap": 0.9879201057294313,
+      "independent_edits_joined": 9,
+      "clean_fp": 0
+    }
+  }
+}

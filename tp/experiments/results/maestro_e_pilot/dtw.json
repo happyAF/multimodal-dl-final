@@ -1,0 +1,316 @@
+{
+  "method": "Transkun + DTW",
+  "metric": "one-to-one exact pitch and onset within 50 ms in performance seconds",
+  "transcription_settings": {
+    "transkun": "2.0.1",
+    "checkpoint_sha256": "50a80010effc2a59ffcd068a95cd2b29bd7f23a27a3515bc3ccd209c89a3d44c",
+    "config_sha256": "d3d989214eb148230ee5df476d994dcde6af595904d3f968f1221d2e3bea5ac6",
+    "sample_rate": 44100,
+    "segment_seconds": 16,
+    "hop_seconds": 8,
+    "discard_second_half": false
+  },
+  "manifest_sha256": "9cae7fbacfe039b7529f2b5fc33fe341919b49fe6e15a4542be380d115410072",
+  "by_split": {
+    "train": {
+      "works": 4,
+      "classes": {
+        "missing": {
+          "tp": 53,
+          "fp": 292,
+          "fn": 46,
+          "precision": 0.1536,
+          "recall": 0.5354,
+          "f1": 0.2387
+        },
+        "extra": {
+          "tp": 116,
+          "fp": 162,
+          "fn": 51,
+          "precision": 0.4173,
+          "recall": 0.6946,
+          "f1": 0.5213
+        }
+      },
+      "micro": {
+        "tp": 169,
+        "fp": 454,
+        "fn": 97,
+        "precision": 0.2713,
+        "recall": 0.6353,
+        "f1": 0.3802
+      }
+    },
+    "validation": {
+      "works": 2,
+      "classes": {
+        "missing": {
+          "tp": 42,
+          "fp": 187,
+          "fn": 32,
+          "precision": 0.1834,
+          "recall": 0.5676,
+          "f1": 0.2772
+        },
+        "extra": {
+          "tp": 98,
+          "fp": 100,
+          "fn": 17,
+          "precision": 0.4949,
+          "recall": 0.8522,
+          "f1": 0.6262
+        }
+      },
+      "micro": {
+        "tp": 140,
+        "fp": 287,
+        "fn": 49,
+        "precision": 0.3279,
+        "recall": 0.7407,
+        "f1": 0.4545
+      }
+    },
+    "test": {
+      "works": 2,
+      "classes": {
+        "missing": {
+          "tp": 50,
+          "fp": 205,
+          "fn": 49,
+          "precision": 0.1961,
+          "recall": 0.5051,
+          "f1": 0.2825
+        },
+        "extra": {
+          "tp": 132,
+          "fp": 97,
+          "fn": 12,
+          "precision": 0.5764,
+          "recall": 0.9167,
+          "f1": 0.7078
+        }
+      },
+      "micro": {
+        "tp": 182,
+        "fp": 302,
+        "fn": 61,
+        "precision": 0.376,
+        "recall": 0.749,
+        "f1": 0.5007
+      }
+    }
+  },
+  "by_id": {
+    "MIDI-Unprocessed_22_R1_2011_MID--AUDIO_R1-D8_12_Track12_wav": {
+      "split": "train",
+      "score_notes": 129,
+      "transcribed_notes": 127,
+      "transcription_sha256": "efed27bf02633a9d2dad01fe2d104b2eacdc69b39a589d55bd1d9b53cc2c5f03",
+      "classes": {
+        "missing": {
+          "tp": 6,
+          "fp": 13,
+          "fn": 3,
+          "precision": 0.3158,
+          "recall": 0.6667,
+          "f1": 0.4286
+        },
+        "extra": {
+          "tp": 6,
+          "fp": 11,
+          "fn": 1,
+          "precision": 0.3529,
+          "recall": 0.8571,
+          "f1": 0.5
+        }
+      }
+    },
+    "MIDI-Unprocessed_08_R1_2008_01-05_ORIG_MID--AUDIO_08_R1_2008_wav--5": {
+      "split": "train",
+      "score_notes": 1311,
+      "transcribed_notes": 1264,
+      "transcription_sha256": "e229de05207058165b58ffc2763bdbe53de38185c9d1dfa0ce10aa68f8803e74",
+      "classes": {
+        "missing": {
+          "tp": 18,
+          "fp": 126,
+          "fn": 18,
+          "precision": 0.125,
+          "recall": 0.5,
+          "f1": 0.2
+        },
+        "extra": {
+          "tp": 43,
+          "fp": 54,
+          "fn": 18,
+          "precision": 0.4433,
+          "recall": 0.7049,
+          "f1": 0.5443
+        }
+      }
+    },
+    "ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_06_R1_2013_wav--3": {
+      "split": "train",
+      "score_notes": 1391,
+      "transcribed_notes": 1373,
+      "transcription_sha256": "26334d7fa55cd4c3010553ade02b523f590654afe32fb8e6e4b486250349a66c",
+      "classes": {
+        "missing": {
+          "tp": 26,
+          "fp": 149,
+          "fn": 25,
+          "precision": 0.1486,
+          "recall": 0.5098,
+          "f1": 0.2301
+        },
+        "extra": {
+          "tp": 64,
+          "fp": 93,
+          "fn": 32,
+          "precision": 0.4076,
+          "recall": 0.6667,
+          "f1": 0.5059
+        }
+      }
+    },
+    "MIDI-UNPROCESSED_21-22_R1_2014_MID--AUDIO_21_R1_2014_wav--2": {
+      "split": "train",
+      "score_notes": 405,
+      "transcribed_notes": 405,
+      "transcription_sha256": "cc680caffbd57ba894e67fd88a94c7102475f051c552f83fb1562fd65b564ab4",
+      "classes": {
+        "missing": {
+          "tp": 3,
+          "fp": 4,
+          "fn": 0,
+          "precision": 0.4286,
+          "recall": 1.0,
+          "f1": 0.6
+        },
+        "extra": {
+          "tp": 3,
+          "fp": 4,
+          "fn": 0,
+          "precision": 0.4286,
+          "recall": 1.0,
+          "f1": 0.6
+        }
+      }
+    },
+    "MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--3": {
+      "split": "validation",
+      "score_notes": 629,
+      "transcribed_notes": 617,
+      "transcription_sha256": "0cbd5911625dd49a291c0a8c82c73db435a87b87b9d608fa64625befa750e4dc",
+      "classes": {
+        "missing": {
+          "tp": 24,
+          "fp": 90,
+          "fn": 13,
+          "precision": 0.2105,
+          "recall": 0.6486,
+          "f1": 0.3179
+        },
+        "extra": {
+          "tp": 41,
+          "fp": 61,
+          "fn": 13,
+          "precision": 0.402,
+          "recall": 0.7593,
+          "f1": 0.5256
+        }
+      }
+    },
+    "MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--3": {
+      "split": "validation",
+      "score_notes": 1618,
+      "transcribed_notes": 1599,
+      "transcription_sha256": "054ac8ce440bf1ba00c66a28315b704b182647a643fb0397f36481e3112a2e6b",
+      "classes": {
+        "missing": {
+          "tp": 18,
+          "fp": 97,
+          "fn": 19,
+          "precision": 0.1565,
+          "recall": 0.4865,
+          "f1": 0.2368
+        },
+        "extra": {
+          "tp": 57,
+          "fp": 39,
+          "fn": 4,
+          "precision": 0.5938,
+          "recall": 0.9344,
+          "f1": 0.7261
+        }
+      }
+    },
+    "MIDI-Unprocessed_09_R3_2008_01-07_ORIG_MID--AUDIO_09_R3_2008_wav--2": {
+      "split": "test",
+      "score_notes": 882,
+      "transcribed_notes": 875,
+      "transcription_sha256": "a7bad8d740af70704ee3b5003d15bcc786a86d63ecfdc9afee11f2629941d680",
+      "classes": {
+        "missing": {
+          "tp": 20,
+          "fp": 65,
+          "fn": 17,
+          "precision": 0.2353,
+          "recall": 0.5405,
+          "f1": 0.3279
+        },
+        "extra": {
+          "tp": 43,
+          "fp": 35,
+          "fn": 8,
+          "precision": 0.5513,
+          "recall": 0.8431,
+          "f1": 0.6667
+        }
+      },
+      "clean": {
+        "windows_s": [],
+        "alerts": {
+          "missing": 0,
+          "extra": 0
+        }
+      }
+    },
+    "MIDI-Unprocessed_R1_D1-9-12_mid--AUDIO-from_mp3_11_R1_2015_wav--5": {
+      "split": "test",
+      "score_notes": 1400,
+      "transcribed_notes": 1381,
+      "transcription_sha256": "f3d8003ceffa220dc4d4b8566637a17b706096bff01ae916445499b99807fcb5",
+      "classes": {
+        "missing": {
+          "tp": 30,
+          "fp": 140,
+          "fn": 32,
+          "precision": 0.1765,
+          "recall": 0.4839,
+          "f1": 0.2586
+        },
+        "extra": {
+          "tp": 89,
+          "fp": 62,
+          "fn": 4,
+          "precision": 0.5894,
+          "recall": 0.957,
+          "f1": 0.7295
+        }
+      },
+      "clean": {
+        "windows_s": [
+          [
+            5,
+            10
+          ]
+        ],
+        "alerts": {
+          "missing": 2,
+          "extra": 1
+        }
+      }
+    }
+  }
+}

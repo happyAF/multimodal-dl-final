@@ -1,0 +1,16 @@
+{
+  "pairs": [],
+  "missing": [],
+  "extras": [],
+  "sample_id": "test-39-clean",
+  "work_id": "MIDI-Unprocessed_05_R1_2008_01-04_ORIG_MID--AUDIO_05_R1_2008_wav--4",
+  "condition": "clean",
+  "duration_s": 25.24125,
+  "renderer": "tinysoundfont",
+  "renderer_version": "0.3.7",
+  "soundfont_sha256": "82475b91a76de15cb28a104707d3247ba932e228bada3f47bba63c6b31aaf7a1",
+  "upstream_score_sha256": "7ae0b74b17aaeaeffee9171a73e498a759ff433902757e1e0fe53011e875ec53",
+  "score_sha256": "4d955a9dca5c7a60dde911ea3aa2d90662621453ccec70a7a599a0aad7bbcee9",
+  "wav_sha256": "c501a5fb8a509df21ecac5a2c6a0850d6b0bd40f2ab3116abff1a7a0c037a27d",
+  "render_notes_sha256": "4da01f3b56b0c057f6508854dc127d03465d4b1b8777315492acda17d0a036ac"
+}

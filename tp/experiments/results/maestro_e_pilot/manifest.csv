@@ -1,0 +1,9 @@
+sample_id,split,composer,title,duration_s,revision
+MIDI-Unprocessed_22_R1_2011_MID--AUDIO_R1-D8_12_Track12_wav,train,Johann Sebastian Bach,"Prelude and Fugue in G Minor, WTC II, BWV 885",45.169560,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_08_R1_2008_01-05_ORIG_MID--AUDIO_08_R1_2008_wav--5,train,Nikolai Rimsky-Korsakov / Sergei Rachmaninoff,The Flight of the Bunble-Bee,63.378676,a19636a7a82682c685340436001fee958ce164d6
+ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_06_R1_2013_wav--3,train,Frédéric Chopin,Etude Op. 10 No. 2,70.726425,a19636a7a82682c685340436001fee958ce164d6
+MIDI-UNPROCESSED_21-22_R1_2014_MID--AUDIO_21_R1_2014_wav--2,train,Edvard Grieg,"Lyric Piece in E Minor, “Waltz,” Op. 38 No. 7",75.845277,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--3,validation,Franz Liszt,"Transcendental Etude No. 1, “Preludio""",45.155208,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--3,validation,Felix Mendelssohn,Etude in A Minor,76.044262,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_09_R3_2008_01-07_ORIG_MID--AUDIO_09_R3_2008_wav--2,test,Domenico Scarlatti,Sonata K. 525,65.948118,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_R1_D1-9-12_mid--AUDIO-from_mp3_11_R1_2015_wav--5,test,Sergei Rachmaninoff,Prelude Op. 32 No. 8 in A Minor,109.870833,a19636a7a82682c685340436001fee958ce164d6

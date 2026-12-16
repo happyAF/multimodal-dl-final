@@ -1,0 +1,151 @@
+{
+  "pairs": [
+    {
+      "ref_id": "n194",
+      "ref_pitch": 53,
+      "expected_pitch": 53,
+      "ref_time": 25.025,
+      "played_time": 23.684666666666665,
+      "played_pitch": 51
+    },
+    {
+      "ref_id": "n54",
+      "ref_pitch": 71,
+      "expected_pitch": 71,
+      "ref_time": 5.884090909090909,
+      "played_time": 5.729625,
+      "played_pitch": 73
+    },
+    {
+      "ref_id": "n98",
+      "ref_pitch": 47,
+      "expected_pitch": 47,
+      "ref_time": 12.922727272727272,
+      "played_time": 12.306125,
+      "played_pitch": 52
+    },
+    {
+      "ref_id": "n115",
+      "ref_pitch": 67,
+      "expected_pitch": 67,
+      "ref_time": 14.647727272727272,
+      "played_time": 13.948666666666666,
+      "played_pitch": 68
+    },
+    {
+      "ref_id": "n159",
+      "ref_pitch": 70,
+      "expected_pitch": 70,
+      "ref_time": 20.50681818181818,
+      "played_time": 19.389958333333333,
+      "played_pitch": 72
+    },
+    {
+      "ref_id": "n149",
+      "ref_pitch": 48,
+      "expected_pitch": 48,
+      "ref_time": 18.336363636363636,
+      "played_time": 17.39125,
+      "played_pitch": 45
+    },
+    {
+      "ref_id": "n167",
+      "ref_pitch": 73,
+      "expected_pitch": 73,
+      "ref_time": 21.331818181818182,
+      "played_time": 20.157208333333333,
+      "played_pitch": 75
+    },
+    {
+      "ref_id": "n83",
+      "ref_pitch": 55,
+      "expected_pitch": 55,
+      "ref_time": 10.736363636363636,
+      "played_time": 10.198333333333334,
+      "played_pitch": 58
+    },
+    {
+      "ref_id": "n35",
+      "ref_pitch": 71,
+      "expected_pitch": 71,
+      "ref_time": 4.540909090909091,
+      "played_time": 4.475041666666667,
+      "played_pitch": 66
+    },
+    {
+      "ref_id": "n172",
+      "ref_pitch": 68,
+      "expected_pitch": 68,
+      "ref_time": 22.168181818181818,
+      "played_time": 20.93725,
+      "played_pitch": 69
+    }
+  ],
+  "missing": [
+    {
+      "ref_id": "n18",
+      "ref_pitch": 70,
+      "expected_pitch": 70,
+      "ref_time": 2.7136363636363634,
+      "played_time": 2.7327083333333335
+    },
+    {
+      "ref_id": "n108",
+      "ref_pitch": 49,
+      "expected_pitch": 49,
+      "ref_time": 14.127272727272727,
+      "played_time": 13.46875
+    },
+    {
+      "ref_id": "n29",
+      "ref_pitch": 69,
+      "expected_pitch": 69,
+      "ref_time": 4.11590909090909,
+      "played_time": 4.070791666666667
+    },
+    {
+      "ref_id": "n147",
+      "ref_pitch": 69,
+      "expected_pitch": 69,
+      "ref_time": 17.879545454545454,
+      "played_time": 16.981625
+    }
+  ],
+  "extras": [
+    {
+      "played_id": "x0",
+      "played_pitch": 57,
+      "played_time": 2.896708333333333,
+      "anchor_ref_id": "n19"
+    },
+    {
+      "played_id": "x1",
+      "played_pitch": 69,
+      "played_time": 13.602416666666667,
+      "anchor_ref_id": "n110"
+    },
+    {
+      "played_id": "x2",
+      "played_pitch": 63,
+      "played_time": 15.207541666666666,
+      "anchor_ref_id": "n135"
+    },
+    {
+      "played_id": "x3",
+      "played_pitch": 41,
+      "played_time": 8.238375,
+      "anchor_ref_id": "n68"
+    }
+  ],
+  "sample_id": "train-17-edited",
+  "work_id": "MIDI-Unprocessed_06_R1_2009_03-07_ORIG_MID--AUDIO_06_R1_2009_06_R1_2009_03_WAV",
+  "condition": "edited",
+  "duration_s": 25.808333333333334,
+  "renderer": "tinysoundfont",
+  "renderer_version": "0.3.7",
+  "soundfont_sha256": "82475b91a76de15cb28a104707d3247ba932e228bada3f47bba63c6b31aaf7a1",
+  "upstream_score_sha256": "16826b564ec660ffb1b66497cb95deec7b67700ad6855a3fedd77371d459d996",
+  "score_sha256": "420a6a022999f5057f12396d0f6cacc72be869f657cca77929e26cf6476b064e",
+  "wav_sha256": "652d6dca28c2ccda7719d7914bd48747daf199322fee31905a1fa0d16f645ffc",
+  "render_notes_sha256": "c9d33c4efebd36894c82abbed5e423687ef9702aad7cde6b20fe9164193b1f4d"
+}

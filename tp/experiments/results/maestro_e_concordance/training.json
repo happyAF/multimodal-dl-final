@@ -1,0 +1,71 @@
+{
+  "device": "NVIDIA RTX A5000",
+  "torch": "2.5.1+cu121",
+  "seed": 53,
+  "epochs": 24,
+  "train_ids": [
+    "MIDI-UNPROCESSED_09-10_R1_2014_MID--AUDIO_10_R1_2014_wav--1",
+    "MIDI-Unprocessed_15_R1_2011_MID--AUDIO_R1-D6_09_Track09_wav",
+    "MIDI-Unprocessed_R1_D1-9-12_mid--AUDIO-from_mp3_12_R1_2015_wav--4",
+    "MIDI-UNPROCESSED_21-22_R1_2014_MID--AUDIO_21_R1_2014_wav--1",
+    "MIDI-Unprocessed_05_R1_2011_MID--AUDIO_R1-D2_08_Track08_wav",
+    "MIDI-Unprocessed_SMF_13_01_2004_01-05_ORIG_MID--AUDIO_13_R1_2004_10_Track10_wav",
+    "MIDI-Unprocessed_XP_22_R2_2004_01_ORIG_MID--AUDIO_22_R2_2004_03_Track03_wav",
+    "MIDI-Unprocessed_XP_08_R1_2004_04-06_ORIG_MID--AUDIO_08_R1_2004_05_Track05_wav--2",
+    "MIDI-Unprocessed_01_R1_2009_01-04_ORIG_MID--AUDIO_01_R1_2009_01_R1_2009_01_WAV",
+    "MIDI-Unprocessed_06_R1_2011_MID--AUDIO_R1-D2_16_Track16_wav",
+    "MIDI-Unprocessed_06_R1_2009_03-07_ORIG_MID--AUDIO_06_R1_2009_06_R1_2009_04_WAV",
+    "MIDI-Unprocessed_XP_08_R1_2004_04-06_ORIG_MID--AUDIO_08_R1_2004_04_Track04_wav",
+    "MIDI-Unprocessed_083_PIANO083_MID--AUDIO-split_07-09-17_Piano-e_2_-06_wav--2",
+    "ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_14_R1_2013_wav--3",
+    "MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--1",
+    "MIDI-Unprocessed_053_PIANO053_MID--AUDIO-split_07-06-17_Piano-e_3-04_wav--2",
+    "MIDI-Unprocessed_06_R1_2009_03-07_ORIG_MID--AUDIO_06_R1_2009_06_R1_2009_03_WAV",
+    "MIDI-Unprocessed_14_R1_2009_01-05_ORIG_MID--AUDIO_14_R1_2009_14_R1_2009_03_WAV",
+    "ORIG-MIDI_02_7_7_13_Group__MID--AUDIO_17_R1_2013_wav--3",
+    "MIDI-Unprocessed_01_R1_2009_01-04_ORIG_MID--AUDIO_01_R1_2009_01_R1_2009_02_WAV",
+    "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--1",
+    "ORIG-MIDI_03_7_6_13_Group__MID--AUDIO_10_R1_2013_wav--3",
+    "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_04_R1_2014_wav--1",
+    "ORIG-MIDI_02_7_7_13_Group__MID--AUDIO_17_R1_2013_wav--1"
+  ],
+  "development_ids": [
+    "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3",
+    "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4",
+    "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV",
+    "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2",
+    "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5",
+    "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3"
+  ],
+  "manifest_sha256": "3fd5b1359d801838d8c415781ad4d5e1b4ec1db4e1a41ece145d81fa3265a05b",
+  "models": {
+    "metadata": {
+      "epoch": 24,
+      "development_balanced_bce": 0.5657408833503723,
+      "features": 11,
+      "parameters": 1802,
+      "checkpoint_sha256": "f215bf21cfd4b63c003a50b30642fd6a3248d63994f2be2b30939bb55a8f1b35"
+    },
+    "metadata_audio": {
+      "epoch": 21,
+      "development_balanced_bce": 0.5706788301467896,
+      "features": 26,
+      "parameters": 2522,
+      "checkpoint_sha256": "6aaaf3914ec3b1d5625a6009695d8653d2dc2d19f31f7d39a6b865d97a80e7ab"
+    },
+    "metadata_score": {
+      "epoch": 24,
+      "development_balanced_bce": 0.5805678367614746,
+      "features": 21,
+      "parameters": 2282,
+      "checkpoint_sha256": "17350514e14d8d26581525b531a5ca8e7542634ef275d0abbbd6652fb1bfad1b"
+    },
+    "joint": {
+      "epoch": 22,
+      "development_balanced_bce": 0.5744920969009399,
+      "features": 49,
+      "parameters": 3626,
+      "checkpoint_sha256": "da004b2a5e5d24593fb9b6add31a82f3c3e447a3cdd7de0bfa8c2fc326a6c44e"
+    }
+  }
+}

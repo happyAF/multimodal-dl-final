@@ -1,0 +1,87 @@
+{
+  "source_manifest_sha256": "71539b3ea4676f9a67e9eb4acb4fcb6f183cfae2f7898b746682bd276ea9901c",
+  "score_time_scale_seconds": 0.1,
+  "method": "Absolute difference between mapped expected onset and observed transcription onset. Independent joins must match both a separately omitted reference ID and an inserted pitch within 50 ms of its played onset. Known edit time uses the stored generator times.",
+  "splits": {
+    "train": {
+      "observed_mapped_to_transcribed_onset": {
+        "true_pair": {
+          "count": 235,
+          "median_ms": 6.063004127577543,
+          "p10_ms": 1.245877795154371,
+          "p90_ms": 12.84567695083467,
+          "within_20ms": 234,
+          "within_50ms": 235,
+          "within_100ms": 235
+        },
+        "independent_join": {
+          "count": 23,
+          "median_ms": 138.99655259319354,
+          "p10_ms": 104.5765981117146,
+          "p90_ms": 208.4593250137782,
+          "within_20ms": 0,
+          "within_50ms": 0,
+          "within_100ms": 1
+        },
+        "other_false": {
+          "count": 11,
+          "median_ms": 112.57977071587888,
+          "p10_ms": 9.082263764881304,
+          "p90_ms": 225.41845383987004,
+          "within_20ms": 3,
+          "within_50ms": 3,
+          "within_100ms": 3
+        }
+      },
+      "known_time_between_independent_edits": {
+        "count": 23,
+        "median_ms": 137.5833333333336,
+        "p10_ms": 103.4583333333332,
+        "p90_ms": 215.991666666667,
+        "within_20ms": 0,
+        "within_50ms": 0,
+        "within_100ms": 0
+      }
+    },
+    "validation": {
+      "observed_mapped_to_transcribed_onset": {
+        "true_pair": {
+          "count": 59,
+          "median_ms": 5.609290310115256,
+          "p10_ms": 0.5557254619777298,
+          "p90_ms": 12.949662963250576,
+          "within_20ms": 59,
+          "within_50ms": 59,
+          "within_100ms": 59
+        },
+        "independent_join": {
+          "count": 5,
+          "median_ms": 166.9551751792695,
+          "p10_ms": 140.44457607243857,
+          "p90_ms": 210.12381181096674,
+          "within_20ms": 0,
+          "within_50ms": 0,
+          "within_100ms": 0
+        },
+        "other_false": {
+          "count": 8,
+          "median_ms": 44.099619706716275,
+          "p10_ms": 14.503782984337299,
+          "p90_ms": 101.81372896997435,
+          "within_20ms": 2,
+          "within_50ms": 5,
+          "within_100ms": 7
+        }
+      },
+      "known_time_between_independent_edits": {
+        "count": 5,
+        "median_ms": 154.41666666666666,
+        "p10_ms": 141.65000000000063,
+        "p90_ms": 215.4999999999995,
+        "within_20ms": 0,
+        "within_50ms": 0,
+        "within_100ms": 0
+      }
+    }
+  }
+}

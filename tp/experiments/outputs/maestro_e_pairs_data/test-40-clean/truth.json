@@ -1,0 +1,16 @@
+{
+  "pairs": [],
+  "missing": [],
+  "extras": [],
+  "sample_id": "test-40-clean",
+  "work_id": "MIDI-Unprocessed_09_R1_2011_MID--AUDIO_R1-D3_13_Track13_wav",
+  "condition": "clean",
+  "duration_s": 25.986958333333334,
+  "renderer": "tinysoundfont",
+  "renderer_version": "0.3.7",
+  "soundfont_sha256": "82475b91a76de15cb28a104707d3247ba932e228bada3f47bba63c6b31aaf7a1",
+  "upstream_score_sha256": "944ed03d4781fa6945b712c80c6c22c2263834048779c83c5a391428d5044cbf",
+  "score_sha256": "9d9da924370e2d5b810c8c96e0fb6226058795a109d3cba3f59507b441918e22",
+  "wav_sha256": "c0d3c086139695ad55cc5fa274e911482907021419ee2c399db4e7af0b53a4f2",
+  "render_notes_sha256": "9b9815ced0d41c1882749eafc9484158683470fc9b11523250c75ccc61dcdf40"
+}

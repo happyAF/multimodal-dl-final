@@ -1,0 +1,16 @@
+{
+  "pairs": [],
+  "missing": [],
+  "extras": [],
+  "sample_id": "test-31-clean",
+  "work_id": "MIDI-Unprocessed_Recital17-19_MID--AUDIO_18_R1_2018_wav--3",
+  "condition": "clean",
+  "duration_s": 26.526375,
+  "renderer": "tinysoundfont",
+  "renderer_version": "0.3.7",
+  "soundfont_sha256": "82475b91a76de15cb28a104707d3247ba932e228bada3f47bba63c6b31aaf7a1",
+  "upstream_score_sha256": "13b418fbdb4744e25f15bc5e4e9cee30e0466e568d6416ff8ab318fc42cf7426",
+  "score_sha256": "4e52e9fc2157a46257bf20608bd38759fcddec4d7e2dfc99bcaea6cffb5cfa4e",
+  "wav_sha256": "44a3b4c33b9fc69a926f5b1032c89cef921e505f890e6a9194764f4de4fd08e8",
+  "render_notes_sha256": "4e87e49351f073a531074da6eb59b028962ced3e91369556715bb78b8330140d"
+}

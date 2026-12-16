@@ -1,0 +1,111 @@
+{
+  "manifest_sha256": "c27c2bfc3cfcdd163afb4f5757bc08bfb72a7fbc46a929b7324bb0876558850a",
+  "seed": 12509,
+  "rate": 24000,
+  "renderer": "tinysoundfont",
+  "renderer_version": "0.3.7",
+  "soundfont_sha256": "82475b91a76de15cb28a104707d3247ba932e228bada3f47bba63c6b31aaf7a1",
+  "transcriber": {
+    "transkun": "2.0.1",
+    "torch": "2.5.1+cu121",
+    "device": "NVIDIA RTX A5000",
+    "cuda_visible_devices": "5",
+    "checkpoint_sha256": "50a80010effc2a59ffcd068a95cd2b29bd7f23a27a3515bc3ccd209c89a3d44c",
+    "config_sha256": "d3d989214eb148230ee5df476d994dcde6af595904d3f968f1221d2e3bea5ac6"
+  },
+  "splits": {
+    "train": {
+      "clips": 96,
+      "edited_seconds": 1297.6477499999999,
+      "pairs": 384,
+      "extras": 384,
+      "missing": 384,
+      "clean_seconds": 1297.6477499999999,
+      "works": 24,
+      "signed_ms_range_both_classes": [
+        -176.333,
+        178.208
+      ],
+      "absolute_ms_median_both_classes": 98.188,
+      "early_edits_per_class": 182,
+      "pitch_gap_distributions": {
+        "pair": {
+          "1": 76,
+          "2": 73,
+          "3": 88,
+          "5": 72,
+          "7": 75
+        },
+        "independent": {
+          "1": 82,
+          "2": 61,
+          "3": 94,
+          "5": 69,
+          "7": 78
+        }
+      }
+    },
+    "validation": {
+      "clips": 12,
+      "edited_seconds": 159.637875,
+      "pairs": 48,
+      "extras": 48,
+      "missing": 48,
+      "clean_seconds": 159.637875,
+      "works": 6,
+      "signed_ms_range_both_classes": [
+        -176.375,
+        172.708
+      ],
+      "absolute_ms_median_both_classes": 90.521,
+      "early_edits_per_class": 26,
+      "pitch_gap_distributions": {
+        "pair": {
+          "1": 6,
+          "2": 13,
+          "3": 10,
+          "5": 12,
+          "7": 7
+        },
+        "independent": {
+          "1": 9,
+          "2": 6,
+          "3": 16,
+          "5": 10,
+          "7": 7
+        }
+      }
+    },
+    "test": {
+      "clips": 16,
+      "edited_seconds": 217.67370833333337,
+      "pairs": 64,
+      "extras": 64,
+      "missing": 64,
+      "clean_seconds": 217.67370833333337,
+      "works": 8,
+      "signed_ms_range_both_classes": [
+        -158.708,
+        148.833
+      ],
+      "absolute_ms_median_both_classes": 74.979,
+      "early_edits_per_class": 28,
+      "pitch_gap_distributions": {
+        "pair": {
+          "1": 12,
+          "2": 14,
+          "3": 13,
+          "5": 8,
+          "7": 17
+        },
+        "independent": {
+          "1": 10,
+          "2": 14,
+          "3": 14,
+          "5": 13,
+          "7": 13
+        }
+      }
+    }
+  }
+}

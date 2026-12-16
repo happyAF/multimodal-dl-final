@@ -1,0 +1,52 @@
+{
+  "repository": "ben2002chou/MAESTRO-E",
+  "revision": "a19636a7a82682c685340436001fee958ce164d6",
+  "index_sha256": "f587488423d7c0abd0858ac6f1a2a0ea0482e85519eee774a90eb3feb6bd1e04",
+  "manifest_sha256": "9817418650d236a270557ff6249096b69a945efe49f45e67bdc11543cd00440c",
+  "transcriber": {
+    "device": "NVIDIA RTX A5000",
+    "cuda": "12.1",
+    "torch": "2.5.1+cu121",
+    "transkun": "2.0.1",
+    "cuda_visible_devices": "5",
+    "checkpoint_sha256": "50a80010effc2a59ffcd068a95cd2b29bd7f23a27a3515bc3ccd209c89a3d44c",
+    "config_sha256": "d3d989214eb148230ee5df476d994dcde6af595904d3f968f1221d2e3bea5ac6"
+  },
+  "prior_unique_files_compared": {
+    "score.mid": 45,
+    "performance.wav": 45
+  },
+  "distinct_catalogue_keys": 18,
+  "distinct_recording_groups": 18,
+  "splits": {
+    "validation": {
+      "works": 8,
+      "composers": [
+        "Frédéric Chopin",
+        "Johann Sebastian Bach",
+        "Sergei Rachmaninoff"
+      ],
+      "source_files_verified": 48,
+      "audio_seconds": 1870.776875,
+      "score_notes": 14644,
+      "transcribed_piano_notes": 14314,
+      "feature_archives_checked": 8
+    },
+    "test": {
+      "works": 10,
+      "composers": [
+        "Domenico Scarlatti",
+        "Frédéric Chopin",
+        "Johann Sebastian Bach",
+        "Joseph Haydn",
+        "Ludwig van Beethoven",
+        "Sergei Rachmaninoff"
+      ],
+      "source_files_verified": 60,
+      "audio_seconds": 2270.249375,
+      "score_notes": 20154,
+      "transcribed_piano_notes": 19915,
+      "feature_archives_checked": 10
+    }
+  }
+}

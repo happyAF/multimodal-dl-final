@@ -1,0 +1,958 @@
+{
+  "mean": {
+    "epoch": 17,
+    "threshold": 0.41,
+    "validation": {
+      "all": {
+        "tp": 44,
+        "fp": 55,
+        "fn": 4,
+        "precision": 0.4444444444444444,
+        "recall": 0.9166666666666666,
+        "f1": 0.5986394557823129,
+        "rule_tp_retention": 1.0,
+        "candidate_ap": 0.47600835070098557
+      },
+      "conditions": {
+        "edited": {
+          "tp": 44,
+          "fp": 51,
+          "fn": 4,
+          "precision": 0.4631578947368421,
+          "recall": 0.9166666666666666,
+          "f1": 0.6153846153846154,
+          "seconds": 159.637875,
+          "fp_per_min": 19.168383442838987
+        },
+        "clean": {
+          "tp": 0,
+          "fp": 4,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "seconds": 159.637875,
+          "fp_per_min": 1.5034026229677637
+        }
+      },
+      "per_work": {
+        "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": {
+          "tp": 8,
+          "fp": 11,
+          "fn": 0,
+          "precision": 0.42105263157894735,
+          "recall": 1.0,
+          "f1": 0.5925925925925926
+        },
+        "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": {
+          "tp": 6,
+          "fp": 13,
+          "fn": 2,
+          "precision": 0.3157894736842105,
+          "recall": 0.75,
+          "f1": 0.4444444444444444
+        },
+        "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": {
+          "tp": 7,
+          "fp": 8,
+          "fn": 1,
+          "precision": 0.4666666666666667,
+          "recall": 0.875,
+          "f1": 0.6086956521739131
+        },
+        "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": {
+          "tp": 8,
+          "fp": 7,
+          "fn": 0,
+          "precision": 0.5333333333333333,
+          "recall": 1.0,
+          "f1": 0.6956521739130435
+        },
+        "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": {
+          "tp": 7,
+          "fp": 8,
+          "fn": 1,
+          "precision": 0.4666666666666667,
+          "recall": 0.875,
+          "f1": 0.6086956521739131
+        }
+      },
+      "per_clip": {
+        "contrast-validation-25-1-edited": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "contrast-validation-25-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "contrast-validation-26-1-edited": {
+          "tp": 8,
+          "fp": 9,
+          "fn": 0,
+          "precision": 0.47058823529411764,
+          "recall": 1.0,
+          "f1": 0.64
+        },
+        "contrast-validation-26-1-clean": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "contrast-validation-27-1-edited": {
+          "tp": 6,
+          "fp": 11,
+          "fn": 2,
+          "precision": 0.35294117647058826,
+          "recall": 0.75,
+          "f1": 0.48
+        },
+        "contrast-validation-27-1-clean": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "contrast-validation-28-1-edited": {
+          "tp": 7,
+          "fp": 8,
+          "fn": 1,
+          "precision": 0.4666666666666667,
+          "recall": 0.875,
+          "f1": 0.6086956521739131
+        },
+        "contrast-validation-28-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "contrast-validation-29-1-edited": {
+          "tp": 8,
+          "fp": 7,
+          "fn": 0,
+          "precision": 0.5333333333333333,
+          "recall": 1.0,
+          "f1": 0.6956521739130435
+        },
+        "contrast-validation-29-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "contrast-validation-30-1-edited": {
+          "tp": 7,
+          "fp": 8,
+          "fn": 1,
+          "precision": 0.4666666666666667,
+          "recall": 0.875,
+          "f1": 0.6086956521739131
+        },
+        "contrast-validation-30-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      },
+      "independent_edits_joined": 44,
+      "independent_joins_by_work": {
+        "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": 8,
+        "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 5,
+        "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 8,
+        "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 8,
+        "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 7,
+        "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": 8
+      },
+      "timing_gap_bands": {
+        "under_50ms": {
+          "true_pairs_proposed": 17,
+          "true_pairs_kept": 17,
+          "false_joins_proposed": 15,
+          "false_joins_kept": 15
+        },
+        "50_to_under_100ms": {
+          "true_pairs_proposed": 7,
+          "true_pairs_kept": 7,
+          "false_joins_proposed": 10,
+          "false_joins_kept": 10
+        },
+        "100ms_or_more": {
+          "true_pairs_proposed": 20,
+          "true_pairs_kept": 20,
+          "false_joins_proposed": 20,
+          "false_joins_kept": 19
+        }
+      }
+    },
+    "test": {
+      "all": {
+        "tp": 63,
+        "fp": 65,
+        "fn": 1,
+        "precision": 0.4921875,
+        "recall": 0.984375,
+        "f1": 0.65625,
+        "rule_tp_retention": 1.0,
+        "candidate_ap": 0.4562316078464359
+      },
+      "conditions": {
+        "edited": {
+          "tp": 63,
+          "fp": 64,
+          "fn": 1,
+          "precision": 0.49606299212598426,
+          "recall": 0.984375,
+          "f1": 0.6596858638743456,
+          "seconds": 217.67370833333337,
+          "fp_per_min": 17.641083203855004
+        },
+        "clean": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "seconds": 217.67370833333337,
+          "fp_per_min": 0.27564192506023444
+        }
+      },
+      "per_work": {
+        "MIDI-Unprocessed_10_R2_2008_01-05_ORIG_MID--AUDIO_10_R2_2008_wav--1": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "MIDI-Unprocessed_R2_D1-2-3-6-7-8-11_mid--AUDIO-from_mp3_03_R2_2015_wav--1": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "MIDI-Unprocessed_24_R1_2011_MID--AUDIO_R1-D9_11_Track11_wav": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "MIDI-Unprocessed_03_R2_2011_MID--AUDIO_R2-D1_06_Track06_wav": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "MIDI-Unprocessed_18_R1_2011_MID--AUDIO_R1-D7_07_Track07_wav": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--6": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "MIDI-Unprocessed_09_R3_2008_01-07_ORIG_MID--AUDIO_09_R3_2008_wav--2": {
+          "tp": 8,
+          "fp": 9,
+          "fn": 0,
+          "precision": 0.47058823529411764,
+          "recall": 1.0,
+          "f1": 0.64
+        },
+        "MIDI-Unprocessed_R1_D1-9-12_mid--AUDIO-from_mp3_11_R1_2015_wav--5": {
+          "tp": 7,
+          "fp": 8,
+          "fn": 1,
+          "precision": 0.4666666666666667,
+          "recall": 0.875,
+          "f1": 0.6086956521739131
+        }
+      },
+      "per_clip": {
+        "contrast-test-31-1-edited": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "contrast-test-31-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "contrast-test-32-1-edited": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "contrast-test-32-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "contrast-test-33-1-edited": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "contrast-test-33-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "contrast-test-34-1-edited": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "contrast-test-34-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "contrast-test-35-1-edited": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "contrast-test-35-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "contrast-test-36-1-edited": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "contrast-test-36-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "contrast-test-37-1-edited": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "contrast-test-37-1-clean": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "contrast-test-38-1-edited": {
+          "tp": 7,
+          "fp": 8,
+          "fn": 1,
+          "precision": 0.4666666666666667,
+          "recall": 0.875,
+          "f1": 0.6086956521739131
+        },
+        "contrast-test-38-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      },
+      "independent_edits_joined": 63,
+      "independent_joins_by_work": {
+        "MIDI-Unprocessed_10_R2_2008_01-05_ORIG_MID--AUDIO_10_R2_2008_wav--1": 8,
+        "MIDI-Unprocessed_R2_D1-2-3-6-7-8-11_mid--AUDIO-from_mp3_03_R2_2015_wav--1": 8,
+        "MIDI-Unprocessed_24_R1_2011_MID--AUDIO_R1-D9_11_Track11_wav": 8,
+        "MIDI-Unprocessed_03_R2_2011_MID--AUDIO_R2-D1_06_Track06_wav": 8,
+        "MIDI-Unprocessed_18_R1_2011_MID--AUDIO_R1-D7_07_Track07_wav": 8,
+        "MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--6": 8,
+        "MIDI-Unprocessed_09_R3_2008_01-07_ORIG_MID--AUDIO_09_R3_2008_wav--2": 7,
+        "MIDI-Unprocessed_R1_D1-9-12_mid--AUDIO-from_mp3_11_R1_2015_wav--5": 8
+      },
+      "timing_gap_bands": {
+        "under_50ms": {
+          "true_pairs_proposed": 19,
+          "true_pairs_kept": 19,
+          "false_joins_proposed": 22,
+          "false_joins_kept": 22
+        },
+        "50_to_under_100ms": {
+          "true_pairs_proposed": 26,
+          "true_pairs_kept": 26,
+          "false_joins_proposed": 21,
+          "false_joins_kept": 21
+        },
+        "100ms_or_more": {
+          "true_pairs_proposed": 18,
+          "true_pairs_kept": 18,
+          "false_joins_proposed": 20,
+          "false_joins_kept": 20
+        }
+      }
+    }
+  },
+  "attention": {
+    "epoch": 9,
+    "threshold": 0.45,
+    "validation": {
+      "all": {
+        "tp": 42,
+        "fp": 49,
+        "fn": 6,
+        "precision": 0.46153846153846156,
+        "recall": 0.875,
+        "f1": 0.60431654676259,
+        "rule_tp_retention": 0.9545454545454546,
+        "candidate_ap": 0.4622530410423187
+      },
+      "conditions": {
+        "edited": {
+          "tp": 42,
+          "fp": 47,
+          "fn": 6,
+          "precision": 0.47191011235955055,
+          "recall": 0.875,
+          "f1": 0.6131386861313869,
+          "seconds": 159.637875,
+          "fp_per_min": 17.664980819871225
+        },
+        "clean": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "seconds": 159.637875,
+          "fp_per_min": 0.7517013114838819
+        }
+      },
+      "per_work": {
+        "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": {
+          "tp": 8,
+          "fp": 7,
+          "fn": 0,
+          "precision": 0.5333333333333333,
+          "recall": 1.0,
+          "f1": 0.6956521739130435
+        },
+        "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": {
+          "tp": 7,
+          "fp": 9,
+          "fn": 1,
+          "precision": 0.4375,
+          "recall": 0.875,
+          "f1": 0.5833333333333334
+        },
+        "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": {
+          "tp": 6,
+          "fp": 10,
+          "fn": 2,
+          "precision": 0.375,
+          "recall": 0.75,
+          "f1": 0.5
+        },
+        "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": {
+          "tp": 7,
+          "fp": 8,
+          "fn": 1,
+          "precision": 0.4666666666666667,
+          "recall": 0.875,
+          "f1": 0.6086956521739131
+        },
+        "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": {
+          "tp": 7,
+          "fp": 7,
+          "fn": 1,
+          "precision": 0.5,
+          "recall": 0.875,
+          "f1": 0.6363636363636364
+        },
+        "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": {
+          "tp": 7,
+          "fp": 8,
+          "fn": 1,
+          "precision": 0.4666666666666667,
+          "recall": 0.875,
+          "f1": 0.6086956521739131
+        }
+      },
+      "per_clip": {
+        "contrast-validation-25-1-edited": {
+          "tp": 8,
+          "fp": 7,
+          "fn": 0,
+          "precision": 0.5333333333333333,
+          "recall": 1.0,
+          "f1": 0.6956521739130435
+        },
+        "contrast-validation-25-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "contrast-validation-26-1-edited": {
+          "tp": 7,
+          "fp": 8,
+          "fn": 1,
+          "precision": 0.4666666666666667,
+          "recall": 0.875,
+          "f1": 0.6086956521739131
+        },
+        "contrast-validation-26-1-clean": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "contrast-validation-27-1-edited": {
+          "tp": 6,
+          "fp": 9,
+          "fn": 2,
+          "precision": 0.4,
+          "recall": 0.75,
+          "f1": 0.5217391304347826
+        },
+        "contrast-validation-27-1-clean": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "contrast-validation-28-1-edited": {
+          "tp": 7,
+          "fp": 8,
+          "fn": 1,
+          "precision": 0.4666666666666667,
+          "recall": 0.875,
+          "f1": 0.6086956521739131
+        },
+        "contrast-validation-28-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "contrast-validation-29-1-edited": {
+          "tp": 7,
+          "fp": 7,
+          "fn": 1,
+          "precision": 0.5,
+          "recall": 0.875,
+          "f1": 0.6363636363636364
+        },
+        "contrast-validation-29-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "contrast-validation-30-1-edited": {
+          "tp": 7,
+          "fp": 8,
+          "fn": 1,
+          "precision": 0.4666666666666667,
+          "recall": 0.875,
+          "f1": 0.6086956521739131
+        },
+        "contrast-validation-30-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      },
+      "independent_edits_joined": 41,
+      "independent_joins_by_work": {
+        "MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3": 7,
+        "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4": 5,
+        "MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV": 6,
+        "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2": 8,
+        "MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5": 7,
+        "MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3": 8
+      },
+      "timing_gap_bands": {
+        "under_50ms": {
+          "true_pairs_proposed": 17,
+          "true_pairs_kept": 15,
+          "false_joins_proposed": 15,
+          "false_joins_kept": 14
+        },
+        "50_to_under_100ms": {
+          "true_pairs_proposed": 7,
+          "true_pairs_kept": 7,
+          "false_joins_proposed": 10,
+          "false_joins_kept": 9
+        },
+        "100ms_or_more": {
+          "true_pairs_proposed": 20,
+          "true_pairs_kept": 20,
+          "false_joins_proposed": 20,
+          "false_joins_kept": 18
+        }
+      }
+    },
+    "test": {
+      "all": {
+        "tp": 63,
+        "fp": 64,
+        "fn": 1,
+        "precision": 0.49606299212598426,
+        "recall": 0.984375,
+        "f1": 0.6596858638743456,
+        "rule_tp_retention": 1.0,
+        "candidate_ap": 0.4595624220300457
+      },
+      "conditions": {
+        "edited": {
+          "tp": 63,
+          "fp": 63,
+          "fn": 1,
+          "precision": 0.5,
+          "recall": 0.984375,
+          "f1": 0.6631578947368421,
+          "seconds": 217.67370833333337,
+          "fp_per_min": 17.36544127879477
+        },
+        "clean": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0,
+          "seconds": 217.67370833333337,
+          "fp_per_min": 0.27564192506023444
+        }
+      },
+      "per_work": {
+        "MIDI-Unprocessed_10_R2_2008_01-05_ORIG_MID--AUDIO_10_R2_2008_wav--1": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "MIDI-Unprocessed_R2_D1-2-3-6-7-8-11_mid--AUDIO-from_mp3_03_R2_2015_wav--1": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "MIDI-Unprocessed_24_R1_2011_MID--AUDIO_R1-D9_11_Track11_wav": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "MIDI-Unprocessed_03_R2_2011_MID--AUDIO_R2-D1_06_Track06_wav": {
+          "tp": 8,
+          "fp": 7,
+          "fn": 0,
+          "precision": 0.5333333333333333,
+          "recall": 1.0,
+          "f1": 0.6956521739130435
+        },
+        "MIDI-Unprocessed_18_R1_2011_MID--AUDIO_R1-D7_07_Track07_wav": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--6": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "MIDI-Unprocessed_09_R3_2008_01-07_ORIG_MID--AUDIO_09_R3_2008_wav--2": {
+          "tp": 8,
+          "fp": 9,
+          "fn": 0,
+          "precision": 0.47058823529411764,
+          "recall": 1.0,
+          "f1": 0.64
+        },
+        "MIDI-Unprocessed_R1_D1-9-12_mid--AUDIO-from_mp3_11_R1_2015_wav--5": {
+          "tp": 7,
+          "fp": 8,
+          "fn": 1,
+          "precision": 0.4666666666666667,
+          "recall": 0.875,
+          "f1": 0.6086956521739131
+        }
+      },
+      "per_clip": {
+        "contrast-test-31-1-edited": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "contrast-test-31-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "contrast-test-32-1-edited": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "contrast-test-32-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "contrast-test-33-1-edited": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "contrast-test-33-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "contrast-test-34-1-edited": {
+          "tp": 8,
+          "fp": 7,
+          "fn": 0,
+          "precision": 0.5333333333333333,
+          "recall": 1.0,
+          "f1": 0.6956521739130435
+        },
+        "contrast-test-34-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "contrast-test-35-1-edited": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "contrast-test-35-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "contrast-test-36-1-edited": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "contrast-test-36-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "contrast-test-37-1-edited": {
+          "tp": 8,
+          "fp": 8,
+          "fn": 0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "contrast-test-37-1-clean": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "contrast-test-38-1-edited": {
+          "tp": 7,
+          "fp": 8,
+          "fn": 1,
+          "precision": 0.4666666666666667,
+          "recall": 0.875,
+          "f1": 0.6086956521739131
+        },
+        "contrast-test-38-1-clean": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        }
+      },
+      "independent_edits_joined": 62,
+      "independent_joins_by_work": {
+        "MIDI-Unprocessed_10_R2_2008_01-05_ORIG_MID--AUDIO_10_R2_2008_wav--1": 8,
+        "MIDI-Unprocessed_R2_D1-2-3-6-7-8-11_mid--AUDIO-from_mp3_03_R2_2015_wav--1": 8,
+        "MIDI-Unprocessed_24_R1_2011_MID--AUDIO_R1-D9_11_Track11_wav": 8,
+        "MIDI-Unprocessed_03_R2_2011_MID--AUDIO_R2-D1_06_Track06_wav": 7,
+        "MIDI-Unprocessed_18_R1_2011_MID--AUDIO_R1-D7_07_Track07_wav": 8,
+        "MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--6": 8,
+        "MIDI-Unprocessed_09_R3_2008_01-07_ORIG_MID--AUDIO_09_R3_2008_wav--2": 7,
+        "MIDI-Unprocessed_R1_D1-9-12_mid--AUDIO-from_mp3_11_R1_2015_wav--5": 8
+      },
+      "timing_gap_bands": {
+        "under_50ms": {
+          "true_pairs_proposed": 19,
+          "true_pairs_kept": 19,
+          "false_joins_proposed": 22,
+          "false_joins_kept": 21
+        },
+        "50_to_under_100ms": {
+          "true_pairs_proposed": 26,
+          "true_pairs_kept": 26,
+          "false_joins_proposed": 21,
+          "false_joins_kept": 21
+        },
+        "100ms_or_more": {
+          "true_pairs_proposed": 18,
+          "true_pairs_kept": 18,
+          "false_joins_proposed": 20,
+          "false_joins_kept": 20
+        }
+      }
+    }
+  },
+  "paired_f1_interval": [
+    0.0,
+    0.010526902083101253
+  ]
+}

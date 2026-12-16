@@ -1,0 +1,16 @@
+{
+  "pairs": [],
+  "missing": [],
+  "extras": [],
+  "sample_id": "train-01-clean",
+  "work_id": "MIDI-UNPROCESSED_09-10_R1_2014_MID--AUDIO_10_R1_2014_wav--1",
+  "condition": "clean",
+  "duration_s": 25.39275,
+  "renderer": "tinysoundfont",
+  "renderer_version": "0.3.7",
+  "soundfont_sha256": "82475b91a76de15cb28a104707d3247ba932e228bada3f47bba63c6b31aaf7a1",
+  "upstream_score_sha256": "6de44cbe2309ee6525bc7a982a6699d5948f8892392a495ea51e422841b1d7e4",
+  "score_sha256": "dfc981f33f890422e640d8470a285685503d491eca0d5630a7b0cb1eb6911b21",
+  "wav_sha256": "9bce5a83f40936665f5c2e5e16341699bfeba999c951bd7a03e6eff80ac2989f",
+  "render_notes_sha256": "d690ef63904f8e840eeccc481cd83a86e06a8af1433f261a69420e83bbfdb805"
+}

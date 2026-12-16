@@ -1,0 +1,16 @@
+{
+  "pairs": [],
+  "missing": [],
+  "extras": [],
+  "sample_id": "test-37-clean",
+  "work_id": "MIDI-Unprocessed_XP_04_R1_2004_03-05_ORIG_MID--AUDIO_04_R1_2004_06_Track06_wav",
+  "condition": "clean",
+  "duration_s": 29.52875,
+  "renderer": "tinysoundfont",
+  "renderer_version": "0.3.7",
+  "soundfont_sha256": "82475b91a76de15cb28a104707d3247ba932e228bada3f47bba63c6b31aaf7a1",
+  "upstream_score_sha256": "93199a7db6ab1004ec34b070a1e15a4a25a4176ff09094942d717510f09d5dfe",
+  "score_sha256": "49c3e0b5bc9ea40f3bd3a43e2f7843e806bd7148b512d65b5df4be650a8e6e53",
+  "wav_sha256": "dc7fdb2ed6263fadc463860bbffbb7febe17b065772bb276b4d85f5fec701e04",
+  "render_notes_sha256": "0c3453dd867003e1421062d04a22c3ee465e608f9636d0176cb9a714333e31f7"
+}

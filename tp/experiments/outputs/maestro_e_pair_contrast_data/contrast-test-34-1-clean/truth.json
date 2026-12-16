@@ -1,0 +1,15 @@
+{
+  "pairs": [],
+  "missing": [],
+  "extras": [],
+  "sample_id": "contrast-test-34-1-clean",
+  "work_id": "MIDI-Unprocessed_03_R2_2011_MID--AUDIO_R2-D1_06_Track06_wav",
+  "condition": "clean",
+  "duration_s": 28.943833333333334,
+  "upstream_score_sha256": "d71cac5a8e3684c253f104b1524031352aa1410550173421ece1876201acf1d3",
+  "score_sha256": "390f15b5733df0d316718bdb3746962447a2438889c6a32d7f4e7e784ca0fa06",
+  "wav_sha256": "232f6206b3314358b178200c5609859c571ad23a35fdfe10d1af5c04dea232bc",
+  "render_notes_sha256": "f91000784b8e0ee793515bc15451e1f7b3a21a39450077db2ced5cf0f01faf70",
+  "soundfont_sha256": "82475b91a76de15cb28a104707d3247ba932e228bada3f47bba63c6b31aaf7a1",
+  "renderer_version": "0.3.7"
+}

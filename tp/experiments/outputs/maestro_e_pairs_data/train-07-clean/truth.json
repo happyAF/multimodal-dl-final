@@ -1,0 +1,16 @@
+{
+  "pairs": [],
+  "missing": [],
+  "extras": [],
+  "sample_id": "train-07-clean",
+  "work_id": "MIDI-Unprocessed_XP_22_R2_2004_01_ORIG_MID--AUDIO_22_R2_2004_03_Track03_wav",
+  "condition": "clean",
+  "duration_s": 25.581083333333332,
+  "renderer": "tinysoundfont",
+  "renderer_version": "0.3.7",
+  "soundfont_sha256": "82475b91a76de15cb28a104707d3247ba932e228bada3f47bba63c6b31aaf7a1",
+  "upstream_score_sha256": "e777cc2b7acdb5c08a9fd24da98b795bb2e91dd23d453a46296417a9282b4cae",
+  "score_sha256": "ea4bd4506c7f7aa38b5978daef2ec60cadcadc7c2d650f913a6d7e73193129ec",
+  "wav_sha256": "49e08960f0d5defd3307ee96b4c9d300a51da6d1e4822f05d6909d68a3e582b2",
+  "render_notes_sha256": "ff9744a5cf24c0fcb0b73dca39be7602045a482b2b459110600fb2b6d3e6736f"
+}

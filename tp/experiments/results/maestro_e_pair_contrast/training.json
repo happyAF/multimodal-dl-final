@@ -1,0 +1,73 @@
+{
+  "device": "NVIDIA RTX A5000",
+  "torch": "2.5.1+cu121",
+  "seed": 61,
+  "epochs": 24,
+  "batch_size": 64,
+  "steps_per_epoch": 17,
+  "validation": "new hard validation only",
+  "train_original": {
+    "works": 24,
+    "candidates": 269,
+    "positive": 235,
+    "negative": 34
+  },
+  "train_new": {
+    "works": 24,
+    "candidates": 764,
+    "positive": 364,
+    "negative": 400
+  },
+  "train_augmented": {
+    "works": 24,
+    "candidates": 1033,
+    "positive": 599,
+    "negative": 434
+  },
+  "train_old_control": {
+    "works": 24,
+    "candidates": 1033,
+    "positive": 906,
+    "negative": 127
+  },
+  "validation_counts": {
+    "works": 6,
+    "candidates": 101,
+    "positive": 44,
+    "negative": 57
+  },
+  "models": {
+    "old_only_joint": {
+      "epoch": 1,
+      "validation_balanced_bce": 0.7091867923736572,
+      "parameters": 6129,
+      "checkpoint_sha256": "3846d0b771a62e977453c909216ee0b9fb100fe06320aa5bb431791c678a9838"
+    },
+    "metadata": {
+      "epoch": 24,
+      "validation_balanced_bce": 0.6800886988639832,
+      "parameters": 657,
+      "checkpoint_sha256": "6f221e62e565b9ea2f020e6c4045e6b2c7fae774a3d211774fdc40e39baaaea4"
+    },
+    "metadata_audio": {
+      "epoch": 24,
+      "validation_balanced_bce": 0.6519399881362915,
+      "parameters": 3201,
+      "checkpoint_sha256": "23b917af5b57e773047284f2499eeaa7057a1fe7c42f92bd580268f264e0da1a"
+    },
+    "metadata_score": {
+      "epoch": 2,
+      "validation_balanced_bce": 0.6953614950180054,
+      "parameters": 3201,
+      "checkpoint_sha256": "d2f7629fbe8e6ca18f0d25ba912b626f0257eab901ca1fe9334393817e5f0638"
+    },
+    "joint": {
+      "epoch": 20,
+      "validation_balanced_bce": 0.6736910939216614,
+      "parameters": 6129,
+      "checkpoint_sha256": "4e2a6ed5b8d4e268fbf3a3f0777ab8fbf104bae83af018e6073e026f34a1b81e"
+    }
+  },
+  "original_manifest_sha256": "71539b3ea4676f9a67e9eb4acb4fcb6f183cfae2f7898b746682bd276ea9901c",
+  "manifest_sha256": "c27c2bfc3cfcdd163afb4f5757bc08bfb72a7fbc46a929b7324bb0876558850a"
+}

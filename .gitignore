@@ -1,0 +1,8 @@
+# 공개 저장소에서 제외: 보고서·발표자료·원본 녹음
+*.docx
+*.pdf
+*.pptx
+발표자료/
+tp/data/recordings/audio/
+__pycache__/
+.venv*/

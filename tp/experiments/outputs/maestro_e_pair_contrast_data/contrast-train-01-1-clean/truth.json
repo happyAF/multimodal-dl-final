@@ -1,0 +1,15 @@
+{
+  "pairs": [],
+  "missing": [],
+  "extras": [],
+  "sample_id": "contrast-train-01-1-clean",
+  "work_id": "MIDI-UNPROCESSED_09-10_R1_2014_MID--AUDIO_10_R1_2014_wav--1",
+  "condition": "clean",
+  "duration_s": 28.363583333333334,
+  "upstream_score_sha256": "6de44cbe2309ee6525bc7a982a6699d5948f8892392a495ea51e422841b1d7e4",
+  "score_sha256": "c3ce6646d42084c77f2e9c051dd23a81d4a6b59421a92b9a6bacc6a882748a58",
+  "wav_sha256": "6bb51fbc2fd993b268a7b823c829d28d859627849f62e801857aef36d85c0d66",
+  "render_notes_sha256": "04faefe5c5e47c4172d9ab228ca0b4aa92626e31c39df2b1d9a3e0747aaf56a3",
+  "soundfont_sha256": "82475b91a76de15cb28a104707d3247ba932e228bada3f47bba63c6b31aaf7a1",
+  "renderer_version": "0.3.7"
+}

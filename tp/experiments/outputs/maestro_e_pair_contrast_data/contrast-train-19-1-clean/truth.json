@@ -1,0 +1,15 @@
+{
+  "pairs": [],
+  "missing": [],
+  "extras": [],
+  "sample_id": "contrast-train-19-1-clean",
+  "work_id": "ORIG-MIDI_02_7_7_13_Group__MID--AUDIO_17_R1_2013_wav--3",
+  "condition": "clean",
+  "duration_s": 25.114833333333333,
+  "upstream_score_sha256": "b725ce61bb2b09a730b3e7d344283f4e029c0a2d0932906ce63ec15c9a7a9afb",
+  "score_sha256": "8bdeb84878ed450a64a67f8ae0f9e3f1e70c537c1453a3b3a47be2eb4bcecb40",
+  "wav_sha256": "f5992bc8f729ebd51ba80e4cc87e8980e8bea3a0bb676d7661d241b547599b6a",
+  "render_notes_sha256": "4ada431cd1a4c84a074dd66674e017514000fc79d74eff794514be01ea323b46",
+  "soundfont_sha256": "82475b91a76de15cb28a104707d3247ba932e228bada3f47bba63c6b31aaf7a1",
+  "renderer_version": "0.3.7"
+}

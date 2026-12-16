@@ -1,0 +1,37 @@
+sample_id,split,composer,title,duration_s,revision
+MIDI-UNPROCESSED_09-10_R1_2014_MID--AUDIO_10_R1_2014_wav--1,train,Domenico Scarlatti,"Sonata in C Minor, K. 84",79.742175,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_15_R1_2011_MID--AUDIO_R1-D6_09_Track09_wav,train,Alexander Scriabin,"Etude in D-flat Major, Op. 8 No. 10",102.007110,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_R1_D1-9-12_mid--AUDIO-from_mp3_12_R1_2015_wav--4,train,Frédéric Chopin,Etude Op. 10 No. 1,104.165625,a19636a7a82682c685340436001fee958ce164d6
+MIDI-UNPROCESSED_21-22_R1_2014_MID--AUDIO_21_R1_2014_wav--1,train,Edvard Grieg,"Lyric Piece in A Minor, “Waltz,” Op. 12 No. 2",111.434183,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_05_R1_2011_MID--AUDIO_R1-D2_08_Track08_wav,train,Johann Sebastian Bach,"Prelude and Fugue in F Minor, WTC I, BWV 857",113.862066,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_SMF_13_01_2004_01-05_ORIG_MID--AUDIO_13_R1_2004_10_Track10_wav,train,Joseph Haydn,"Sonata in C Major, Hob. XVI:50",136.290196,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_XP_22_R2_2004_01_ORIG_MID--AUDIO_22_R2_2004_03_Track03_wav,train,Franz Schubert,"Sonata in C Minor, D958",152.737797,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_XP_08_R1_2004_04-06_ORIG_MID--AUDIO_08_R1_2004_05_Track05_wav--2,train,Sergei Rachmaninoff,"Moment Musical, Op. 16, No.4",158.014183,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_01_R1_2009_01-04_ORIG_MID--AUDIO_01_R1_2009_01_R1_2009_01_WAV,train,Domenico Scarlatti,"Sonata in B Minor, K. 27",95.021272,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_06_R1_2011_MID--AUDIO_R1-D2_16_Track16_wav,train,Frédéric Chopin,Etude Op. 25 No. 6 in G-sharp Minor,110.455285,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_06_R1_2009_03-07_ORIG_MID--AUDIO_06_R1_2009_06_R1_2009_04_WAV,train,Johann Sebastian Bach,"Duet in G, BWV 804",125.185505,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_XP_08_R1_2004_04-06_ORIG_MID--AUDIO_08_R1_2004_04_Track04_wav,train,Sergei Rachmaninoff,"Prelude Op. 23, No. 2",168.511255,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_083_PIANO083_MID--AUDIO-split_07-09-17_Piano-e_2_-06_wav--2,train,Domenico Scarlatti,"Sonata in G Major, K. 455",96.385211,a19636a7a82682c685340436001fee958ce164d6
+ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_14_R1_2013_wav--3,train,Frédéric Chopin,Etude Op. 10 No. 4,111.881565,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--1,train,Johann Sebastian Bach,"Prelude and Fugue in F Major, WTC I, BWV 856",127.639583,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_053_PIANO053_MID--AUDIO-split_07-06-17_Piano-e_3-04_wav--2,train,Frédéric Chopin,Etude Op. 10 No. 10 in A-flat Major,124.781440,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_06_R1_2009_03-07_ORIG_MID--AUDIO_06_R1_2009_06_R1_2009_03_WAV,train,Johann Sebastian Bach,"Duet in E Minor, BWV 802",131.834804,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_14_R1_2009_01-05_ORIG_MID--AUDIO_14_R1_2009_14_R1_2009_03_WAV,train,Domenico Scarlatti,"Sonata in C Major, K. 179",132.728233,a19636a7a82682c685340436001fee958ce164d6
+ORIG-MIDI_02_7_7_13_Group__MID--AUDIO_17_R1_2013_wav--3,train,Frédéric Chopin,Etude Op. 10 No. 8,125.043945,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_01_R1_2009_01-04_ORIG_MID--AUDIO_01_R1_2009_01_R1_2009_02_WAV,train,Domenico Scarlatti,"Sonata in D Major, K. 119",136.354030,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--1,train,Johann Sebastian Bach,"Prelude and Fugue in G Major, WTC II, BWV 884",137.286720,a19636a7a82682c685340436001fee958ce164d6
+ORIG-MIDI_03_7_6_13_Group__MID--AUDIO_10_R1_2013_wav--3,train,Frédéric Chopin,Etude Op. 25 No. 1,136.072246,a19636a7a82682c685340436001fee958ce164d6
+MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_04_R1_2014_wav--1,train,Domenico Scarlatti,"Sonata in D Minor, K. 1",139.008942,a19636a7a82682c685340436001fee958ce164d6
+ORIG-MIDI_02_7_7_13_Group__MID--AUDIO_17_R1_2013_wav--1,train,Johann Sebastian Bach,"Prelude and Fugue in E Major, WTC I, BWV 854",141.199111,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_060_PIANO060_MID--AUDIO-split_07-07-17_Piano-e_2-04_wav--3,validation,Frédéric Chopin,Etude Op. 10 No. 5 in G-flat Major,92.236728,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4,validation,Sergei Rachmaninoff,Etude Tableaux Op. 39 No. 6 in A Minor,153.792581,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_02_R1_2009_03-06_ORIG_MID--AUDIO_02_R1_2009_02_R1_2009_05_WAV,validation,Alexander Scriabin,"Etude Op. 8, No. 13",167.085837,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2,validation,Frédéric Chopin,"Mazurka in G-sharp Minor, Op. 33, No. 1",94.393602,a19636a7a82682c685340436001fee958ce164d6
+MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--5,validation,Frédéric Chopin,"Mazurka in F Minor, Op. 7, No. 3",121.519643,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--3,validation,Frédéric Chopin,"Mazurka in D Major, Op. 33, No. 2",124.491061,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_10_R2_2008_01-05_ORIG_MID--AUDIO_10_R2_2008_wav--1,test,Domenico Scarlatti,"Sonata in D Minor, K. 9 L. 413",95.970791,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_R2_D1-2-3-6-7-8-11_mid--AUDIO-from_mp3_03_R2_2015_wav--1,test,Franz Schubert,Impromptu Op. 90 No. 4 in A-flat Major,112.872917,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_24_R1_2011_MID--AUDIO_R1-D9_11_Track11_wav,test,Frédéric Chopin,Etudes Op. 10 Nos. 9,124.808903,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_03_R2_2011_MID--AUDIO_R2-D1_06_Track06_wav,test,Sergei Rachmaninoff,"Prelude in G-Sharp Minor,Op. 32 No. 12",127.737586,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_18_R1_2011_MID--AUDIO_R1-D7_07_Track07_wav,test,Johann Sebastian Bach,"Prelude and Fugue in D Major, WTC I, BWV 850",174.840904,a19636a7a82682c685340436001fee958ce164d6
+MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--6,test,Frédéric Chopin,Etude Op. 10 No. 12,136.134375,a19636a7a82682c685340436001fee958ce164d6

@@ -1,0 +1,15 @@
+{
+  "pairs": [],
+  "missing": [],
+  "extras": [],
+  "sample_id": "contrast-validation-26-1-clean",
+  "work_id": "MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4",
+  "condition": "clean",
+  "duration_s": 28.098083333333335,
+  "upstream_score_sha256": "7a506ae85c655aa39e941eff75041d5fe7b9249bfda62a19e5ae07abf450894c",
+  "score_sha256": "ec346a8a5c5c98bde5ae4386a279852f787ceaec1f3e2ac923268060fa723604",
+  "wav_sha256": "da3bfc6183554bedd200c5fb55e6359becaeb1efbad0d5a5e21d1be3160f6ff6",
+  "render_notes_sha256": "77af21bce01d1d3d4a597a86f23d09659a7809740820ec1904da79f074d3e350",
+  "soundfont_sha256": "82475b91a76de15cb28a104707d3247ba932e228bada3f47bba63c6b31aaf7a1",
+  "renderer_version": "0.3.7"
+}

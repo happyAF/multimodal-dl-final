@@ -1,0 +1,226 @@
+{
+  "pairs": [
+    {
+      "ref_id": "n244",
+      "ref_pitch": 69,
+      "expected_pitch": 69,
+      "ref_time": 21.37272727272727,
+      "original_onset": 23.362541666666665,
+      "played_pitch": 62,
+      "played_time": 23.509541666666667,
+      "offset_frames": 3528
+    },
+    {
+      "ref_id": "n177",
+      "ref_pitch": 60,
+      "expected_pitch": 60,
+      "ref_time": 15.422727272727272,
+      "original_onset": 16.894125,
+      "played_pitch": 67,
+      "played_time": 16.77975,
+      "offset_frames": -2745
+    },
+    {
+      "ref_id": "n163",
+      "ref_pitch": 62,
+      "expected_pitch": 62,
+      "ref_time": 13.961363636363636,
+      "original_onset": 15.286166666666666,
+      "played_pitch": 65,
+      "played_time": 15.383416666666667,
+      "offset_frames": 2334
+    },
+    {
+      "ref_id": "n92",
+      "ref_pitch": 55,
+      "expected_pitch": 55,
+      "ref_time": 8.127272727272727,
+      "original_onset": 9.041,
+      "played_pitch": 50,
+      "played_time": 9.18625,
+      "offset_frames": 3486
+    },
+    {
+      "ref_id": "n216",
+      "ref_pitch": 43,
+      "expected_pitch": 43,
+      "ref_time": 18.884090909090908,
+      "original_onset": 20.697416666666665,
+      "played_pitch": 46,
+      "played_time": 20.845833333333335,
+      "offset_frames": 3562
+    },
+    {
+      "ref_id": "n84",
+      "ref_pitch": 62,
+      "expected_pitch": 62,
+      "ref_time": 7.5,
+      "original_onset": 8.36575,
+      "played_pitch": 69,
+      "played_time": 8.501416666666668,
+      "offset_frames": 3256
+    },
+    {
+      "ref_id": "n58",
+      "ref_pitch": 46,
+      "expected_pitch": 46,
+      "ref_time": 5.245454545454545,
+      "original_onset": 5.864583333333333,
+      "played_pitch": 49,
+      "played_time": 5.741416666666667,
+      "offset_frames": -2956
+    },
+    {
+      "ref_id": "n27",
+      "ref_pitch": 65,
+      "expected_pitch": 65,
+      "ref_time": 2.334090909090909,
+      "original_onset": 2.675708333333333,
+      "played_pitch": 60,
+      "played_time": 2.838125,
+      "offset_frames": 3898
+    }
+  ],
+  "missing": [
+    {
+      "ref_id": "n32",
+      "ref_pitch": 62,
+      "expected_pitch": 62,
+      "ref_time": 2.8477272727272727,
+      "original_onset": 3.2259583333333333,
+      "played_time": 3.2259583333333333
+    },
+    {
+      "ref_id": "n5",
+      "ref_pitch": 67,
+      "expected_pitch": 67,
+      "ref_time": 0.7113636363636363,
+      "original_onset": 0.9314166666666667,
+      "played_time": 0.9314166666666667
+    },
+    {
+      "ref_id": "n271",
+      "ref_pitch": 50,
+      "expected_pitch": 50,
+      "ref_time": 23.54090909090909,
+      "original_onset": 25.670916666666667,
+      "played_time": 25.670916666666667
+    },
+    {
+      "ref_id": "n229",
+      "ref_pitch": 70,
+      "expected_pitch": 70,
+      "ref_time": 20.16590909090909,
+      "original_onset": 22.075416666666666,
+      "played_time": 22.075416666666666
+    },
+    {
+      "ref_id": "n262",
+      "ref_pitch": 70,
+      "expected_pitch": 70,
+      "ref_time": 22.786363636363635,
+      "original_onset": 24.86725,
+      "played_time": 24.86725
+    },
+    {
+      "ref_id": "n43",
+      "ref_pitch": 74,
+      "expected_pitch": 74,
+      "ref_time": 4.095454545454546,
+      "original_onset": 4.597958333333334,
+      "played_time": 4.597958333333334
+    },
+    {
+      "ref_id": "n202",
+      "ref_pitch": 43,
+      "expected_pitch": 43,
+      "ref_time": 17.41590909090909,
+      "original_onset": 19.087291666666665,
+      "played_time": 19.087291666666665
+    },
+    {
+      "ref_id": "n132",
+      "ref_pitch": 70,
+      "expected_pitch": 70,
+      "ref_time": 11.186363636363636,
+      "original_onset": 12.299375,
+      "played_time": 12.299375
+    }
+  ],
+  "extras": [
+    {
+      "played_id": "x0",
+      "played_pitch": 67,
+      "played_time": 3.371208333333333,
+      "anchor_ref_id": "n33",
+      "omitted_ref_id": "n32",
+      "offset_frames": 3486
+    },
+    {
+      "played_id": "x1",
+      "played_pitch": 64,
+      "played_time": 1.0798333333333334,
+      "anchor_ref_id": "n6",
+      "omitted_ref_id": "n5",
+      "offset_frames": 3562
+    },
+    {
+      "played_id": "x2",
+      "played_pitch": 47,
+      "played_time": 25.833333333333332,
+      "anchor_ref_id": "n272",
+      "omitted_ref_id": "n271",
+      "offset_frames": 3898
+    },
+    {
+      "played_id": "x3",
+      "played_pitch": 75,
+      "played_time": 21.95225,
+      "anchor_ref_id": "n227",
+      "omitted_ref_id": "n229",
+      "offset_frames": -2956
+    },
+    {
+      "played_id": "x4",
+      "played_pitch": 71,
+      "played_time": 24.752875,
+      "anchor_ref_id": "n260",
+      "omitted_ref_id": "n262",
+      "offset_frames": -2745
+    },
+    {
+      "played_id": "x5",
+      "played_pitch": 67,
+      "played_time": 4.744958333333333,
+      "anchor_ref_id": "n44",
+      "omitted_ref_id": "n43",
+      "offset_frames": 3528
+    },
+    {
+      "played_id": "x6",
+      "played_pitch": 42,
+      "played_time": 19.222958333333334,
+      "anchor_ref_id": "n204",
+      "omitted_ref_id": "n202",
+      "offset_frames": 3256
+    },
+    {
+      "played_id": "x7",
+      "played_pitch": 67,
+      "played_time": 12.396625,
+      "anchor_ref_id": "n134",
+      "omitted_ref_id": "n132",
+      "offset_frames": 2334
+    }
+  ],
+  "sample_id": "contrast-train-15-2-edited",
+  "work_id": "MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_06_R1_2015_wav--1",
+  "condition": "edited",
+  "duration_s": 29.615833333333335,
+  "upstream_score_sha256": "f8a0132c02fe04ccd23712a624cc82969fd54f0461cbefeb268f394a57b99929",
+  "score_sha256": "018e602a0a341bfae009b1f7d48265f593c518183148a7e809ce0806fb60bad7",
+  "wav_sha256": "52b5bded29486c2a87674be76f33fdadb1a19df0b9c1c33deb5673029475d23c",
+  "render_notes_sha256": "9c93fb4f380fc776be7427fe36bec7877ca051a13ee5aa04b86b8460db0af53d",
+  "soundfont_sha256": "82475b91a76de15cb28a104707d3247ba932e228bada3f47bba63c6b31aaf7a1",
+  "renderer_version": "0.3.7"
+}

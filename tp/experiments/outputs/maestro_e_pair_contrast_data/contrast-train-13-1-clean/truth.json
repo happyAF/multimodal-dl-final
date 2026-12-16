@@ -1,0 +1,15 @@
+{
+  "pairs": [],
+  "missing": [],
+  "extras": [],
+  "sample_id": "contrast-train-13-1-clean",
+  "work_id": "MIDI-Unprocessed_083_PIANO083_MID--AUDIO-split_07-09-17_Piano-e_2_-06_wav--2",
+  "condition": "clean",
+  "duration_s": 26.499583333333334,
+  "upstream_score_sha256": "c760ed1397e561b8f550c003bcf8148bc85829a0d2d86cbe0a61e7561621cb88",
+  "score_sha256": "88118b78eba4182f2d97e71d59665a6bba646207e50138e94b912c21bfc70e51",
+  "wav_sha256": "b413abcc0c27d3cb62e80ae405ffc316ab898ceeea8a769373d34e6fb771b56c",
+  "render_notes_sha256": "d5e79da76b7907fa278494e586c78173bf75a5be1500be1fd57f8ad1a35d8b21",
+  "soundfont_sha256": "82475b91a76de15cb28a104707d3247ba932e228bada3f47bba63c6b31aaf7a1",
+  "renderer_version": "0.3.7"
+}

@@ -1,0 +1,10 @@
+{
+ "take01": {
+  "file": "take01.m4a",
+  "sr": 44100,
+  "channels": 2,
+  "seconds": 145.24,
+  "peak": 0.926,
+  "notes": 715
+ }
+}

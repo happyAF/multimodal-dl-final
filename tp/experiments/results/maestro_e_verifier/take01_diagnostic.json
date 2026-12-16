@@ -1,0 +1,97 @@
+{
+  "recording": "take01",
+  "annotation_file": "data/recordings/takes.json",
+  "report_file": "reports/take01_verified.html",
+  "annotation_sha256": "76a42d292b54c82bb78d3df4d64ef76692372879975102978764469371811551",
+  "report_sha256": "e2d816e3b7c51f7e95a43c3e0574f3a537b04a8bfe604d4a009119708af364d4",
+  "checkpoint_sha256": "9fac26c4042155b8ccb6989d2f043af96019cd07236327af61c784011e70be3e",
+  "thresholds": {
+    "missing": 0.09,
+    "extra": 0.2
+  },
+  "event_counts": {
+    "dtw": {
+      "extra": 5,
+      "missing": 4
+    },
+    "retained": {
+      "extra": 4,
+      "missing": 4
+    }
+  },
+  "known_substitutions": [
+    {
+      "ref_id": "0.r134",
+      "annotations": "15마디 3박 왼손 D2 -> G2 (연주자가 원래 이렇게 침, 2026-11-23 확인)",
+      "missing": {
+        "pitch": 38,
+        "time": 27.322618334790207,
+        "score": 0.09859415888786316,
+        "retained": true
+      },
+      "extra": {
+        "pitch": 43,
+        "time": 27.302083333333332,
+        "score": 0.7304416298866272,
+        "retained": true
+      }
+    },
+    {
+      "ref_id": "1.r134",
+      "annotations": "같은 곳, 반복",
+      "missing": {
+        "pitch": 38,
+        "time": 53.90861426767677,
+        "score": 0.10370759665966034,
+        "retained": true
+      },
+      "extra": {
+        "pitch": 43,
+        "time": 53.8984375,
+        "score": 0.7311319708824158,
+        "retained": true
+      }
+    },
+    {
+      "ref_id": "2.r266",
+      "annotations": "32마디 1박 C4 -> D4 (연주자가 원래 이렇게 침, 2026-11-23 확인)",
+      "missing": {
+        "pitch": 60,
+        "time": 83.3255859375,
+        "score": 0.10224805772304535,
+        "retained": true
+      },
+      "extra": {
+        "pitch": 62,
+        "time": 83.33854166666667,
+        "score": 0.8482141494750977,
+        "retained": true
+      }
+    },
+    {
+      "ref_id": "3.r266",
+      "annotations": "같은 곳, 반복",
+      "missing": {
+        "pitch": 60,
+        "time": 124.27239583333332,
+        "score": 0.09414120018482208,
+        "retained": true
+      },
+      "extra": {
+        "pitch": 62,
+        "time": 124.29166666666667,
+        "score": 0.8514142036437988,
+        "retained": true
+      }
+    }
+  ],
+  "retained_whole_substitutions": 4,
+  "discarded_events": [
+    {
+      "kind": "extra",
+      "pitch": 65,
+      "time": 95.93020833333333,
+      "score": 0.03851402923464775
+    }
+  ]
+}

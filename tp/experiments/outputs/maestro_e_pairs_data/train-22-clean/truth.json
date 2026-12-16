@@ -1,0 +1,16 @@
+{
+  "pairs": [],
+  "missing": [],
+  "extras": [],
+  "sample_id": "train-22-clean",
+  "work_id": "ORIG-MIDI_03_7_6_13_Group__MID--AUDIO_10_R1_2013_wav--3",
+  "condition": "clean",
+  "duration_s": 27.459291666666665,
+  "renderer": "tinysoundfont",
+  "renderer_version": "0.3.7",
+  "soundfont_sha256": "82475b91a76de15cb28a104707d3247ba932e228bada3f47bba63c6b31aaf7a1",
+  "upstream_score_sha256": "238d722efb2d7d39b10cacaba0d0a8ce1c78c95c07376e5b60b88ab30777cd9d",
+  "score_sha256": "08f66c1ac91a784a147f0c28b9420ad922c1c5d540c18a9e3880b0b04984e92e",
+  "wav_sha256": "8f27a2c576a54f69d0792d8aee2f8aed0100fb91876ba6fc0f06d93cf98ae3f9",
+  "render_notes_sha256": "31a003be661a87a88c606c1fec8ebf206417d60c6b2de0f652c54e8efb076990"
+}

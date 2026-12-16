@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>즉흥환상곡 청취 검증</title>
+<style>
+:root{color-scheme:light;font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;color:#202d29;background:#f4f4ef}
+*{box-sizing:border-box}body{margin:0}main{max-width:52rem;padding:clamp(1rem,4vw,2.5rem);margin:auto}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.3}h1{font-size:clamp(1.8rem,5vw,2.45rem);letter-spacing:-.055em}h2{font-size:1.35rem}h3,legend{font-size:1.02rem;font-weight:700}p{margin:.4rem 0}.sub,small{color:#4c5c54}.sub{font-size:.94rem}.source{overflow-wrap:anywhere}
+header{border-top:4px solid #264e43;padding:1.25rem 0 .8rem}nav,.row,.actions,.options{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem}
+nav{border-block:1px solid #bbc9bf;padding:.65rem 0;justify-content:space-between;margin-bottom:1rem}
+button,select,input,textarea{font:inherit;color:inherit}button,select,.file{background:#fff;border:1px solid #a8b7af;border-radius:.43rem;padding:.42rem .72rem}
+button,.file,select{cursor:pointer}button:hover,.file:hover{border-color:#286858}button:disabled{cursor:default;opacity:.45}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,.file:focus-within{outline:3px solid #317a65;outline-offset:2px}
+main article{background:#fff;border:1px solid #cbd4cc;border-radius:.8rem;padding:clamp(1rem,3.5vw,1.65rem)}
+section,fieldset{border:0;border-top:1px solid #d2dbd4;padding:1rem 0 0;margin:1rem 0 0;min-width:0}
+audio{width:100%;height:2.65rem;display:block}.players{display:grid;grid-template-columns:1fr 1fr;gap:.85rem}.player{min-width:0;background:#f3f6f2;border-radius:.55rem;padding:.75rem}.player h3{margin-bottom:.45rem}.player button{padding:.2rem .6rem;font-size:.86rem}
+.player .row{margin-top:.4rem;justify-content:space-between}.clock{font-variant-numeric:tabular-nums;font-size:.86rem}
+.options{margin:.7rem 0}.options button[aria-pressed=true]{background:#225b49;color:#fff;border-color:#225b49}
+label{display:block}.comment{width:100%;min-height:3.25rem;resize:vertical}.comment,input[type=number],input[type=text]{border:1px solid #acbab0;border-radius:.35rem;padding:.35rem .55rem;background:#fff}
+.events{padding:.7rem .8rem;margin:.6rem 0;background:#f5f6f1;border-radius:.5rem}.event-fields{display:flex;gap:.6rem;align-items:end;flex-wrap:wrap;margin:.5rem 0}.event-fields label{font-size:.87rem}.event-fields input{display:block;width:7rem}
+ul{padding:0;list-style:none}li{margin:.3rem 0;font-variant-numeric:tabular-nums}li button{margin-left:.5rem;font-size:.85rem;padding:.15rem .45rem}
+.actions{justify-content:space-between;margin-top:.8rem}.primary{background:#245d4c;color:#fff;border-color:#245d4c}
+footer{margin:1rem 0}footer .row{margin:.5rem 0}.file{position:relative}.file input{position:absolute;width:1px;height:1px;opacity:0}#message{color:#175945}#inputError{color:#9d3129}
+[hidden]{display:none!important}@media(max-width:580px){.players{grid-template-columns:1fr}.options button{flex:1 1 auto}nav{align-items:flex-start}.clock{font-size:.8rem}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>즉흥환상곡 청취 검증</h1><p class="sub source" id="source"></p><p>연주 녹음과 같은 구간의 악보 합성음을 번갈아 듣고, 음높이가 어떻게 들리는지 기록하세요.</p></header>
+<nav aria-label="검토 항목 탐색"><label>항목 <select id="jump"></select></label><strong id="progress" aria-live="polite"></strong></nav>
+<article>
+<h2 id="title"></h2><p id="position" class="sub"></p><p id="prompt"></p>
+<div class="players">
+ <div class="player"><h3>연주 녹음</h3><audio id="recorded" controls preload="metadata" aria-label="선택 구간의 실제 녹음"></audio><div class="row"><button type="button" id="replayRecording">처음부터 듣기</button><span class="clock" id="recordedClock"></span></div></div>
+ <div class="player"><h3>악보 합성음</h3><audio id="synth" controls preload="metadata" aria-label="같은 구간의 악보 합성음"></audio><div class="row"><button type="button" id="replayReference">처음부터 듣기</button><span class="clock" id="synthClock"></span></div></div>
+</div>
+<div class="row" style="margin-top:.55rem"><label>재생 속도 <select id="speed"><option value="1">1배</option><option value="0.75">0.75배</option><option value="0.5">0.5배</option></select></label><button id="targetTone" type="button">확인할 음높이만 듣기</button></div>
+<section aria-labelledby="decision"><h3 id="decision"></h3><div id="options" class="options" role="group" aria-labelledby="decision"></div>
+<div id="windowEvents" class="events" hidden><h3>다르게 들린 음</h3><p class="sub">전체 녹음 기준의 시각을 입력하세요. 음을 구분할 수 있으면 음이름도 적어주세요.</p>
+<ul id="marks"></ul><div class="event-fields"><label>녹음 시각(초)<input id="stamp" type="number" step="any"></label><button id="useClock" type="button">현재 녹음 시각</button></div>
+<div class="event-fields"><label>악보 음 (선택)<input id="expectedPitch" type="text" placeholder="예: C♯4"></label><label>들린 음 (선택)<input id="playedPitch" type="text" placeholder="예: D4"></label><button id="addMark" type="button">시각 추가</button></div>
+<p class="sub" role="alert" id="inputError"></p></div>
+<label for="comment">메모 (선택)</label><textarea id="comment" class="comment" placeholder="들린 차이나 판단이 어려웠던 이유"></textarea>
+</section>
+<div class="actions"><button id="clear" type="button">이 응답 지우기</button><div class="row"><button type="button" id="prev">이전</button><button type="button" class="primary" id="next">다음 항목</button></div></div>
+</article>
+<footer><p class="sub" id="saveStatus"></p><div class="row"><button class="primary" id="export" type="button">응답 JSON 내려받기</button><label class="file">이전 응답 불러오기<input type="file" id="import" accept=".json,application/json"></label></div><p id="message" role="status"></p></footer>
+</main>
+<script type="application/json" id="review-data">%%REVIEW_DATA%%</script>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const data = JSON.parse(el('review-data').textContent);
+const trials = data.trials;
+const trialMap = new Map(trials.map(trial => [trial.id, trial]));
+const storageKey = 'piano-listening-review:' + data.review_id;
+const choices = {
+  note: [['matches','악보와 같음'],['different','다른 음 또는 누락'],['unsure','판단 어려움']],
+  window: [['none','다른 음을 듣지 못함'],['found','다른 음을 들음'],['unsure','판단 어려움']]
+};
+const names = ['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'];
+const pitchName = value => names[value % 12] + (Math.floor(value / 12) - 1);
+const fresh = () => ({verdict:'', comment:'', missed:[]});
+const blank = () => ({time:'', expected:'', played:''});
+const stampText = seconds => Number(seconds).toFixed(2) + '초';
+let index = 0;
+let answers = Object.create(null);
+let drafts = Object.create(null);
+let storageOK = true;
+function current() { return trials[index]; }
+function answer() {
+  const id = current().id;
+  if (!answers[id]) answers[id] = fresh();
+  return answers[id];
+}
+function complete(item, ans) {
+  return Boolean(ans && choices[item.kind].some(([value]) => value === ans.verdict)
+    && (ans.verdict !== 'found' || ans.missed.length > 0));
+}
+function validate(payload, local) {
+  if (!payload || payload.review_id !== data.review_id || !payload.answers ||
+      typeof payload.answers !== 'object' || Array.isArray(payload.answers)) throw Error('이 청취 검증의 응답 파일을 선택하세요.');
+  const result = Object.create(null);
+  for (const [id, raw] of Object.entries(payload.answers)) {
+    const trial = trialMap.get(id);
+    if (!trial || !raw || typeof raw !== 'object') throw Error('알 수 없는 검토 항목이 있습니다.');
+    const verdict = raw.verdict ?? '';
+    if (verdict !== '' && !choices[trial.kind].some(([key]) => key === verdict)) throw Error('판정 값이 올바르지 않습니다.');
+    if (raw.comment != null && typeof raw.comment !== 'string') throw Error('메모 형식이 올바르지 않습니다.');
+    const marks = raw.missed ?? [];
+    if (!Array.isArray(marks) || (marks.length && (trial.kind !== 'window' || (!local && verdict !== 'found')))) throw Error('구간 기록 형식이 올바르지 않습니다.');
+    const missed = marks.map(mark => {
+      if (!mark || !Number.isFinite(mark.time) || mark.time < trial.start || mark.time > trial.end) throw Error('기록한 시각이 구간 범위를 벗어났습니다.');
+      for (const pitch of [mark.expected, mark.played]) {
+        if (pitch != null && (!Number.isInteger(pitch) || pitch < 0 || pitch > 127)) throw Error('기록한 음높이를 확인하세요.');
+      }
+      return {time:mark.time, expected:mark.expected ?? null, played:mark.played ?? null};
+    });
+    result[id] = {verdict, comment:raw.comment || '', missed};
+  }
+  return result;
+}
+function setSaveStatus() {
+  el('saveStatus').textContent = storageOK
+    ? '입력한 내용은 이 브라우저에 자동 저장됩니다. 검토한 응답은 JSON으로 내려받을 수 있습니다.'
+    : '이 브라우저에서 자동 저장을 사용할 수 없습니다. 창을 닫기 전에 응답 JSON을 내려받으세요.';
+}
+function save() {
+  try {localStorage.setItem(storageKey, JSON.stringify({review_id:data.review_id, answers, index, drafts})); storageOK = true;}
+  catch {storageOK = false;}
+  setSaveStatus(); updateProgress();
+}
+try {
+  const raw = localStorage.getItem(storageKey);
+  if (raw) {
+    const saved = JSON.parse(raw);
+    answers = validate(saved, true);
+    if (Number.isInteger(saved.index) && saved.index >= 0 && saved.index < trials.length) index = saved.index;
+    for (const [id,v] of Object.entries(saved.drafts || {})) {
+      if (trialMap.get(id)?.kind === 'window' && v && ['time','expected','played'].every(key => typeof v[key] === 'string')) drafts[id] = v;
+    }
+  }
+} catch {storageOK = false;}
+function updateProgress() {
+  const count = trials.filter(trial => complete(trial, answers[trial.id])).length;
+  el('progress').textContent = count + ' / ' + trials.length + '개 검토 완료';
+  trials.forEach((trial, i) => {
+    const label = (i+1) + '. ' + (trial.kind === 'note' ? stampText(trial.time) + ' 음' : stampText(trial.start) + '부터 구간');
+    el('jump').options[i].textContent = label + (complete(trial, answers[trial.id]) ? ' ✓' : '');
+  });
+  el('jump').value = index;
+}
+function updateClock(player, clock) {
+  const t = current();
+  el(clock).textContent = '녹음 위치 ' + stampText(Math.min(t.end, t.start + (player.currentTime || 0)));
+}
+function clearMarkInputs() {
+  el('stamp').value = ''; el('expectedPitch').value = ''; el('playedPitch').value = '';
+  delete drafts[current().id];
+}
+function renderMarks() {
+  const ans = answer();
+  el('windowEvents').hidden = current().kind !== 'window' || ans.verdict !== 'found';
+  el('marks').replaceChildren();
+  for (const [i, mark] of ans.missed.entries()) {
+    const li = document.createElement('li');
+    li.append(stampText(mark.time) + (mark.expected != null ? ' · 악보 ' + pitchName(mark.expected) : '') + (mark.played != null ? ' · 들린 음 ' + pitchName(mark.played) : ''));
+    const remove = document.createElement('button');
+    remove.type = 'button'; remove.textContent = '삭제'; remove.setAttribute('aria-label',stampText(mark.time)+' 기록 삭제');
+    remove.onclick = () => {ans.missed.splice(i,1); save(); renderMarks();};
+    li.append(remove); el('marks').append(li);
+  }
+}
+function renderOptions() {
+  const ans = answer();
+  el('options').replaceChildren();
+  for (const [value, label] of choices[current().kind]) {
+    const button = document.createElement('button');
+    button.type = 'button'; button.textContent = label; button.dataset.verdict = value;
+    button.setAttribute('aria-pressed', String(ans.verdict === value));
+    button.onclick = () => {
+      ans.verdict = value;
+      save();
+      for (const option of el('options').children) option.setAttribute('aria-pressed', String(option === button));
+      renderMarks();
+    };
+    el('options').append(button);
+  }
+}
+function render() {
+  const t = current(), ans = answer(), note = t.kind === 'note';
+  const title = note ? stampText(t.time) + '의 악보 음 ' + pitchName(t.expected) : stampText(t.start) + '–' + stampText(t.end) + ' 전체 듣기';
+  el('title').textContent = title;
+  el('targetTone').hidden = !note;
+  const bar = t.bar != null ? t.bar+'마디' + (t.beat != null ? ' '+t.beat+'박 (4분음표 기준)' : '') + ' · ' : '';
+  el('position').textContent = bar + '전체 녹음 ' + stampText(t.start) + '–' + stampText(t.end);
+  el('prompt').textContent = note ? '재생을 시작하고 ' + stampText(t.time - t.start) + ' 뒤의 ' + pitchName(t.expected) + '에 집중하세요. 세기나 타이밍만 달라도 같은 음이면 ‘악보와 같음’을 선택하세요.'
+    : '구간 전체를 듣고 악보와 다른 음높이가 들리면 그 시각을 기록하세요.';
+  el('decision').textContent = note ? '이 위치의 연주 음높이는 악보와 같나요?' : '이 구간에서 악보와 다른 음높이가 들렸나요?';
+  for (const [id,src,clock] of [['recorded',t.audio,'recordedClock'],['synth',t.reference,'synthClock']]) {
+    const player=el(id); player.pause(); player.src=src; player.playbackRate=Number(el('speed').value);
+    el(clock).textContent='녹음 위치 '+stampText(t.start);
+  }
+  const draft=drafts[t.id] || blank();
+  el('stamp').min=t.start; el('stamp').max=t.end; el('stamp').value=draft.time;
+  el('expectedPitch').value=draft.expected; el('playedPitch').value=draft.played;
+  el('inputError').textContent=''; el('comment').value=ans.comment;
+  el('prev').disabled=index===0; el('next').disabled=index===trials.length-1;
+  renderOptions(); renderMarks(); updateProgress(); setSaveStatus();
+}
+function go(i) {index=i; render(); save();}
+el('source').textContent = data.recording + ' · ' + data.score;
+trials.forEach((t,i) => el('jump').add(new Option('',String(i))));
+el('jump').onchange = () => go(Number(el('jump').value));
+el('prev').onclick = () => go(index-1);
+el('next').onclick = () => go(index+1);
+el('comment').oninput = () => {answer().comment=el('comment').value; save();};
+el('clear').onclick = () => {
+  const id=current().id;
+  if (!confirm('이 항목의 판정과 메모를 지울까요?')) return;
+  delete answers[id]; delete drafts[id]; render(); save();
+};
+const playerPairs=[['recorded','synth','replayRecording','recordedClock'],['synth','recorded','replayReference','synthClock']];
+for (const [id,other,replay,clock] of playerPairs) {
+  const player=el(id);
+  player.addEventListener('play', () => el(other).pause());
+  player.addEventListener('timeupdate', () => updateClock(player,clock));
+  player.addEventListener('loadedmetadata', () => {player.playbackRate=Number(el('speed').value);});
+  el(replay).onclick = () => {player.currentTime=0; player.play().catch(() => {el('message').textContent='오디오 컨트롤의 재생 버튼으로 다시 들어주세요.';});};
+}
+el('speed').onchange = () => {for (const id of ['recorded','synth']) el(id).playbackRate=Number(el('speed').value);};
+let toneContext;
+el('targetTone').onclick = async () => {
+  const t = current();
+  if (t.kind !== 'note') return;
+  try {
+    toneContext ??= new AudioContext();
+    await toneContext.resume();
+    el('recorded').pause(); el('synth').pause();
+    const at = toneContext.currentTime, tone = toneContext.createOscillator(), volume = toneContext.createGain();
+    tone.type = 'triangle';
+    tone.frequency.value = 440 * 2 ** ((t.expected - 69) / 12);
+    volume.gain.setValueAtTime(0.001, at);
+    volume.gain.exponentialRampToValueAtTime(0.16, at + 0.02);
+    volume.gain.exponentialRampToValueAtTime(0.001, at + 0.52);
+    tone.connect(volume); volume.connect(toneContext.destination);
+    tone.onended = () => {tone.disconnect(); volume.disconnect();};
+    tone.start(at); tone.stop(at + 0.53);
+  } catch {el('message').textContent='음높이 재생을 사용할 수 없습니다. 악보 합성음에서 해당 음을 확인해주세요.';}
+};
+function saveMarkInputs() {
+  drafts[current().id]={time:el('stamp').value, expected:el('expectedPitch').value, played:el('playedPitch').value};
+  el('inputError').textContent=''; save();
+}
+for (const id of ['stamp','expectedPitch','playedPitch']) el(id).oninput=saveMarkInputs;
+el('useClock').onclick = () => {
+  const t=current(), at=Math.min(t.end, t.start + el('recorded').currentTime);
+  el('stamp').value = Math.max(t.start,Math.min(t.end,Number(at.toFixed(3))));
+  saveMarkInputs();
+};
+function readPitch(text) {
+  const value=text.trim();
+  if (!value) return null;
+  const match=/^([A-G])([#♯b♭]?)(-?\d+)$/i.exec(value);
+  const tones={C:0,D:2,E:4,F:5,G:7,A:9,B:11};
+  let pitch;
+  if (match) {
+    const accidental={'#':1,'♯':1,'b':-1,'♭':-1}[match[2]] || 0;
+    pitch=12*(Number(match[3])+1)+tones[match[1].toUpperCase()]+accidental;
+  } else if (/^\d+$/.test(value)) pitch=Number(value);
+  if (!Number.isInteger(pitch) || pitch<0 || pitch>127) throw Error('음이름과 옥타브를 함께 쓰세요. 예를 들어 C♯4, Bb3으로 적을 수 있습니다.');
+  return pitch;
+}
+el('addMark').onclick = () => {
+  const t=current(), time=el('stamp').valueAsNumber;
+  try {
+    if (!Number.isFinite(time) || time<t.start || time>t.end) throw Error(stampText(t.start)+'부터 '+stampText(t.end)+' 사이의 전체 녹음 시각을 입력하세요.');
+    const mark={time, expected:readPitch(el('expectedPitch').value), played:readPitch(el('playedPitch').value)};
+    if (answer().missed.some(m=>m.time===mark.time && m.expected===mark.expected && m.played===mark.played)) throw Error('이미 추가한 기록입니다.');
+    answer().missed.push(mark); answer().missed.sort((a,b)=>a.time-b.time);
+    clearMarkInputs(); el('inputError').textContent=''; save(); renderMarks();
+  } catch(error) {el('inputError').textContent=error.message;}
+};
+el('export').onclick = () => {
+  const output=Object.create(null);
+  for (const t of trials) {
+    const ans=answers[t.id];
+    if (complete(t,ans)) output[t.id]={verdict:ans.verdict,comment:ans.comment,missed:ans.verdict==='found'?ans.missed:[]};
+  }
+  const count=Object.keys(output).length;
+  if (!count) {el('message').textContent='내려받을 응답이 없습니다. 한 항목 이상 판정해주세요.'; return;}
+  const partial=trials.some(t=>t.kind==='window' && answers[t.id]?.verdict==='found' && drafts[t.id] && Object.values(drafts[t.id]).some(Boolean));
+  if (partial && !confirm('아직 추가하지 않은 시각이 있습니다. 지금까지 추가한 기록만 내려받을까요?')) return;
+  const file=new Blob([JSON.stringify({review_id:data.review_id,answers:output},null,2)],{type:'application/json'});
+  const url=URL.createObjectURL(file), link=document.createElement('a');
+  link.href=url; link.download='chopin_listening_answers.json'; document.body.append(link); link.click(); link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+  el('message').textContent=count+' / '+trials.length+'개 응답을 내려받았습니다.';
+};
+el('import').onchange = async event => {
+  const control=event.target, file=control.files[0];
+  if (!file) return;
+  try {
+    const incoming=validate(JSON.parse(await file.text()), false);
+    const conflicts=Object.entries(incoming).some(([id,ans]) => {
+      const old=answers[id];
+      return old && (old.verdict || old.comment || old.missed.length) && JSON.stringify(old)!==JSON.stringify(ans);
+    });
+    if (conflicts && !confirm('이미 작성한 항목과 다른 응답이 있습니다. 해당 항목을 파일의 응답으로 바꿀까요?')) return;
+    for (const [id,ans] of Object.entries(incoming)) {answers[id]=ans; delete drafts[id];}
+    render(); save(); el('message').textContent=Object.keys(incoming).length+'개 응답을 불러왔습니다.';
+  } catch(error) {el('message').textContent='불러오지 못했습니다. '+error.message;}
+  finally {control.value='';}
+};
+render();
+</script>
+</body>
+</html>

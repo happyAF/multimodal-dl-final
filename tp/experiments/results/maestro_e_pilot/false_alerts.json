@@ -1,0 +1,100 @@
+{
+  "split": "test",
+  "window_seconds": 5,
+  "error_guard_seconds": 0.05,
+  "criteria": "Complete non-overlapping windows from t=0, at least one correct-note onset, no missing/extra onset in either window or guard. Alerts counted in [start,end).",
+  "eligible_seconds": 5,
+  "windows_s_by_id": {
+    "MIDI-Unprocessed_09_R3_2008_01-07_ORIG_MID--AUDIO_09_R3_2008_wav--2": [],
+    "MIDI-Unprocessed_R1_D1-9-12_mid--AUDIO-from_mp3_11_R1_2015_wav--5": [
+      [
+        5,
+        10
+      ]
+    ]
+  },
+  "summary": {
+    "dtw": {
+      "missing": 2,
+      "extra": 1,
+      "total": 3,
+      "per_min": 36.0
+    },
+    "audio": {
+      "missing": 5,
+      "extra": 4,
+      "total": 9,
+      "per_min": 108.0
+    },
+    "score": {
+      "missing": 2,
+      "extra": 1,
+      "total": 3,
+      "per_min": 36.0
+    },
+    "aligned_score": {
+      "missing": 2,
+      "extra": 1,
+      "total": 3,
+      "per_min": 36.0
+    },
+    "joint": {
+      "missing": 4,
+      "extra": 1,
+      "total": 5,
+      "per_min": 60.0
+    }
+  },
+  "counts_by_id": {
+    "dtw": {
+      "MIDI-Unprocessed_09_R3_2008_01-07_ORIG_MID--AUDIO_09_R3_2008_wav--2": {
+        "missing": 0,
+        "extra": 0
+      },
+      "MIDI-Unprocessed_R1_D1-9-12_mid--AUDIO-from_mp3_11_R1_2015_wav--5": {
+        "missing": 2,
+        "extra": 1
+      }
+    },
+    "audio": {
+      "MIDI-Unprocessed_09_R3_2008_01-07_ORIG_MID--AUDIO_09_R3_2008_wav--2": {
+        "missing": 0,
+        "extra": 0
+      },
+      "MIDI-Unprocessed_R1_D1-9-12_mid--AUDIO-from_mp3_11_R1_2015_wav--5": {
+        "missing": 5,
+        "extra": 4
+      }
+    },
+    "score": {
+      "MIDI-Unprocessed_09_R3_2008_01-07_ORIG_MID--AUDIO_09_R3_2008_wav--2": {
+        "missing": 0,
+        "extra": 0
+      },
+      "MIDI-Unprocessed_R1_D1-9-12_mid--AUDIO-from_mp3_11_R1_2015_wav--5": {
+        "missing": 2,
+        "extra": 1
+      }
+    },
+    "aligned_score": {
+      "MIDI-Unprocessed_09_R3_2008_01-07_ORIG_MID--AUDIO_09_R3_2008_wav--2": {
+        "missing": 0,
+        "extra": 0
+      },
+      "MIDI-Unprocessed_R1_D1-9-12_mid--AUDIO-from_mp3_11_R1_2015_wav--5": {
+        "missing": 2,
+        "extra": 1
+      }
+    },
+    "joint": {
+      "MIDI-Unprocessed_09_R3_2008_01-07_ORIG_MID--AUDIO_09_R3_2008_wav--2": {
+        "missing": 0,
+        "extra": 0
+      },
+      "MIDI-Unprocessed_R1_D1-9-12_mid--AUDIO-from_mp3_11_R1_2015_wav--5": {
+        "missing": 4,
+        "extra": 1
+      }
+    }
+  }
+}
