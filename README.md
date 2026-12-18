@@ -6,4 +6,3 @@
 - [크로스어텐션 비교](tp/experiments/results/maestro_e_pair_contrast/local_attention.md)
 - [환경 설정과 실험 재현](tp/README.md)
 
-최종보고서, 발표 자료, 원본 녹음 파일(`tp/data/recordings/audio/`)은 이 공개 저장소에 포함하지 않았습니다.
